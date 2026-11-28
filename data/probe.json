@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-28T21:25:27.219378+00:00",
+ "ts": "2026-11-28T22:24:01.183402+00:00",
  "pages_fetched": 21,
- "events_total": 2090,
- "sub_markets_total": 51513,
- "single_game_events": 807,
+ "events_total": 2099,
+ "sub_markets_total": 51781,
+ "single_game_events": 769,
  "event_keys": [
   "active",
   "archived",
@@ -167,19 +167,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "5057878.74079",
-  "volume": "69426190.048064",
-  "openInterest": "10060115.896433",
+  "liquidity": "4906463.55811",
+  "volume": "69563005.248438",
+  "openInterest": "10060890.417870002",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-11-28T21:19:32.693038Z",
+  "updatedAt": "2026-11-28T22:19:33.518843Z",
   "competitive": "0.8347071221385196",
-  "volume24hr": "2618661.514455",
-  "volume1wk": "20225921.260367",
-  "volume1mo": "62977564.685448",
-  "volume1yr": "69427196.908064",
+  "volume24hr": "2508387.26891",
+  "volume1wk": "20323054.971387",
+  "volume1mo": "62882601.994879",
+  "volume1yr": "69563061.378438",
   "enableOrderBook": "True",
-  "liquidityClob": "5057878.74079",
+  "liquidityClob": "4906463.55811",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +198,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "443229.84951",
+  "liquidity": "443152.52791",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "10028088.504415998",
+  "volume": "10071209.789416",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-11-28T21:19:20.850058Z",
+  "updatedAt": "2026-11-28T22:19:20.961876Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +222,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "10028088.504415998",
-  "liquidityNum": "443229.84951",
+  "volumeNum": "10071209.789416",
+  "liquidityNum": "443152.52791",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "148721.764",
-  "volume1wk": "2130357.1827869997",
-  "volume1mo": "8978625.403255",
-  "volume1yr": "10028088.504416",
+  "volume24hr": "162858.019",
+  "volume1wk": "2173478.467787",
+  "volume1mo": "8886106.428253",
+  "volume1yr": "10071209.789415998",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -286,14 +286,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 107,
-  "sports": 814,
-  "tech": 483,
-  "crypto": 131,
-  "politics": 215,
-  "culture": 103,
+  "economy": 108,
+  "sports": 790,
+  "tech": 494,
+  "crypto": 138,
+  "politics": 225,
+  "culture": 106,
   "geopolitics": 191,
-  "(空)": 46
+  "(空)": 47
  },
  "tag_samples": [
   {
@@ -308,12 +308,12 @@
    ]
   },
   {
-   "title": "Real Madrid CF vs. Deportivo Alavés",
+   "title": "Magic vs. Wizards",
    "tags": [
     "Sports",
+    "NBA",
     "Games",
-    "Soccer",
-    "La Liga"
+    "Basketball"
    ]
   },
   {
@@ -339,30 +339,22 @@
    ]
   },
   {
-   "title": "Real Madrid CF vs. Deportivo Alavés - More Markets",
+   "title": "Duke vs. Wake Forest",
    "tags": [
     "Sports",
-    "Games",
-    "Soccer",
-    "La Liga"
+    "CFB",
+    "Games"
    ]
   },
   {
-   "title": "Magic vs. Wizards",
+   "title": "Prime Minister of Israel after the next election?",
    "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
-   ]
-  },
-  {
-   "title": "Le Mans FC vs. Lille OSC",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "Ligue 1"
+    "Main Election",
+    "Israel Election",
+    "Politics",
+    "Middle East",
+    "Israel",
+    "Geopolitics"
    ]
   },
   {
@@ -373,33 +365,41 @@
     "Pre-Market",
     "Predict.fun"
    ]
+  },
+  {
+   "title": "USC vs. UCLA",
+   "tags": [
+    "Sports",
+    "CFB",
+    "Games"
+   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
-  "Real Madrid CF vs. Deportivo Alavés",
+  "Magic vs. Wizards",
   "Next Prime Minister of Spain?",
   "Next French Presidential Election",
-  "Real Madrid CF vs. Deportivo Alavés - More Markets",
-  "Magic vs. Wizards",
-  "Le Mans FC vs. Lille OSC",
-  "Predict.fun FDV above ___ one day after launch?",
+  "Duke vs. Wake Forest",
   "Prime Minister of Israel after the next election?",
+  "Predict.fun FDV above ___ one day after launch?",
+  "USC vs. UCLA",
   "What price will Bitcoin hit on November 28?",
   "What price will Bitcoin hit in November?",
-  "FC Internazionale Milano vs. Genoa CFC",
   "Presidential Election Winner 2028",
-  "UEFA Champions League: 2027 Champion",
   "Spain General Election Winner",
-  "FC Internazionale Milano vs. Genoa CFC - More Markets",
-  "UEFA Europa League: 2027 Champion",
   "Thunder vs. Bucks",
-  "What price will Bitcoin hit in 2026?",
-  "Paris Saint-Germain FC vs. FC Lorient",
-  "USC vs. UCLA",
+  "UEFA Champions League: 2027 Champion",
+  "UEFA Europa League: 2027 Champion",
   "B200 average rental price in December 2026?",
-  "NBA: 2027 Champion",
   "2026 Taiwanese Local Elections: Party Winner",
-  "Navy vs. Charlotte"
+  "NBA: 2027 Champion",
+  "What price will Bitcoin hit in 2026?",
+  "2026 Taipei Mayoral Election: Margin of Victory",
+  "Democratic Presidential Nominee 2028",
+  "Louisiana vs. Georgia State",
+  "SE Palmeiras vs. Estudiantes de La Plata - More Markets",
+  "SE Palmeiras vs. Estudiantes de La Plata",
+  "Pacers vs. Bulls"
  ]
 }
