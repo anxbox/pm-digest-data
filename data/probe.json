@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T16:26:54.373794+00:00",
+ "ts": "2026-11-29T17:26:25.632424+00:00",
  "pages_fetched": 21,
- "events_total": 2090,
- "sub_markets_total": 49933,
- "single_game_events": 847,
+ "events_total": 2082,
+ "sub_markets_total": 50326,
+ "single_game_events": 805,
  "event_keys": [
   "active",
   "archived",
@@ -68,13 +68,14 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
   "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "customLiveness",
@@ -101,9 +102,6 @@
   "id",
   "image",
   "lastTradePrice",
-  "liquidity",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
@@ -136,6 +134,8 @@
   "takerBaseFee",
   "tradingEligible",
   "umaBond",
+  "umaEndDate",
+  "umaResolutionStatus",
   "umaResolutionStatuses",
   "umaReward",
   "updatedAt",
@@ -170,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "485666.2777",
-  "volume": "4181563.746811",
-  "openInterest": "3117824.3082650006",
+  "liquidity": "376245.09564",
+  "volume": "5765901.523185001",
+  "openInterest": "2753907.7155110002",
   "createdAt": "2026-11-29T14:39:12.385568Z",
-  "updatedAt": "2026-11-29T16:26:10.361031Z",
-  "competitive": "0.9997750506136119",
-  "volume24hr": "4470657.514474998",
-  "volume1wk": "4470657.514474998",
-  "volume1mo": "4470657.514474998",
-  "volume1yr": "4470657.514474998",
+  "updatedAt": "2026-11-29T17:26:15.741754Z",
+  "competitive": "1",
+  "volume24hr": "5955301.599766999",
+  "volume1wk": "5955301.599766999",
+  "volume1mo": "5955301.599766999",
+  "volume1yr": "5955301.599766999",
   "enableOrderBook": "True",
-  "liquidityClob": "485666.2777",
+  "liquidityClob": "376245.09564",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 11>",
@@ -201,18 +201,18 @@
   "slug": "dota2-liquid-ty-2026-11-29-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-11-29T21:20:00Z",
-  "liquidity": "88585.0049",
   "startDate": "2026-11-29T14:39:22Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Grand Final match between Team Liquid and Team Yandex in the BLAST Slam Playoffs, initially scheduled for November 29, 2026 at ",
   "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-  "outcomePrices": "[\"0.735\", \"0.265\"]",
-  "volume": "1545841.5324279997",
+  "outcomePrices": "[\"1\", \"0\"]",
+  "volume": "2433627.4787630006",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-11-29T14:39:12.61634Z",
-  "updatedAt": "2026-11-29T16:25:21.410831Z",
+  "updatedAt": "2026-11-29T17:21:34.10157Z",
+  "closedTime": "2026-11-29 17:03:41.810207+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -221,42 +221,33 @@
   "restricted": "True",
   "groupItemTitle": "Game 1 Winner",
   "questionID": "0xfdbec8fb4e7c8707a7614960ccadbeac4234cc7508cce2ca649283c24a453826",
+  "umaEndDate": "2026-11-29 17:03:41.810207+00:00:00",
   "enableOrderBook": "True",
-  "orderPriceMinTickSize": "0.01",
+  "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1545841.5324279997",
-  "liquidityNum": "88585.0049",
+  "umaResolutionStatus": "resolved",
+  "volumeNum": "2433627.4787630006",
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-29",
   "hasReviewedDates": "True",
-  "volume24hr": "1817558.502644999",
-  "volume1wk": "1817558.502644999",
-  "volume1mo": "1817558.502644999",
-  "volume1yr": "1817558.502644999",
-  "gameStartTime": "2026-11-29 15:20:00+00",
-  "secondsDelay": "1"
+  "volume24hr": "2433627.4787629987",
+  "volume1wk": "2433627.4787629987",
+  "volume1mo": "2433627.4787629987",
+  "volume1yr": "2433627.4787629987",
+  "gameStartTime": "2026-11-29 15:20:00+00"
  },
  "multi_option_event": {
   "title": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
   "slug": "dota2-liquid-ty-2026-11-29",
-  "n_sub": 11,
+  "n_sub": 10,
   "sub_markets": [
-   {
-    "question": "Dota 2: Team Liquid vs Team Yandex - Game 1 Winner",
-    "groupItemTitle": "Game 1 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.735\", \"0.265\"]",
-    "closed": "False"
-   },
    {
     "question": "Dota 2: Team Liquid vs Team Yandex - Game 2 Winner",
     "groupItemTitle": "Game 2 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.495\", \"0.505\"]",
+    "outcomePrices": "[\"0.365\", \"0.635\"]",
     "closed": "False"
    },
    {
@@ -274,7 +265,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.48\", \"0.52\"]",
+    "outcomePrices": "[\"0.5\", \"0.5\"]",
     "closed": "False"
    },
    {
@@ -283,20 +274,29 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.575\", \"0.425\"]",
+    "outcomePrices": "[\"0.595\", \"0.405\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Games Total: O/U 3.5",
+    "groupItemTitle": "O/U 3.5 Games",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.82\", \"0.18\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 850,
-  "tech": 473,
-  "economy": 93,
-  "crypto": 136,
-  "culture": 87,
-  "politics": 226,
-  "geopolitics": 176,
-  "(空)": 49
+  "sports": 825,
+  "tech": 480,
+  "economy": 95,
+  "crypto": 134,
+  "politics": 227,
+  "culture": 89,
+  "geopolitics": 178,
+  "(空)": 54
  },
  "tag_samples": [
   {
@@ -329,6 +329,16 @@
    ]
   },
   {
+   "title": "Arsenal FC vs. Manchester City FC",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "Premier League",
+    "EPL"
+   ]
+  },
+  {
    "title": "Fed Decision in December?",
    "tags": [
     "Fed",
@@ -337,6 +347,15 @@
     "Economy",
     "Fed Rates",
     "Kevin Warsh"
+   ]
+  },
+  {
+   "title": "RC Deportivo A Coruña vs. FC Barcelona - More Markets",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "La Liga"
    ]
   },
   {
@@ -351,28 +370,7 @@
    ]
   },
   {
-   "title": "Crystal Palace FC vs. Hull City AFC - More Markets",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "Premier League",
-    "EPL"
-   ]
-  },
-  {
-   "title": "Spain General Election Winner",
-   "tags": [
-    "Spain",
-    "World",
-    "Politics",
-    "Elections",
-    "Main Election",
-    "Global Elections"
-   ]
-  },
-  {
-   "title": "Crystal Palace FC vs. Hull City AFC",
+   "title": "Arsenal FC vs. Manchester City FC - More Markets",
    "tags": [
     "Sports",
     "Games",
@@ -386,27 +384,27 @@
   "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
   "RC Deportivo A Coruña vs. FC Barcelona",
   "Next Prime Minister of Spain?",
-  "Fed Decision in December?",
-  "Next French Presidential Election",
-  "Crystal Palace FC vs. Hull City AFC - More Markets",
-  "Spain General Election Winner",
-  "Crystal Palace FC vs. Hull City AFC",
-  "Raiders vs. Browns",
   "Arsenal FC vs. Manchester City FC",
-  "Prime Minister of Israel after the next election?",
+  "Fed Decision in December?",
+  "RC Deportivo A Coruña vs. FC Barcelona - More Markets",
+  "Next French Presidential Election",
+  "Arsenal FC vs. Manchester City FC - More Markets",
+  "Spain General Election Winner",
+  "Raiders vs. Browns",
   "UEFA Europa League: 2027 Champion",
   "Predict.fun FDV above ___ one day after launch?",
   "What price will Bitcoin hit on November 29?",
-  "Soma Bay 2: Iiro Vasa vs Anton Chekhov",
-  "Bogota (Los Lagartos): Cristian Rodriguez vs Patricio Alvarado",
-  "RC Deportivo A Coruña vs. FC Barcelona - More Markets",
-  "Bitcoin above ___ on November 29?",
-  "Arsenal FC vs. Manchester City FC - More Markets",
+  "Prime Minister of Israel after the next election?",
+  "Falcons vs. Vikings",
+  "Giants vs. Colts",
+  "AS Roma vs. AC Monza",
   "What price will Bitcoin hit November 23-29?",
-  "Soma Bay 2: Atharva Sharma vs Egor Agafonov",
+  "Davis Cup: Lorenzo Musetti vs. Rafael Jodar",
+  "H200 average rental price in December 2026?",
   "What price will Bitcoin hit in November?",
-  "Feyenoord Rotterdam vs. AFC Ajax - More Markets",
+  "Next Prime Minister of Sweden",
   "Elon Musk # tweets November 24 - December 1, 2026?",
-  "Sunderland AFC vs. Tottenham Hotspur FC - More Markets"
+  "Feyenoord Rotterdam vs. AFC Ajax - More Markets",
+  "What price will Bitcoin hit in 2026?"
  ]
 }
