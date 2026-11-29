@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T20:28:27.992315+00:00",
+ "ts": "2026-11-29T21:28:00.444275+00:00",
  "pages_fetched": 21,
- "events_total": 2094,
- "sub_markets_total": 49336,
- "single_game_events": 687,
+ "events_total": 2099,
+ "sub_markets_total": 50080,
+ "single_game_events": 666,
  "event_keys": [
   "active",
   "archived",
@@ -170,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "451400.73232",
-  "volume": "9994704.828922",
-  "openInterest": "3195936.2910520006",
+  "liquidity": "1754380.24175",
+  "volume": "10720733.259277",
+  "openInterest": "3304011.019799",
   "createdAt": "2026-11-29T14:39:12.385568Z",
-  "updatedAt": "2026-11-29T20:25:01.769169Z",
-  "competitive": "0.9686168151879117",
-  "volume24hr": "10086633.345409002",
-  "volume1wk": "10086633.345409002",
-  "volume1mo": "10086633.345409002",
-  "volume1yr": "10086633.345409002",
+  "updatedAt": "2026-11-29T21:26:32.417239Z",
+  "competitive": "0.9979790923380155",
+  "volume24hr": "10785645.867232004",
+  "volume1wk": "10785645.867232004",
+  "volume1mo": "10785645.867232004",
+  "volume1yr": "10785645.867232004",
   "enableOrderBook": "True",
-  "liquidityClob": "451400.73232",
+  "liquidityClob": "1754380.24175",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 11>",
@@ -211,7 +211,7 @@
   "active": "True",
   "closed": "True",
   "createdAt": "2026-11-29T14:39:12.61634Z",
-  "updatedAt": "2026-11-29T20:21:33.721492Z",
+  "updatedAt": "2026-11-29T21:21:33.872562Z",
   "closedTime": "2026-11-29 17:03:41.810207+00",
   "new": "False",
   "featured": "False",
@@ -230,10 +230,10 @@
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-29",
   "hasReviewedDates": "True",
-  "volume24hr": "2433627.478763001",
-  "volume1wk": "2433627.478763001",
-  "volume1mo": "2433627.478763001",
-  "volume1yr": "2433627.478763001",
+  "volume24hr": "2433627.4787630006",
+  "volume1wk": "2433627.4787630006",
+  "volume1mo": "2433627.4787630006",
+  "volume1yr": "2433627.4787630006",
   "gameStartTime": "2026-11-29 15:20:00+00"
  },
  "multi_option_event": {
@@ -247,7 +247,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.735\", \"0.265\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -256,7 +256,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.855\", \"0.145\"]",
+    "outcomePrices": "[\"0.445\", \"0.555\"]",
     "closed": "False"
    },
    {
@@ -274,7 +274,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.5\", \"0.5\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -289,14 +289,14 @@
   ]
  },
  "category_distribution": {
-  "sports": 715,
-  "tech": 530,
-  "economy": 102,
-  "crypto": 149,
-  "culture": 95,
-  "politics": 245,
-  "geopolitics": 200,
-  "(空)": 58
+  "sports": 700,
+  "tech": 544,
+  "economy": 100,
+  "crypto": 150,
+  "culture": 93,
+  "politics": 251,
+  "geopolitics": 204,
+  "(空)": 57
  },
  "tag_samples": [
   {
@@ -355,22 +355,20 @@
    ]
   },
   {
-   "title": "Fed Decision in December?",
-   "tags": [
-    "Fed",
-    "fomc",
-    "Trump",
-    "Economy",
-    "Fed Rates",
-    "Kevin Warsh"
-   ]
-  },
-  {
    "title": "Jets vs. Dolphins",
    "tags": [
     "Sports",
     "NFL",
     "Games"
+   ]
+  },
+  {
+   "title": "Lakers vs. Grizzlies",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
    ]
   }
  ],
@@ -381,24 +379,24 @@
   "Giants vs. Colts",
   "Falcons vs. Vikings",
   "Spain General Election Winner",
-  "Fed Decision in December?",
   "Jets vs. Dolphins",
-  "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen - More Markets",
-  "Titans vs. Jaguars",
-  "Next French Presidential Election",
-  "Saints vs. Bengals",
-  "What price will Bitcoin hit on November 29?",
-  "Patriots vs. Chargers",
   "Lakers vs. Grizzlies",
-  "UEFA Europa League: 2027 Champion",
-  "Raiders vs. Browns",
   "Seahawks vs. 49ers",
-  "What price will Bitcoin hit November 23-29?",
-  "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+  "Fed Decision in December?",
+  "Titans vs. Jaguars",
+  "Saints vs. Bengals",
+  "Patriots vs. Chargers",
+  "Next French Presidential Election",
   "Como 1907 vs. Juventus FC",
+  "What price will Bitcoin hit on November 29?",
+  "Heat vs. Cavaliers",
+  "Raiders vs. Browns",
+  "UEFA Europa League: 2027 Champion",
   "Elon Musk # tweets November 24 - December 1, 2026?",
+  "Celtics vs. Spurs",
+  "What price will Bitcoin hit November 23-29?",
   "What price will Bitcoin hit in November?",
-  "H200 average rental price in December 2026?",
-  "What price will Bitcoin hit in 2026?"
+  "Como 1907 vs. Juventus FC - More Markets",
+  "Commanders vs. Cardinals"
  ]
 }
