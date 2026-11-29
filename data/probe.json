@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T18:22:34.786976+00:00",
+ "ts": "2026-11-29T19:35:19.357335+00:00",
  "pages_fetched": 21,
  "events_total": 2100,
- "sub_markets_total": 50263,
- "single_game_events": 771,
+ "sub_markets_total": 50098,
+ "single_game_events": 738,
  "event_keys": [
   "active",
   "archived",
@@ -170,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1438924.94531",
-  "volume": "6896640.011048001",
-  "openInterest": "3040551.4464539997",
+  "liquidity": "1711013.20046",
+  "volume": "8747611.723893",
+  "openInterest": "3238234.3294299995",
   "createdAt": "2026-11-29T14:39:12.385568Z",
-  "updatedAt": "2026-11-29T18:19:40.100509Z",
-  "competitive": "0.9997750506136119",
-  "volume24hr": "6985986.177118999",
-  "volume1wk": "6985986.177118999",
-  "volume1mo": "6985986.177118999",
-  "volume1yr": "6985986.177118999",
+  "updatedAt": "2026-11-29T19:31:34.557649Z",
+  "competitive": "0.9987764987889834",
+  "volume24hr": "8759131.587246",
+  "volume1wk": "8759131.587246",
+  "volume1mo": "8759131.587246",
+  "volume1yr": "8759131.587246",
   "enableOrderBook": "True",
-  "liquidityClob": "1438924.94531",
+  "liquidityClob": "1711013.20046",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 11>",
@@ -211,7 +211,7 @@
   "active": "True",
   "closed": "True",
   "createdAt": "2026-11-29T14:39:12.61634Z",
-  "updatedAt": "2026-11-29T18:07:32.944492Z",
+  "updatedAt": "2026-11-29T19:21:32.514097Z",
   "closedTime": "2026-11-29 17:03:41.810207+00",
   "new": "False",
   "featured": "False",
@@ -230,42 +230,24 @@
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-29",
   "hasReviewedDates": "True",
-  "volume24hr": "2433627.478762999",
-  "volume1wk": "2433627.478762999",
-  "volume1mo": "2433627.478762999",
-  "volume1yr": "2433627.478762999",
+  "volume24hr": "2433627.478763",
+  "volume1wk": "2433627.478763",
+  "volume1mo": "2433627.478763",
+  "volume1yr": "2433627.478763",
   "gameStartTime": "2026-11-29 15:20:00+00"
  },
  "multi_option_event": {
   "title": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
   "slug": "dota2-liquid-ty-2026-11-29",
-  "n_sub": 10,
+  "n_sub": 8,
   "sub_markets": [
-   {
-    "question": "Dota 2: Team Liquid vs Team Yandex - Game 2 Winner",
-    "groupItemTitle": "Game 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Dota 2: Team Liquid vs Team Yandex - Game 3 Winner",
-    "groupItemTitle": "Game 3 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.435\", \"0.565\"]",
-    "closed": "False"
-   },
    {
     "question": "Dota 2: Team Liquid vs Team Yandex - Game 4 Winner",
     "groupItemTitle": "Game 4 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.485\", \"0.515\"]",
+    "outcomePrices": "[\"0.455\", \"0.545\"]",
     "closed": "False"
    },
    {
@@ -274,7 +256,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.825\", \"0.175\"]",
+    "outcomePrices": "[\"0.715\", \"0.285\"]",
     "closed": "False"
    },
    {
@@ -283,20 +265,38 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.56\", \"0.44\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Games Total: O/U 4.5",
+    "groupItemTitle": "O/U 4.5 Games",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.535\", \"0.465\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Game Handicap: TY (-2.5) vs Team Liquid (+2.5)",
+    "groupItemTitle": "Game Handicap: TY (-2.5) vs Team Liquid (+2.5)",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 793,
-  "tech": 500,
-  "economy": 98,
-  "crypto": 133,
-  "culture": 92,
-  "politics": 237,
-  "geopolitics": 190,
-  "(空)": 57
+  "sports": 767,
+  "tech": 511,
+  "economy": 97,
+  "crypto": 139,
+  "culture": 95,
+  "politics": 242,
+  "geopolitics": 191,
+  "(空)": 58
  },
  "tag_samples": [
   {
@@ -306,16 +306,6 @@
     "Dota 2",
     "Games",
     "Sports"
-   ]
-  },
-  {
-   "title": "Arsenal FC vs. Manchester City FC",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "Premier League",
-    "EPL"
    ]
   },
   {
@@ -330,35 +320,11 @@
    ]
   },
   {
-   "title": "Fed Decision in December?",
-   "tags": [
-    "Fed",
-    "fomc",
-    "Trump",
-    "Economy",
-    "Fed Rates",
-    "Kevin Warsh"
-   ]
-  },
-  {
-   "title": "Arsenal FC vs. Manchester City FC - More Markets",
+   "title": "Ravens vs. Texans",
    "tags": [
     "Sports",
-    "Games",
-    "Soccer",
-    "Premier League",
-    "EPL"
-   ]
-  },
-  {
-   "title": "Next French Presidential Election",
-   "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
-    "Politics",
-    "Global Elections"
+    "NFL",
+    "Games"
    ]
   },
   {
@@ -370,7 +336,37 @@
    ]
   },
   {
+   "title": "Fed Decision in December?",
+   "tags": [
+    "Fed",
+    "fomc",
+    "Trump",
+    "Economy",
+    "Fed Rates",
+    "Kevin Warsh"
+   ]
+  },
+  {
    "title": "Falcons vs. Vikings",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Spain General Election Winner",
+   "tags": [
+    "Spain",
+    "World",
+    "Politics",
+    "Elections",
+    "Main Election",
+    "Global Elections"
+   ]
+  },
+  {
+   "title": "Jets vs. Dolphins",
    "tags": [
     "Sports",
     "NFL",
@@ -380,29 +376,29 @@
  ],
  "top_titles": [
   "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
-  "Arsenal FC vs. Manchester City FC",
   "Next Prime Minister of Spain?",
-  "Fed Decision in December?",
-  "Arsenal FC vs. Manchester City FC - More Markets",
-  "Next French Presidential Election",
+  "Ravens vs. Texans",
   "Giants vs. Colts",
+  "Fed Decision in December?",
   "Falcons vs. Vikings",
   "Spain General Election Winner",
-  "Ravens vs. Texans",
-  "AS Roma vs. AC Monza",
   "Jets vs. Dolphins",
-  "Raiders vs. Browns",
-  "What price will Bitcoin hit on November 29?",
-  "UEFA Europa League: 2027 Champion",
-  "Prime Minister of Israel after the next election?",
-  "Davis Cup: Lorenzo Musetti vs. Rafael Jodar",
-  "Elon Musk # tweets November 24 - December 1, 2026?",
-  "What price will Bitcoin hit November 23-29?",
-  "Saints vs. Bengals",
-  "Next Prime Minister of Sweden",
+  "Next French Presidential Election",
   "Titans vs. Jaguars",
+  "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen - More Markets",
+  "What price will Bitcoin hit on November 29?",
+  "Saints vs. Bengals",
+  "UEFA Europa League: 2027 Champion",
+  "Raiders vs. Browns",
+  "What price will Bitcoin hit November 23-29?",
+  "Elon Musk # tweets November 24 - December 1, 2026?",
   "What price will Bitcoin hit in November?",
+  "Prime Minister of Israel after the next election?",
+  "What price will Bitcoin hit in 2026?",
+  "RC Celta de Vigo vs. Villarreal CF",
+  "Fenerbahçe SK vs. Erzurumspor FK - More Markets",
   "H200 average rental price in December 2026?",
-  "Fenerbahçe SK vs. Erzurumspor FK - More Markets"
+  "NBA: 2027 Champion",
+  "Next Prime Minister of Sweden"
  ]
 }
