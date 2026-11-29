@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T21:28:00.444275+00:00",
+ "ts": "2026-11-29T22:26:48.286121+00:00",
  "pages_fetched": 21,
- "events_total": 2099,
- "sub_markets_total": 50080,
- "single_game_events": 666,
+ "events_total": 2100,
+ "sub_markets_total": 48476,
+ "single_game_events": 631,
  "event_keys": [
   "active",
   "archived",
@@ -170,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1754380.24175",
-  "volume": "10720733.259277",
-  "openInterest": "3304011.019799",
+  "liquidity": "133312.56242",
+  "volume": "12266822.581584001",
+  "openInterest": "3344381.0214259997",
   "createdAt": "2026-11-29T14:39:12.385568Z",
-  "updatedAt": "2026-11-29T21:26:32.417239Z",
-  "competitive": "0.9979790923380155",
-  "volume24hr": "10785645.867232004",
-  "volume1wk": "10785645.867232004",
-  "volume1mo": "10785645.867232004",
-  "volume1yr": "10785645.867232004",
+  "updatedAt": "2026-11-29T22:26:37.262128Z",
+  "competitive": "0.8215873725307192",
+  "volume24hr": "12472309.185840005",
+  "volume1wk": "12472309.185840005",
+  "volume1mo": "12472309.185840005",
+  "volume1yr": "12472309.185840005",
   "enableOrderBook": "True",
-  "liquidityClob": "1754380.24175",
+  "liquidityClob": "133312.56242",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 11>",
@@ -207,11 +207,11 @@
   "description": "This market refers to the Dota 2 Grand Final match between Team Liquid and Team Yandex in the BLAST Slam Playoffs, initially scheduled for November 29, 2026 at ",
   "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
   "outcomePrices": "[\"1\", \"0\"]",
-  "volume": "2433627.4787629996",
+  "volume": "2433627.478763",
   "active": "True",
   "closed": "True",
   "createdAt": "2026-11-29T14:39:12.61634Z",
-  "updatedAt": "2026-11-29T21:21:33.872562Z",
+  "updatedAt": "2026-11-29T22:21:33.099522Z",
   "closedTime": "2026-11-29 17:03:41.810207+00",
   "new": "False",
   "featured": "False",
@@ -226,7 +226,7 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "resolved",
-  "volumeNum": "2433627.4787629996",
+  "volumeNum": "2433627.478763",
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-29",
   "hasReviewedDates": "True",
@@ -239,24 +239,15 @@
  "multi_option_event": {
   "title": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
   "slug": "dota2-liquid-ty-2026-11-29",
-  "n_sub": 8,
+  "n_sub": 7,
   "sub_markets": [
-   {
-    "question": "Dota 2: Team Liquid vs Team Yandex - Game 4 Winner",
-    "groupItemTitle": "Game 4 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
    {
     "question": "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
     "groupItemTitle": "Match Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.445\", \"0.555\"]",
+    "outcomePrices": "[\"0.994\", \"0.006\"]",
     "closed": "False"
    },
    {
@@ -285,18 +276,27 @@
     "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
+   },
+   {
+    "question": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
+    "groupItemTitle": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 700,
-  "tech": 544,
-  "economy": 100,
-  "crypto": 150,
-  "culture": 93,
+  "sports": 677,
+  "tech": 552,
+  "economy": 102,
+  "crypto": 158,
+  "culture": 94,
   "politics": 251,
-  "geopolitics": 204,
-  "(空)": 57
+  "geopolitics": 208,
+  "(空)": 58
  },
  "tag_samples": [
   {
@@ -321,6 +321,14 @@
   },
   {
    "title": "Ravens vs. Texans",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Seahawks vs. 49ers",
    "tags": [
     "Sports",
     "NFL",
@@ -355,14 +363,6 @@
    ]
   },
   {
-   "title": "Jets vs. Dolphins",
-   "tags": [
-    "Sports",
-    "NFL",
-    "Games"
-   ]
-  },
-  {
    "title": "Lakers vs. Grizzlies",
    "tags": [
     "Sports",
@@ -376,27 +376,27 @@
   "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
   "Next Prime Minister of Spain?",
   "Ravens vs. Texans",
+  "Seahawks vs. 49ers",
   "Giants vs. Colts",
   "Falcons vs. Vikings",
   "Spain General Election Winner",
-  "Jets vs. Dolphins",
   "Lakers vs. Grizzlies",
-  "Seahawks vs. 49ers",
-  "Fed Decision in December?",
-  "Titans vs. Jaguars",
-  "Saints vs. Bengals",
   "Patriots vs. Chargers",
-  "Next French Presidential Election",
-  "Como 1907 vs. Juventus FC",
-  "What price will Bitcoin hit on November 29?",
+  "Fed Decision in December?",
   "Heat vs. Cavaliers",
-  "Raiders vs. Browns",
-  "UEFA Europa League: 2027 Champion",
-  "Elon Musk # tweets November 24 - December 1, 2026?",
   "Celtics vs. Spurs",
+  "Next French Presidential Election",
+  "What price will Bitcoin hit on November 29?",
+  "Commanders vs. Cardinals",
+  "Raiders vs. Browns",
   "What price will Bitcoin hit November 23-29?",
+  "Elon Musk # tweets November 24 - December 1, 2026?",
+  "UEFA Europa League: 2027 Champion",
+  "Pelicans vs. Trail Blazers",
   "What price will Bitcoin hit in November?",
-  "Como 1907 vs. Juventus FC - More Markets",
-  "Commanders vs. Cardinals"
+  "Suns vs. Jazz",
+  "H200 average rental price in December 2026?",
+  "NBA: 2027 Champion",
+  "EC Vitória vs. Santos FC"
  ]
 }
