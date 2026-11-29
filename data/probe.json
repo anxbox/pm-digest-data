@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-28T23:21:26.176261+00:00",
+ "ts": "2026-11-29T00:20:47.896585+00:00",
  "pages_fetched": 21,
- "events_total": 2098,
- "sub_markets_total": 51265,
- "single_game_events": 754,
+ "events_total": 2100,
+ "sub_markets_total": 50384,
+ "single_game_events": 707,
  "event_keys": [
   "active",
   "archived",
@@ -167,19 +167,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4567864.8907",
-  "volume": "69576487.608111",
-  "openInterest": "10062906.54249",
+  "liquidity": "4466751.97825",
+  "volume": "69625232.09029199",
+  "openInterest": "10047900.393654998",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-11-28T23:19:32.834685Z",
+  "updatedAt": "2026-11-29T00:15:34.301517Z",
   "competitive": "0.8347071221385196",
-  "volume24hr": "2432095.271671",
-  "volume1wk": "20287222.420937996",
-  "volume1mo": "62878472.243203",
-  "volume1yr": "69576887.608111",
+  "volume24hr": "2354529.228993",
+  "volume1wk": "20342763.277473",
+  "volume1mo": "62936254.40738",
+  "volume1yr": "69637339.800292",
   "enableOrderBook": "True",
-  "liquidityClob": "4567864.8907",
+  "liquidityClob": "4466751.97825",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +198,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "443612.8734",
+  "liquidity": "428953.97007",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "10071232.812415997",
+  "volume": "10088181.020416",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-11-28T23:19:21.185052Z",
+  "updatedAt": "2026-11-29T00:15:21.373413Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +222,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "10071232.812415997",
-  "liquidityNum": "443612.8734",
+  "volumeNum": "10088181.020416",
+  "liquidityNum": "428953.97007",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "154854.305",
-  "volume1wk": "2171501.4907869995",
-  "volume1mo": "8886089.411253",
-  "volume1yr": "10071232.812415998",
+  "volume24hr": "168743.393",
+  "volume1wk": "2193931.586787",
+  "volume1mo": "8908568.059253",
+  "volume1yr": "10093751.500416",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -286,13 +286,13 @@
   ]
  },
  "category_distribution": {
-  "economy": 107,
-  "sports": 776,
-  "tech": 494,
+  "economy": 108,
+  "sports": 749,
+  "tech": 502,
   "crypto": 140,
-  "politics": 230,
-  "culture": 106,
-  "geopolitics": 196,
+  "politics": 238,
+  "culture": 108,
+  "geopolitics": 206,
   "(空)": 49
  },
  "tag_samples": [
@@ -309,6 +309,15 @@
   },
   {
    "title": "Magic vs. Wizards",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
+   "title": "Nets vs. Hornets",
    "tags": [
     "Sports",
     "NBA",
@@ -339,28 +348,11 @@
    ]
   },
   {
-   "title": "Duke vs. Wake Forest",
+   "title": "Kansas vs. Oklahoma State",
    "tags": [
     "Sports",
     "CFB",
     "Games"
-   ]
-  },
-  {
-   "title": "USC vs. UCLA",
-   "tags": [
-    "Sports",
-    "CFB",
-    "Games"
-   ]
-  },
-  {
-   "title": "Nets vs. Hornets",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
    ]
   },
   {
@@ -373,33 +365,41 @@
     "Israel",
     "Geopolitics"
    ]
+  },
+  {
+   "title": "Tennessee vs. Vanderbilt",
+   "tags": [
+    "Sports",
+    "CFB",
+    "Games"
+   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "Magic vs. Wizards",
+  "Nets vs. Hornets",
   "Next French Presidential Election",
   "Next Prime Minister of Spain?",
-  "Duke vs. Wake Forest",
-  "USC vs. UCLA",
-  "Nets vs. Hornets",
+  "Kansas vs. Oklahoma State",
   "Prime Minister of Israel after the next election?",
+  "Tennessee vs. Vanderbilt",
   "Predict.fun FDV above ___ one day after launch?",
+  "Pacers vs. Bulls",
   "What price will Bitcoin hit on November 28?",
   "Raiders vs. Browns",
+  "Thunder vs. Bucks",
   "What price will Bitcoin hit in November?",
   "Presidential Election Winner 2028",
   "Spain General Election Winner",
   "B200 average rental price in December 2026?",
-  "Thunder vs. Bucks",
-  "UEFA Champions League: 2027 Champion",
   "UEFA Europa League: 2027 Champion",
   "2026 Taiwanese Local Elections: Party Winner",
+  "UEFA Champions League: 2027 Champion",
   "NBA: 2027 Champion",
   "What price will Bitcoin hit in 2026?",
+  "Lightning vs. Panthers",
   "2026 Taipei Mayoral Election: Margin of Victory",
-  "Democratic Presidential Nominee 2028",
-  "SE Palmeiras vs. Estudiantes de La Plata - More Markets",
-  "SE Palmeiras vs. Estudiantes de La Plata"
+  "76ers vs. Rockets"
  ]
 }
