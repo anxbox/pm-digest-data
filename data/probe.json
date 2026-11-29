@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T11:29:11.801984+00:00",
+ "ts": "2026-11-29T12:30:11.661304+00:00",
  "pages_fetched": 21,
- "events_total": 2094,
- "sub_markets_total": 48039,
- "single_game_events": 799,
+ "events_total": 2100,
+ "sub_markets_total": 48372,
+ "single_game_events": 820,
  "event_keys": [
   "active",
   "archived",
@@ -170,21 +170,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "584419.86268",
-  "volume": "3437482.5744919996",
-  "openInterest": "2313480.194474",
+  "liquidity": "460910.13519",
+  "volume": "4562204.532785",
+  "openInterest": "3469666.2413540003",
   "createdAt": "2026-11-28T15:25:40.08932Z",
-  "updatedAt": "2026-11-29T11:27:24.895476Z",
-  "competitive": "0.9999000099990001",
-  "volume24hr": "3542217.8395520006",
-  "volume1wk": "3542217.8395520006",
-  "volume1mo": "3542217.8395520006",
-  "volume1yr": "3542217.8395520006",
+  "updatedAt": "2026-11-29T12:29:49.073666Z",
+  "competitive": "0.9999750006249843",
+  "volume24hr": "5697402.612762",
+  "volume1wk": "5697402.612762",
+  "volume1mo": "5697402.612762",
+  "volume1yr": "5697402.612762",
   "enableOrderBook": "True",
-  "liquidityClob": "584419.86268",
+  "liquidityClob": "460910.13519",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 21>",
+  "markets": "<list 24>",
   "series": "<list 1>",
   "tags": "<list 8>",
   "cyom": "False",
@@ -207,11 +207,11 @@
   "description": "This market refers to the Counter-Strike Round 3 match between Imperial and PVISION in the PGL Major Singapore Stage 2, initially scheduled for November 29, 202",
   "outcomes": "[\"Imperial\", \"PVISION\"]",
   "outcomePrices": "[\"1\", \"0\"]",
-  "volume": "939922.4563229998",
+  "volume": "939922.456323",
   "active": "True",
   "closed": "True",
   "createdAt": "2026-11-28T15:25:40.4838Z",
-  "updatedAt": "2026-11-29T11:21:32.578Z",
+  "updatedAt": "2026-11-29T12:07:32.702347Z",
   "closedTime": "2026-11-29 11:15:09.935155+00",
   "new": "False",
   "featured": "False",
@@ -226,11 +226,11 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "resolved",
-  "volumeNum": "939922.4563229998",
+  "volumeNum": "939922.456323",
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-28",
   "hasReviewedDates": "True",
-  "volume24hr": "939922.4563229999",
+  "volume24hr": "939922.456323",
   "volume1wk": "939922.4563229999",
   "volume1mo": "939922.4563229999",
   "volume1yr": "939922.4563229999",
@@ -239,24 +239,15 @@
  "multi_option_event": {
   "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
   "slug": "cs2-imp11-pv-2026-11-29",
-  "n_sub": 12,
+  "n_sub": 8,
   "sub_markets": [
-   {
-    "question": "Counter-Strike: Imperial vs PVISION - Map 2 Winner",
-    "groupItemTitle": "Map 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Imperial\", \"PVISION\"]",
-    "outcomePrices": "[\"0.515\", \"0.485\"]",
-    "closed": "False"
-   },
    {
     "question": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
     "groupItemTitle": "Match Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Imperial\", \"PVISION\"]",
-    "outcomePrices": "[\"0.655\", \"0.345\"]",
+    "outcomePrices": "[\"0.565\", \"0.435\"]",
     "closed": "False"
    },
    {
@@ -265,7 +256,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.465\", \"0.535\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -278,25 +269,34 @@
     "closed": "False"
    },
    {
-    "question": "Map 2 Rounds Handicap: PVISION (-3.5) vs Imperial (+3.5)",
-    "groupItemTitle": "Map 2 Rounds Handicap: PVISION (-3.5) vs Imperial (+3.5)",
+    "question": "Map 3 Total Rounds: Over/Under 21.5",
+    "groupItemTitle": "Map 3 Total Rounds: Over/Under 21.5",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.455\", \"0.545\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Map 3 Rounds Handicap: PVISION (-3.5) vs Imperial (+3.5)",
+    "groupItemTitle": "Map 3 Rounds Handicap: PVISION (-3.5) vs Imperial (+3.5)",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"PVISION\", \"Imperial\"]",
-    "outcomePrices": "[\"0.445\", \"0.555\"]",
+    "outcomePrices": "[\"0.47\", \"0.53\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 809,
-  "economy": 98,
-  "tech": 501,
-  "crypto": 143,
-  "politics": 217,
-  "culture": 95,
-  "geopolitics": 183,
-  "(空)": 48
+  "sports": 824,
+  "economy": 97,
+  "tech": 493,
+  "crypto": 138,
+  "politics": 231,
+  "culture": 91,
+  "geopolitics": 179,
+  "(空)": 47
  },
  "tag_samples": [
   {
@@ -322,6 +322,15 @@
    ]
   },
   {
+   "title": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
    "title": "Fed Decision in December?",
    "tags": [
     "Fed",
@@ -333,15 +342,6 @@
    ]
   },
   {
-   "title": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
    "title": "Next Prime Minister of Spain?",
    "tags": [
     "Spain",
@@ -350,6 +350,14 @@
     "parliament",
     "Main Election",
     "Pedro Sanchez"
+   ]
+  },
+  {
+   "title": "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
    ]
   },
   {
@@ -373,42 +381,33 @@
     "Israel",
     "Geopolitics"
    ]
-  },
-  {
-   "title": "Predict.fun FDV above ___ one day after launch?",
-   "tags": [
-    "Crypto",
-    "FDV",
-    "Pre-Market",
-    "Predict.fun"
-   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
   "Counter-Strike: FUT Esports vs Astralis (BO3) - PGL Major Singapore Stage 2",
-  "Fed Decision in December?",
   "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
+  "Fed Decision in December?",
   "Next Prime Minister of Spain?",
+  "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
   "Next French Presidential Election",
   "Prime Minister of Israel after the next election?",
   "Predict.fun FDV above ___ one day after launch?",
   "Raiders vs. Browns",
   "Spain General Election Winner",
-  "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
+  "Udinese Calcio vs. ACF Fiorentina",
   "Presidential Election Winner 2028",
   "Bitcoin above ___ on November 29?",
   "What price will Bitcoin hit on November 29?",
-  "NBA: 2027 Champion",
+  "Everton FC vs. Liverpool FC - More Markets",
   "What price will Bitcoin hit November 23-29?",
-  "Elon Musk # tweets November 24 - December 1, 2026?",
+  "NBA: 2027 Champion",
+  "England Tour of Australia T20s: Australia vs England",
+  "Everton FC vs. Liverpool FC",
   "What price will Bitcoin hit in November?",
-  "2026 Taiwanese Local Elections: Party Winner",
+  "Elon Musk # tweets November 24 - December 1, 2026?",
+  "Udinese Calcio vs. ACF Fiorentina - More Markets",
   "B200 average rental price in December 2026?",
-  "Harrogate Town AFC vs. Yeovil Town FC",
-  "H200 average rental price in December 2026?",
-  "Trump out as President before 2027?",
-  "H100 average rental price in June 2027?",
-  "England Tour of Australia T20s: Australia vs England"
+  "Harrogate Town AFC vs. Yeovil Town FC"
  ]
 }
