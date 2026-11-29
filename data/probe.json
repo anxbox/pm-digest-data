@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T17:26:25.632424+00:00",
+ "ts": "2026-11-29T18:22:34.786976+00:00",
  "pages_fetched": 21,
- "events_total": 2082,
- "sub_markets_total": 50326,
- "single_game_events": 805,
+ "events_total": 2100,
+ "sub_markets_total": 50263,
+ "single_game_events": 771,
  "event_keys": [
   "active",
   "archived",
@@ -170,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "376245.09564",
-  "volume": "5765901.523185001",
-  "openInterest": "2753907.7155110002",
+  "liquidity": "1438924.94531",
+  "volume": "6896640.011048001",
+  "openInterest": "3040551.4464539997",
   "createdAt": "2026-11-29T14:39:12.385568Z",
-  "updatedAt": "2026-11-29T17:26:15.741754Z",
-  "competitive": "1",
-  "volume24hr": "5955301.599766999",
-  "volume1wk": "5955301.599766999",
-  "volume1mo": "5955301.599766999",
-  "volume1yr": "5955301.599766999",
+  "updatedAt": "2026-11-29T18:19:40.100509Z",
+  "competitive": "0.9997750506136119",
+  "volume24hr": "6985986.177118999",
+  "volume1wk": "6985986.177118999",
+  "volume1mo": "6985986.177118999",
+  "volume1yr": "6985986.177118999",
   "enableOrderBook": "True",
-  "liquidityClob": "376245.09564",
+  "liquidityClob": "1438924.94531",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 11>",
@@ -211,7 +211,7 @@
   "active": "True",
   "closed": "True",
   "createdAt": "2026-11-29T14:39:12.61634Z",
-  "updatedAt": "2026-11-29T17:21:34.10157Z",
+  "updatedAt": "2026-11-29T18:07:32.944492Z",
   "closedTime": "2026-11-29 17:03:41.810207+00",
   "new": "False",
   "featured": "False",
@@ -230,10 +230,10 @@
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-29",
   "hasReviewedDates": "True",
-  "volume24hr": "2433627.4787629987",
-  "volume1wk": "2433627.4787629987",
-  "volume1mo": "2433627.4787629987",
-  "volume1yr": "2433627.4787629987",
+  "volume24hr": "2433627.478762999",
+  "volume1wk": "2433627.478762999",
+  "volume1mo": "2433627.478762999",
+  "volume1yr": "2433627.478762999",
   "gameStartTime": "2026-11-29 15:20:00+00"
  },
  "multi_option_event": {
@@ -247,7 +247,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.365\", \"0.635\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -256,7 +256,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.475\", \"0.525\"]",
+    "outcomePrices": "[\"0.435\", \"0.565\"]",
     "closed": "False"
    },
    {
@@ -265,7 +265,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.5\", \"0.5\"]",
+    "outcomePrices": "[\"0.485\", \"0.515\"]",
     "closed": "False"
    },
    {
@@ -274,7 +274,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.595\", \"0.405\"]",
+    "outcomePrices": "[\"0.825\", \"0.175\"]",
     "closed": "False"
    },
    {
@@ -283,20 +283,20 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.82\", \"0.18\"]",
+    "outcomePrices": "[\"0.56\", \"0.44\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 825,
-  "tech": 480,
-  "economy": 95,
-  "crypto": 134,
-  "politics": 227,
-  "culture": 89,
-  "geopolitics": 178,
-  "(空)": 54
+  "sports": 793,
+  "tech": 500,
+  "economy": 98,
+  "crypto": 133,
+  "culture": 92,
+  "politics": 237,
+  "geopolitics": 190,
+  "(空)": 57
  },
  "tag_samples": [
   {
@@ -309,12 +309,13 @@
    ]
   },
   {
-   "title": "RC Deportivo A Coruña vs. FC Barcelona",
+   "title": "Arsenal FC vs. Manchester City FC",
    "tags": [
     "Sports",
     "Games",
     "Soccer",
-    "La Liga"
+    "Premier League",
+    "EPL"
    ]
   },
   {
@@ -329,16 +330,6 @@
    ]
   },
   {
-   "title": "Arsenal FC vs. Manchester City FC",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "Premier League",
-    "EPL"
-   ]
-  },
-  {
    "title": "Fed Decision in December?",
    "tags": [
     "Fed",
@@ -350,12 +341,13 @@
    ]
   },
   {
-   "title": "RC Deportivo A Coruña vs. FC Barcelona - More Markets",
+   "title": "Arsenal FC vs. Manchester City FC - More Markets",
    "tags": [
     "Sports",
     "Games",
     "Soccer",
-    "La Liga"
+    "Premier League",
+    "EPL"
    ]
   },
   {
@@ -370,41 +362,47 @@
    ]
   },
   {
-   "title": "Arsenal FC vs. Manchester City FC - More Markets",
+   "title": "Giants vs. Colts",
    "tags": [
     "Sports",
-    "Games",
-    "Soccer",
-    "Premier League",
-    "EPL"
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Falcons vs. Vikings",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
    ]
   }
  ],
  "top_titles": [
   "Dota 2: Team Liquid vs Team Yandex (BO5) - BLAST Slam Playoffs",
-  "RC Deportivo A Coruña vs. FC Barcelona",
-  "Next Prime Minister of Spain?",
   "Arsenal FC vs. Manchester City FC",
+  "Next Prime Minister of Spain?",
   "Fed Decision in December?",
-  "RC Deportivo A Coruña vs. FC Barcelona - More Markets",
-  "Next French Presidential Election",
   "Arsenal FC vs. Manchester City FC - More Markets",
-  "Spain General Election Winner",
-  "Raiders vs. Browns",
-  "UEFA Europa League: 2027 Champion",
-  "Predict.fun FDV above ___ one day after launch?",
-  "What price will Bitcoin hit on November 29?",
-  "Prime Minister of Israel after the next election?",
-  "Falcons vs. Vikings",
+  "Next French Presidential Election",
   "Giants vs. Colts",
+  "Falcons vs. Vikings",
+  "Spain General Election Winner",
+  "Ravens vs. Texans",
   "AS Roma vs. AC Monza",
-  "What price will Bitcoin hit November 23-29?",
+  "Jets vs. Dolphins",
+  "Raiders vs. Browns",
+  "What price will Bitcoin hit on November 29?",
+  "UEFA Europa League: 2027 Champion",
+  "Prime Minister of Israel after the next election?",
   "Davis Cup: Lorenzo Musetti vs. Rafael Jodar",
-  "H200 average rental price in December 2026?",
-  "What price will Bitcoin hit in November?",
-  "Next Prime Minister of Sweden",
   "Elon Musk # tweets November 24 - December 1, 2026?",
-  "Feyenoord Rotterdam vs. AFC Ajax - More Markets",
-  "What price will Bitcoin hit in 2026?"
+  "What price will Bitcoin hit November 23-29?",
+  "Saints vs. Bengals",
+  "Next Prime Minister of Sweden",
+  "Titans vs. Jaguars",
+  "What price will Bitcoin hit in November?",
+  "H200 average rental price in December 2026?",
+  "Fenerbahçe SK vs. Erzurumspor FK - More Markets"
  ]
 }
