@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T12:30:11.661304+00:00",
+ "ts": "2026-11-29T13:44:52.971655+00:00",
  "pages_fetched": 21,
  "events_total": 2100,
- "sub_markets_total": 48372,
- "single_game_events": 820,
+ "sub_markets_total": 49124,
+ "single_game_events": 845,
  "event_keys": [
   "active",
   "archived",
@@ -170,21 +170,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "460910.13519",
-  "volume": "4562204.532785",
-  "openInterest": "3469666.2413540003",
+  "liquidity": "1293932.67683",
+  "volume": "6250314.241195999",
+  "openInterest": "3128355.2642230005",
   "createdAt": "2026-11-28T15:25:40.08932Z",
-  "updatedAt": "2026-11-29T12:29:49.073666Z",
-  "competitive": "0.9999750006249843",
-  "volume24hr": "5697402.612762",
-  "volume1wk": "5697402.612762",
-  "volume1mo": "5697402.612762",
-  "volume1yr": "5697402.612762",
+  "updatedAt": "2026-11-29T13:43:34.073601Z",
+  "competitive": "0.8470089994706194",
+  "volume24hr": "6450480.797873999",
+  "volume1wk": "6450480.797873999",
+  "volume1mo": "6450480.797873999",
+  "volume1yr": "6450480.797873999",
   "enableOrderBook": "True",
-  "liquidityClob": "460910.13519",
+  "liquidityClob": "1293932.67683",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 24>",
+  "markets": "<list 29>",
   "series": "<list 1>",
   "tags": "<list 8>",
   "cyom": "False",
@@ -211,7 +211,7 @@
   "active": "True",
   "closed": "True",
   "createdAt": "2026-11-28T15:25:40.4838Z",
-  "updatedAt": "2026-11-29T12:07:32.702347Z",
+  "updatedAt": "2026-11-29T13:37:32.986035Z",
   "closedTime": "2026-11-29 11:15:09.935155+00",
   "new": "False",
   "featured": "False",
@@ -230,7 +230,7 @@
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-28",
   "hasReviewedDates": "True",
-  "volume24hr": "939922.456323",
+  "volume24hr": "939922.4563229999",
   "volume1wk": "939922.4563229999",
   "volume1mo": "939922.4563229999",
   "volume1yr": "939922.4563229999",
@@ -239,7 +239,7 @@
  "multi_option_event": {
   "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
   "slug": "cs2-imp11-pv-2026-11-29",
-  "n_sub": 8,
+  "n_sub": 13,
   "sub_markets": [
    {
     "question": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
@@ -247,7 +247,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Imperial\", \"PVISION\"]",
-    "outcomePrices": "[\"0.565\", \"0.435\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -274,7 +274,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.455\", \"0.545\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -283,35 +283,24 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"PVISION\", \"Imperial\"]",
-    "outcomePrices": "[\"0.47\", \"0.53\"]",
+    "outcomePrices": "[\"0.075\", \"0.925\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 824,
+  "sports": 838,
   "economy": 97,
-  "tech": 493,
-  "crypto": 138,
-  "politics": 231,
-  "culture": 91,
-  "geopolitics": 179,
-  "(空)": 47
+  "tech": 490,
+  "crypto": 143,
+  "politics": 225,
+  "culture": 90,
+  "geopolitics": 172,
+  "(空)": 45
  },
  "tag_samples": [
   {
    "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Swiss Stage"
-   ]
-  },
-  {
-   "title": "Counter-Strike: FUT Esports vs Astralis (BO3) - PGL Major Singapore Stage 2",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -328,6 +317,14 @@
     "Dota 2",
     "Games",
     "Sports"
+   ]
+  },
+  {
+   "title": "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
    ]
   },
   {
@@ -353,14 +350,6 @@
    ]
   },
   {
-   "title": "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ]
-  },
-  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -372,42 +361,51 @@
    ]
   },
   {
-   "title": "Prime Minister of Israel after the next election?",
+   "title": "Everton FC vs. Liverpool FC",
    "tags": [
-    "Main Election",
-    "Israel Election",
-    "Politics",
-    "Middle East",
-    "Israel",
-    "Geopolitics"
+    "Sports",
+    "Games",
+    "Soccer",
+    "Premier League",
+    "EPL"
+   ]
+  },
+  {
+   "title": "Everton FC vs. Liverpool FC - More Markets",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "Premier League",
+    "EPL"
    ]
   }
  ],
  "top_titles": [
   "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
-  "Counter-Strike: FUT Esports vs Astralis (BO3) - PGL Major Singapore Stage 2",
   "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
+  "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
   "Fed Decision in December?",
   "Next Prime Minister of Spain?",
-  "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
   "Next French Presidential Election",
+  "Everton FC vs. Liverpool FC",
+  "Everton FC vs. Liverpool FC - More Markets",
+  "Udinese Calcio vs. ACF Fiorentina - More Markets",
   "Prime Minister of Israel after the next election?",
+  "Crystal Palace FC vs. Hull City AFC - More Markets",
+  "Spain General Election Winner",
   "Predict.fun FDV above ___ one day after launch?",
   "Raiders vs. Browns",
-  "Spain General Election Winner",
-  "Udinese Calcio vs. ACF Fiorentina",
-  "Presidential Election Winner 2028",
-  "Bitcoin above ___ on November 29?",
   "What price will Bitcoin hit on November 29?",
-  "Everton FC vs. Liverpool FC - More Markets",
+  "Bitcoin above ___ on November 29?",
+  "Presidential Election Winner 2028",
   "What price will Bitcoin hit November 23-29?",
+  "What price will Bitcoin hit in November?",
   "NBA: 2027 Champion",
   "England Tour of Australia T20s: Australia vs England",
-  "Everton FC vs. Liverpool FC",
-  "What price will Bitcoin hit in November?",
   "Elon Musk # tweets November 24 - December 1, 2026?",
-  "Udinese Calcio vs. ACF Fiorentina - More Markets",
-  "B200 average rental price in December 2026?",
-  "Harrogate Town AFC vs. Yeovil Town FC"
+  "H200 average rental price in December 2026?",
+  "Brighton & Hove Albion FC vs. Newcastle United FC - More Markets",
+  "B200 average rental price in December 2026?"
  ]
 }
