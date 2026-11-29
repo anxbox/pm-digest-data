@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T19:35:19.357335+00:00",
+ "ts": "2026-11-29T20:28:27.992315+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 50098,
- "single_game_events": 738,
+ "events_total": 2094,
+ "sub_markets_total": 49336,
+ "single_game_events": 687,
  "event_keys": [
   "active",
   "archived",
@@ -170,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1711013.20046",
-  "volume": "8747611.723893",
-  "openInterest": "3238234.3294299995",
+  "liquidity": "451400.73232",
+  "volume": "9994704.828922",
+  "openInterest": "3195936.2910520006",
   "createdAt": "2026-11-29T14:39:12.385568Z",
-  "updatedAt": "2026-11-29T19:31:34.557649Z",
-  "competitive": "0.9987764987889834",
-  "volume24hr": "8759131.587246",
-  "volume1wk": "8759131.587246",
-  "volume1mo": "8759131.587246",
-  "volume1yr": "8759131.587246",
+  "updatedAt": "2026-11-29T20:25:01.769169Z",
+  "competitive": "0.9686168151879117",
+  "volume24hr": "10086633.345409002",
+  "volume1wk": "10086633.345409002",
+  "volume1mo": "10086633.345409002",
+  "volume1yr": "10086633.345409002",
   "enableOrderBook": "True",
-  "liquidityClob": "1711013.20046",
+  "liquidityClob": "451400.73232",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 11>",
@@ -207,11 +207,11 @@
   "description": "This market refers to the Dota 2 Grand Final match between Team Liquid and Team Yandex in the BLAST Slam Playoffs, initially scheduled for November 29, 2026 at ",
   "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
   "outcomePrices": "[\"1\", \"0\"]",
-  "volume": "2433627.4787630006",
+  "volume": "2433627.4787629996",
   "active": "True",
   "closed": "True",
   "createdAt": "2026-11-29T14:39:12.61634Z",
-  "updatedAt": "2026-11-29T19:21:32.514097Z",
+  "updatedAt": "2026-11-29T20:21:33.721492Z",
   "closedTime": "2026-11-29 17:03:41.810207+00",
   "new": "False",
   "featured": "False",
@@ -226,14 +226,14 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "resolved",
-  "volumeNum": "2433627.4787630006",
+  "volumeNum": "2433627.4787629996",
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-29",
   "hasReviewedDates": "True",
-  "volume24hr": "2433627.478763",
-  "volume1wk": "2433627.478763",
-  "volume1mo": "2433627.478763",
-  "volume1yr": "2433627.478763",
+  "volume24hr": "2433627.478763001",
+  "volume1wk": "2433627.478763001",
+  "volume1mo": "2433627.478763001",
+  "volume1yr": "2433627.478763001",
   "gameStartTime": "2026-11-29 15:20:00+00"
  },
  "multi_option_event": {
@@ -247,7 +247,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.455\", \"0.545\"]",
+    "outcomePrices": "[\"0.735\", \"0.265\"]",
     "closed": "False"
    },
    {
@@ -256,7 +256,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Liquid\", \"Team Yandex\"]",
-    "outcomePrices": "[\"0.715\", \"0.285\"]",
+    "outcomePrices": "[\"0.855\", \"0.145\"]",
     "closed": "False"
    },
    {
@@ -274,7 +274,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.535\", \"0.465\"]",
+    "outcomePrices": "[\"0.5\", \"0.5\"]",
     "closed": "False"
    },
    {
@@ -289,13 +289,13 @@
   ]
  },
  "category_distribution": {
-  "sports": 767,
-  "tech": 511,
-  "economy": 97,
-  "crypto": 139,
+  "sports": 715,
+  "tech": 530,
+  "economy": 102,
+  "crypto": 149,
   "culture": 95,
-  "politics": 242,
-  "geopolitics": 191,
+  "politics": 245,
+  "geopolitics": 200,
   "(空)": 58
  },
  "tag_samples": [
@@ -336,17 +336,6 @@
    ]
   },
   {
-   "title": "Fed Decision in December?",
-   "tags": [
-    "Fed",
-    "fomc",
-    "Trump",
-    "Economy",
-    "Fed Rates",
-    "Kevin Warsh"
-   ]
-  },
-  {
    "title": "Falcons vs. Vikings",
    "tags": [
     "Sports",
@@ -366,6 +355,17 @@
    ]
   },
   {
+   "title": "Fed Decision in December?",
+   "tags": [
+    "Fed",
+    "fomc",
+    "Trump",
+    "Economy",
+    "Fed Rates",
+    "Kevin Warsh"
+   ]
+  },
+  {
    "title": "Jets vs. Dolphins",
    "tags": [
     "Sports",
@@ -379,26 +379,26 @@
   "Next Prime Minister of Spain?",
   "Ravens vs. Texans",
   "Giants vs. Colts",
-  "Fed Decision in December?",
   "Falcons vs. Vikings",
   "Spain General Election Winner",
+  "Fed Decision in December?",
   "Jets vs. Dolphins",
-  "Next French Presidential Election",
-  "Titans vs. Jaguars",
   "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen - More Markets",
-  "What price will Bitcoin hit on November 29?",
+  "Titans vs. Jaguars",
+  "Next French Presidential Election",
   "Saints vs. Bengals",
+  "What price will Bitcoin hit on November 29?",
+  "Patriots vs. Chargers",
+  "Lakers vs. Grizzlies",
   "UEFA Europa League: 2027 Champion",
   "Raiders vs. Browns",
+  "Seahawks vs. 49ers",
   "What price will Bitcoin hit November 23-29?",
+  "BV Borussia 09 Dortmund vs. Bayer 04 Leverkusen",
+  "Como 1907 vs. Juventus FC",
   "Elon Musk # tweets November 24 - December 1, 2026?",
   "What price will Bitcoin hit in November?",
-  "Prime Minister of Israel after the next election?",
-  "What price will Bitcoin hit in 2026?",
-  "RC Celta de Vigo vs. Villarreal CF",
-  "Fenerbahçe SK vs. Erzurumspor FK - More Markets",
   "H200 average rental price in December 2026?",
-  "NBA: 2027 Champion",
-  "Next Prime Minister of Sweden"
+  "What price will Bitcoin hit in 2026?"
  ]
 }
