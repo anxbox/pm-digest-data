@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-29T13:44:52.971655+00:00",
+ "ts": "2026-11-29T14:41:55.116598+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 49124,
- "single_game_events": 845,
+ "events_total": 2091,
+ "sub_markets_total": 49639,
+ "single_game_events": 873,
  "event_keys": [
   "active",
   "archived",
@@ -70,7 +70,6 @@
   "automaticallyActive",
   "automaticallyResolved",
   "bestAsk",
-  "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
@@ -153,40 +152,40 @@
   "volumeNum"
  ],
  "sample_event": {
-  "id": "1473514",
-  "ticker": "cs2-imp11-pv-2026-11-29",
-  "slug": "cs2-imp11-pv-2026-11-29",
-  "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
-  "description": "This market refers to the Counter-Strike Round 3 match between Imperial and PVISION in the PGL Major Singapore Stage 2, initially scheduled for November 29, 202",
-  "resolutionSource": "https://www.twitch.tv/pgl_cs2",
-  "startDate": "2026-11-28T15:25:52Z",
-  "creationDate": "2026-11-28T15:27:38.068574Z",
-  "endDate": "2026-11-29T16:05:00Z",
-  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
+  "id": "1473802",
+  "ticker": "dota2-ty-1win-2026-11-29",
+  "slug": "dota2-ty-1win-2026-11-29",
+  "title": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
+  "description": "This market refers to the Dota 2 Lower Bracket Final match between Team Yandex and 1win in the BLAST Slam Playoffs, initially scheduled for November 29, 2026 at",
+  "resolutionSource": "https://www.twitch.tv/BLASTDota",
+  "startDate": "2026-11-28T16:49:23Z",
+  "creationDate": "2026-11-28T16:51:37.760387Z",
+  "endDate": "2026-11-29T16:00:00Z",
+  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "active": "True",
   "closed": "False",
   "archived": "False",
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1293932.67683",
-  "volume": "6250314.241195999",
-  "openInterest": "3128355.2642230005",
-  "createdAt": "2026-11-28T15:25:40.08932Z",
-  "updatedAt": "2026-11-29T13:43:34.073601Z",
-  "competitive": "0.8470089994706194",
-  "volume24hr": "6450480.797873999",
-  "volume1wk": "6450480.797873999",
-  "volume1mo": "6450480.797873999",
-  "volume1yr": "6450480.797873999",
+  "liquidity": "2618312.61365",
+  "volume": "6758346.579837",
+  "openInterest": "2672834.691756",
+  "createdAt": "2026-11-28T16:49:14.993465Z",
+  "updatedAt": "2026-11-29T14:37:36.289397Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "6923049.2866710005",
+  "volume1wk": "6923049.2866710005",
+  "volume1mo": "6923049.2866710005",
+  "volume1yr": "6923049.2866710005",
   "enableOrderBook": "True",
-  "liquidityClob": "1293932.67683",
+  "liquidityClob": "2618312.61365",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 29>",
+  "markets": "<list 6>",
   "series": "<list 1>",
-  "tags": "<list 8>",
+  "tags": "<list 4>",
   "cyom": "False",
   "showAllOutcomes": "True",
   "showMarketImages": "True",
@@ -195,59 +194,59 @@
   "eventDate": "2026-11-29"
  },
  "sample_market": {
-  "id": "7422669",
-  "question": "Counter-Strike: Imperial vs PVISION - Map 1 Winner",
-  "conditionId": "0x005823d2e2b513bee5b2699d5e52c878303d1dbfd83cffbafd6136ac60a5f9be",
-  "slug": "cs2-imp11-pv-2026-11-29-game1",
-  "resolutionSource": "https://hltv.org",
-  "endDate": "2026-11-29T16:05:00Z",
-  "startDate": "2026-11-28T15:25:53Z",
-  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
-  "description": "This market refers to the Counter-Strike Round 3 match between Imperial and PVISION in the PGL Major Singapore Stage 2, initially scheduled for November 29, 202",
-  "outcomes": "[\"Imperial\", \"PVISION\"]",
-  "outcomePrices": "[\"1\", \"0\"]",
-  "volume": "939922.456323",
+  "id": "7424889",
+  "question": "Dota 2: Team Yandex vs 1win - Game 1 Winner",
+  "conditionId": "0xb0a36ca746721a61bd5fb9d8b35be3f53417b115ebae1c7885bc22a0e369dc24",
+  "slug": "dota2-ty-1win-2026-11-29-game1",
+  "resolutionSource": "https://www.dotabuff.com",
+  "endDate": "2026-11-29T16:00:00Z",
+  "startDate": "2026-11-28T16:49:23Z",
+  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+  "description": "This market refers to the Dota 2 Lower Bracket Final match between Team Yandex and 1win in the BLAST Slam Playoffs, initially scheduled for November 29, 2026 at",
+  "outcomes": "[\"Team Yandex\", \"1win\"]",
+  "outcomePrices": "[\"0\", \"1\"]",
+  "volume": "1245760.422777",
   "active": "True",
   "closed": "True",
-  "createdAt": "2026-11-28T15:25:40.4838Z",
-  "updatedAt": "2026-11-29T13:37:32.986035Z",
-  "closedTime": "2026-11-29 11:15:09.935155+00",
+  "createdAt": "2026-11-28T16:49:15.247042Z",
+  "updatedAt": "2026-11-29T14:37:35.408404Z",
+  "closedTime": "2026-11-29 12:05:05.512639+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
   "archived": "False",
   "resolvedBy": "0x65070BE91477460D8A7AeEb94ef92fe056C2f2A7",
   "restricted": "True",
-  "groupItemTitle": "Map 1 Winner",
-  "questionID": "0x7e8ccb56c710668fb7933d1e668305cf37b02cf23322cff115c8082d5328ed5c",
-  "umaEndDate": "2026-11-29 11:15:09.935155+00:00:00",
+  "groupItemTitle": "Game 1 Winner",
+  "questionID": "0x08aadda0c46314a9500c826a4f4eec0a94c8a18b51f275b135acecdcb692c300",
+  "umaEndDate": "2026-11-29 12:05:05.512639+00:00:00",
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "resolved",
-  "volumeNum": "939922.456323",
+  "volumeNum": "1245760.422777",
   "endDateIso": "2026-11-29",
   "startDateIso": "2026-11-28",
   "hasReviewedDates": "True",
-  "volume24hr": "939922.4563229999",
-  "volume1wk": "939922.4563229999",
-  "volume1mo": "939922.4563229999",
-  "volume1yr": "939922.4563229999",
-  "gameStartTime": "2026-11-29 10:05:00+00"
+  "volume24hr": "1245760.4227769997",
+  "volume1wk": "1245760.4227769997",
+  "volume1mo": "1245760.4227769997",
+  "volume1yr": "1245760.4227769997",
+  "gameStartTime": "2026-11-29 10:00:00+00"
  },
  "multi_option_event": {
-  "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
-  "slug": "cs2-imp11-pv-2026-11-29",
-  "n_sub": 13,
+  "title": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
+  "slug": "dota2-ty-1win-2026-11-29",
+  "n_sub": 4,
   "sub_markets": [
    {
-    "question": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
+    "question": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
     "groupItemTitle": "Match Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"Imperial\", \"PVISION\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "outcomes": "[\"Team Yandex\", \"1win\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -260,56 +259,36 @@
     "closed": "False"
    },
    {
-    "question": "Map Handicap: PV (-1.5) vs Imperial (+1.5)",
-    "groupItemTitle": "Map Handicap: PV (-1.5) vs Imperial (+1.5)",
+    "question": "Game Handicap: TY (-1.5) vs 1win (+1.5)",
+    "groupItemTitle": "Game Handicap: TY (-1.5) vs 1win (+1.5)",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"PVISION\", \"Imperial\"]",
+    "outcomes": "[\"Team Yandex\", \"1win\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
-    "question": "Map 3 Total Rounds: Over/Under 21.5",
-    "groupItemTitle": "Map 3 Total Rounds: Over/Under 21.5",
+    "question": "Game Handicap: 1W (-1.5) vs Team Yandex (+1.5)",
+    "groupItemTitle": "Game Handicap: 1W (-1.5) vs Team Yandex (+1.5)",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Map 3 Rounds Handicap: PVISION (-3.5) vs Imperial (+3.5)",
-    "groupItemTitle": "Map 3 Rounds Handicap: PVISION (-3.5) vs Imperial (+3.5)",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"PVISION\", \"Imperial\"]",
-    "outcomePrices": "[\"0.075\", \"0.925\"]",
+    "outcomes": "[\"1win\", \"Team Yandex\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 838,
+  "sports": 861,
   "economy": 97,
-  "tech": 490,
-  "crypto": 143,
-  "politics": 225,
-  "culture": 90,
-  "geopolitics": 172,
-  "(空)": 45
+  "tech": 479,
+  "crypto": 134,
+  "politics": 219,
+  "culture": 86,
+  "geopolitics": 166,
+  "(空)": 49
  },
  "tag_samples": [
-  {
-   "title": "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Swiss Stage"
-   ]
-  },
   {
    "title": "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
    "tags": [
@@ -317,14 +296,6 @@
     "Dota 2",
     "Games",
     "Sports"
-   ]
-  },
-  {
-   "title": "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
    ]
   },
   {
@@ -361,7 +332,7 @@
    ]
   },
   {
-   "title": "Everton FC vs. Liverpool FC",
+   "title": "Crystal Palace FC vs. Hull City AFC - More Markets",
    "tags": [
     "Sports",
     "Games",
@@ -371,41 +342,62 @@
    ]
   },
   {
-   "title": "Everton FC vs. Liverpool FC - More Markets",
+   "title": "Prime Minister of Israel after the next election?",
    "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "Premier League",
-    "EPL"
+    "Main Election",
+    "Israel Election",
+    "Politics",
+    "Middle East",
+    "Israel",
+    "Geopolitics"
+   ]
+  },
+  {
+   "title": "Spain General Election Winner",
+   "tags": [
+    "Spain",
+    "World",
+    "Politics",
+    "Elections",
+    "Main Election",
+    "Global Elections"
+   ]
+  },
+  {
+   "title": "Predict.fun FDV above ___ one day after launch?",
+   "tags": [
+    "Crypto",
+    "FDV",
+    "Pre-Market",
+    "Predict.fun"
    ]
   }
  ],
  "top_titles": [
-  "Counter-Strike: Imperial vs PVISION (BO3) - PGL Major Singapore Stage 2",
   "Dota 2: Team Yandex vs 1win (BO3) - BLAST Slam Playoffs",
-  "Soma Bay 2: Maxim Zhukov vs Pablo Aunion",
   "Fed Decision in December?",
   "Next Prime Minister of Spain?",
   "Next French Presidential Election",
-  "Everton FC vs. Liverpool FC",
-  "Everton FC vs. Liverpool FC - More Markets",
-  "Udinese Calcio vs. ACF Fiorentina - More Markets",
-  "Prime Minister of Israel after the next election?",
   "Crystal Palace FC vs. Hull City AFC - More Markets",
+  "Prime Minister of Israel after the next election?",
   "Spain General Election Winner",
   "Predict.fun FDV above ___ one day after launch?",
   "Raiders vs. Browns",
+  "Sunderland AFC vs. Tottenham Hotspur FC",
   "What price will Bitcoin hit on November 29?",
   "Bitcoin above ___ on November 29?",
+  "Brighton & Hove Albion FC vs. Newcastle United FC - More Markets",
   "Presidential Election Winner 2028",
   "What price will Bitcoin hit November 23-29?",
   "What price will Bitcoin hit in November?",
   "NBA: 2027 Champion",
-  "England Tour of Australia T20s: Australia vs England",
   "Elon Musk # tweets November 24 - December 1, 2026?",
+  "Feyenoord Rotterdam vs. AFC Ajax - More Markets",
   "H200 average rental price in December 2026?",
-  "Brighton & Hove Albion FC vs. Newcastle United FC - More Markets",
-  "B200 average rental price in December 2026?"
+  "RC Deportivo A Coruña vs. FC Barcelona",
+  "B200 average rental price in December 2026?",
+  "What price will Bitcoin hit in 2026?",
+  "Trump out as President before 2027?",
+  "Giants vs. Colts"
  ]
 }
