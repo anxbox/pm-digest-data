@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-30T09:47:09.227986+00:00",
+ "ts": "2026-11-30T11:04:40.192647+00:00",
  "pages_fetched": 21,
  "events_total": 2100,
- "sub_markets_total": 39577,
- "single_game_events": 612,
+ "sub_markets_total": 39304,
+ "single_game_events": 629,
  "event_keys": [
   "active",
   "archived",
@@ -171,19 +171,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "6537203.92433",
-  "volume": "11389834.333401002",
-  "openInterest": "1861620.362506",
+  "liquidity": "6499222.69087",
+  "volume": "11448399.008569999",
+  "openInterest": "1849901.520694",
   "sortBy": "price",
   "createdAt": "2026-06-26T16:49:22.672192Z",
-  "updatedAt": "2026-11-30T09:45:30.948575Z",
-  "competitive": "0.8133777871406599",
-  "volume24hr": "3314747.053174",
-  "volume1wk": "6999616.127618999",
-  "volume1mo": "8817720.275193999",
-  "volume1yr": "11043230.258133",
+  "updatedAt": "2026-11-30T10:59:32.770109Z",
+  "competitive": "0.8114749043271088",
+  "volume24hr": "3307945.8389749997",
+  "volume1wk": "7025226.753896999",
+  "volume1mo": "8827145.767290998",
+  "volume1yr": "11069335.589656",
   "enableOrderBook": "True",
-  "liquidityClob": "6537203.92433",
+  "liquidityClob": "6499222.69087",
   "negRisk": "True",
   "negRiskMarketID": "0x971b5ab82dca4733c3e03c0015db535712119bcc1b52793c0ef1318dce6a6600",
   "commentCount": "206",
@@ -202,18 +202,18 @@
   "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
   "resolutionSource": "",
   "endDate": "2026-11-30T04:59:00Z",
-  "liquidity": "259830.90912",
+  "liquidity": "265876.92272",
   "startDate": "2026-06-26T17:29:45.854411Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-pedro-sanchez-b30c281cfa.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-pedro-sanchez-b30c281cfa.jpg",
   "description": "This market will resolve to the next individual who officially assumes the office of Prime Minister of Spain by March 31, 2028, 11:59 PM ET.\n\nTo count for resol",
   "outcomes": "[\"Yes\", \"No\"]",
-  "outcomePrices": "[\"0.005\", \"0.995\"]",
-  "volume": "4447897.195300002",
+  "outcomePrices": "[\"0.004\", \"0.996\"]",
+  "volume": "4494001.9981579995",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-06-26T16:49:23.262717Z",
-  "updatedAt": "2026-11-30T09:45:20.105355Z",
+  "updatedAt": "2026-11-30T10:59:19.672794Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -226,15 +226,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "4447897.195300002",
-  "liquidityNum": "259830.90912",
+  "volumeNum": "4494001.9981579995",
+  "liquidityNum": "265876.92272",
   "endDateIso": "2026-11-30",
   "startDateIso": "2027-08-22",
   "hasReviewedDates": "True",
-  "volume24hr": "1818346.158204",
-  "volume1wk": "3052848.872402",
-  "volume1mo": "3722471.9685389986",
-  "volume1yr": "4491122.298157998",
+  "volume24hr": "1818165.166755",
+  "volume1wk": "3066500.8182819993",
+  "volume1mo": "3728683.181215999",
+  "volume1yr": "4504894.828157999",
   "clobTokenIds": "[\"22934791699102063598685445058269614352319797541150762608875783028655376245363\", \"35291645172588917457521605652032084946130296187859859151580316412122619317107"
  },
  "multi_option_event": {
@@ -248,7 +248,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.005\", \"0.995\"]",
+    "outcomePrices": "[\"0.004\", \"0.996\"]",
     "closed": "False"
    },
    {
@@ -290,14 +290,14 @@
   ]
  },
  "category_distribution": {
-  "tech": 500,
-  "economy": 112,
-  "sports": 660,
-  "culture": 97,
-  "crypto": 163,
-  "politics": 281,
-  "geopolitics": 223,
-  "(空)": 64
+  "tech": 499,
+  "sports": 669,
+  "economy": 113,
+  "culture": 98,
+  "crypto": 151,
+  "politics": 282,
+  "geopolitics": 222,
+  "(空)": 66
  },
  "tag_samples": [
   {
@@ -312,17 +312,6 @@
    ]
   },
   {
-   "title": "Fed Decision in December?",
-   "tags": [
-    "Fed",
-    "fomc",
-    "Trump",
-    "Economy",
-    "Fed Rates",
-    "Kevin Warsh"
-   ]
-  },
-  {
    "title": "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
    "tags": [
     "Esports",
@@ -334,15 +323,6 @@
    ]
   },
   {
-   "title": "Timberwolves vs. Kings",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
-   ]
-  },
-  {
    "title": "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Stage 2",
    "tags": [
     "Esports",
@@ -351,6 +331,26 @@
     "Sports",
     "PGL Major Singapore 2026",
     "Swiss Stage"
+   ]
+  },
+  {
+   "title": "Fed Decision in December?",
+   "tags": [
+    "Fed",
+    "fomc",
+    "Trump",
+    "Economy",
+    "Fed Rates",
+    "Kevin Warsh"
+   ]
+  },
+  {
+   "title": "Timberwolves vs. Kings",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
    ]
   },
   {
@@ -387,29 +387,29 @@
  ],
  "top_titles": [
   "Next Prime Minister of Spain?",
-  "Fed Decision in December?",
   "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
-  "Timberwolves vs. Kings",
   "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Stage 2",
+  "Fed Decision in December?",
+  "Timberwolves vs. Kings",
   "Next French Presidential Election",
   "Elon Musk # tweets November 24 - December 1, 2026?",
   "What price will Bitcoin hit in 2026?",
   "NBA: 2027 Champion",
-  "What price will Bitcoin hit in November?",
   "UEFA Europa League: 2027 Champion",
-  "Bitcoin above ___ on November 30?",
+  "What price will Bitcoin hit in November?",
   "Democratic Presidential Nominee 2028",
+  "Bitcoin above ___ on November 30?",
   "Elon Musk # tweets November 28 - November 30, 2026?",
+  "Chisinau Indoors: Lorenzo Rottoli vs Vladislav Melnic",
   "Next Prime Minister of Sweden",
-  "H200 average rental price in December 2026?",
   "Prime Minister of Israel after the next election?",
   "B300 average rental price in January 2027?",
+  "H200 average rental price in December 2026?",
   "Which math problems will AI solve in 2026?",
+  "What price will Bitcoin hit on November 30?",
   "B300 average rental price in December 2026?",
   "H100 average rental price in January 2027?",
   "Strait of Hormuz traffic returns to normal by November 30?",
-  "US announces end of Iranian blockade by...?",
-  "What price will Bitcoin hit on November 30?",
-  "2026 World Chess Championship: Winner"
+  "US announces end of Iranian blockade by...?"
  ]
 }
