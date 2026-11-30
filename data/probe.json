@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-30T19:59:20.579047+00:00",
+ "ts": "2026-11-30T20:48:30.401556+00:00",
  "pages_fetched": 21,
  "events_total": 2098,
- "sub_markets_total": 41554,
- "single_game_events": 628,
+ "sub_markets_total": 42351,
+ "single_game_events": 627,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4207775.038",
-  "volume": "76514638.64274101",
-  "openInterest": "11192185.338273",
+  "liquidity": "4785858.05248",
+  "volume": "76741576.503852",
+  "openInterest": "11247614.58525",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-11-30T19:59:11.065131Z",
-  "competitive": "0.829419682004641",
-  "volume24hr": "5894845.318597999",
-  "volume1wk": "22774404.848494",
-  "volume1mo": "66729938.761036",
-  "volume1yr": "76519699.96599",
+  "updatedAt": "2026-11-30T20:43:11.639053Z",
+  "competitive": "0.8284832542822228",
+  "volume24hr": "5999421.931824",
+  "volume1wk": "22983871.579192",
+  "volume1mo": "66899521.700429",
+  "volume1yr": "76745002.365142",
   "enableOrderBook": "True",
-  "liquidityClob": "4207775.038",
+  "liquidityClob": "4785858.05248",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "397927.19748",
+  "liquidity": "406364.57688",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "11025477.994749999",
+  "volume": "11048804.60475",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-11-30T19:58:59.009617Z",
+  "updatedAt": "2026-11-30T20:42:59.163089Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "11025477.994749999",
-  "liquidityNum": "397927.19748",
+  "volumeNum": "11048804.60475",
+  "liquidityNum": "406364.57688",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "564574.7223339999",
-  "volume1wk": "2597275.554822",
-  "volume1mo": "9203652.530775",
-  "volume1yr": "11025477.994749999",
+  "volume24hr": "587901.332334",
+  "volume1wk": "2619102.164822",
+  "volume1mo": "9217273.710775",
+  "volume1yr": "11048804.60475",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -261,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.022\", \"0.978\"]",
+    "outcomePrices": "[\"0.0225\", \"0.9775\"]",
     "closed": "False"
    },
    {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9535\", \"0.0465\"]",
+    "outcomePrices": "[\"0.955\", \"0.045\"]",
     "closed": "False"
    },
    {
@@ -279,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0225\", \"0.9775\"]",
+    "outcomePrices": "[\"0.02\", \"0.98\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 104,
-  "crypto": 162,
-  "tech": 521,
-  "sports": 660,
-  "politics": 250,
+  "economy": 106,
+  "crypto": 156,
+  "sports": 664,
+  "tech": 525,
+  "politics": 251,
   "culture": 101,
-  "geopolitics": 211,
-  "(空)": 89
+  "geopolitics": 205,
+  "(空)": 90
  },
  "tag_samples": [
   {
@@ -318,6 +318,15 @@
    ]
   },
   {
+   "title": "Timberwolves vs. Kings",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
    "title": "Next Prime Minister of Spain?",
    "tags": [
     "Spain",
@@ -326,15 +335,6 @@
     "parliament",
     "Main Election",
     "Pedro Sanchez"
-   ]
-  },
-  {
-   "title": "Timberwolves vs. Kings",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
    ]
   },
   {
@@ -380,8 +380,8 @@
  "top_titles": [
   "Fed Decision in December?",
   "What price will Bitcoin hit in 2026?",
-  "Next Prime Minister of Spain?",
   "Timberwolves vs. Kings",
+  "Next Prime Minister of Spain?",
   "Nuggets vs. Pistons",
   "Spurs vs. Bucks",
   "NBA: 2027 Champion",
@@ -390,18 +390,18 @@
   "What price will Bitcoin hit in November?",
   "What price will Bitcoin hit on November 30?",
   "Democratic Presidential Nominee 2028",
-  "Elon Musk # tweets November 24 - December 1, 2026?",
   "Panthers vs. Buccaneers",
+  "Elon Musk # tweets November 24 - December 1, 2026?",
+  "Cagliari Calcio vs. AC Milan",
   "Senators vs. Predators",
   "Lakers vs. Rockets",
-  "Counter-Strike: Leo Team vs Spirit Academy (BO3) - CCT Europe Series #15 Group Stage",
-  "Presidential Election Winner 2028",
   "Prime Minister of Israel after the next election?",
   "Israel x Iran ceasefire continues through...?",
-  "B300 average rental price in January 2027?",
+  "Presidential Election Winner 2028",
+  "Cagliari Calcio vs. AC Milan - More Markets",
   "Celtics vs. Mavericks",
-  "TIME Person of the Year 2026",
-  "Beşiktaş JK vs. Galatasaray SK - More Markets",
-  "RCD Espanyol de Barcelona vs. Getafe CF"
+  "RCD Espanyol de Barcelona vs. Getafe CF",
+  "Beşiktaş JK vs. Galatasaray SK",
+  "TIME Person of the Year 2026"
  ]
 }
