@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-30T06:05:39.569510+00:00",
+ "ts": "2026-11-30T08:00:25.724963+00:00",
  "pages_fetched": 21,
  "events_total": 2100,
- "sub_markets_total": 39066,
- "single_game_events": 563,
+ "sub_markets_total": 39553,
+ "single_game_events": 580,
  "event_keys": [
   "active",
   "archived",
@@ -108,7 +108,6 @@
   "negRiskRequestID",
   "new",
   "oneDayPriceChange",
-  "oneHourPriceChange",
   "oneMonthPriceChange",
   "oneWeekPriceChange",
   "orderMinSize",
@@ -171,22 +170,22 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "5885941.30407",
-  "volume": "11356869.729823",
-  "openInterest": "1875813.7154029997",
+  "liquidity": "6506184.4207",
+  "volume": "11366179.930444",
+  "openInterest": "1868479.793137",
   "sortBy": "price",
   "createdAt": "2026-06-26T16:49:22.672192Z",
-  "updatedAt": "2026-11-30T06:03:30.658402Z",
-  "competitive": "0.8117922566789701",
-  "volume24hr": "3408813.893542",
-  "volume1wk": "6943160.174941",
-  "volume1mo": "8790167.515613",
-  "volume1yr": "10858124.747746998",
+  "updatedAt": "2026-11-30T07:55:30.559009Z",
+  "competitive": "0.814961221088996",
+  "volume24hr": "3373901.7330030007",
+  "volume1wk": "6945656.119932",
+  "volume1mo": "8776259.392920999",
+  "volume1yr": "10998030.011529999",
   "enableOrderBook": "True",
-  "liquidityClob": "5885941.30407",
+  "liquidityClob": "6506184.4207",
   "negRisk": "True",
   "negRiskMarketID": "0x971b5ab82dca4733c3e03c0015db535712119bcc1b52793c0ef1318dce6a6600",
-  "commentCount": "205",
+  "commentCount": "206",
   "markets": "<list 58>",
   "tags": "<list 9>",
   "cyom": "False",
@@ -202,18 +201,18 @@
   "slug": "will-pedro-sanchez-be-the-next-prime-minister-of-spain-20260625005710096",
   "resolutionSource": "",
   "endDate": "2026-11-30T04:59:00Z",
-  "liquidity": "146836.31877",
+  "liquidity": "287871.64858",
   "startDate": "2026-06-26T17:29:45.854411Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-pedro-sanchez-b30c281cfa.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/spain-pm-fade3-pedro-sanchez-b30c281cfa.jpg",
   "description": "This market will resolve to the next individual who officially assumes the office of Prime Minister of Spain by March 31, 2028, 11:59 PM ET.\n\nTo count for resol",
   "outcomes": "[\"Yes\", \"No\"]",
-  "outcomePrices": "[\"0.0065\", \"0.9935\"]",
-  "volume": "4433224.001907",
+  "outcomePrices": "[\"0.0045\", \"0.9955\"]",
+  "volume": "4437829.108157",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-06-26T16:49:23.262717Z",
-  "updatedAt": "2026-11-30T06:03:20.103278Z",
+  "updatedAt": "2026-11-30T07:55:19.667681Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -226,15 +225,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "4433224.001907",
-  "liquidityNum": "146836.31877",
+  "volumeNum": "4437829.108157",
+  "liquidityNum": "287871.64858",
   "endDateIso": "2026-11-30",
   "startDateIso": "2027-08-22",
   "hasReviewedDates": "True",
-  "volume24hr": "1834088.8174720004",
-  "volume1wk": "2996049.526237",
-  "volume1mo": "3682592.398253001",
-  "volume1yr": "4433534.198156999",
+  "volume24hr": "1825801.3371360009",
+  "volume1wk": "3000584.7211109996",
+  "volume1mo": "3673466.4128679987",
+  "volume1yr": "4438437.438156998",
   "clobTokenIds": "[\"22934791699102063598685445058269614352319797541150762608875783028655376245363\", \"35291645172588917457521605652032084946130296187859859151580316412122619317107"
  },
  "multi_option_event": {
@@ -248,7 +247,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0065\", \"0.9935\"]",
+    "outcomePrices": "[\"0.0045\", \"0.9955\"]",
     "closed": "False"
    },
    {
@@ -290,13 +289,13 @@
   ]
  },
  "category_distribution": {
-  "tech": 530,
+  "tech": 502,
+  "sports": 640,
   "economy": 112,
-  "sports": 622,
-  "culture": 99,
-  "crypto": 162,
-  "politics": 280,
-  "geopolitics": 232,
+  "culture": 102,
+  "crypto": 169,
+  "politics": 284,
+  "geopolitics": 228,
   "(空)": 63
  },
  "tag_samples": [
@@ -309,6 +308,17 @@
     "parliament",
     "Main Election",
     "Pedro Sanchez"
+   ]
+  },
+  {
+   "title": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Swiss Stage"
    ]
   },
   {
@@ -332,7 +342,7 @@
    ]
   },
   {
-   "title": "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+   "title": "Counter-Strike: THE ONE vs Nemiga (BO3) - PGL Major Singapore Stage 2",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -372,44 +382,33 @@
     "Crypto",
     "Earn 3.25%"
    ]
-  },
-  {
-   "title": "UEFA Europa League: 2027 Champion",
-   "tags": [
-    "Soccer",
-    "Sports",
-    "UEFA Europa League",
-    "UEL",
-    "Europa League",
-    "UEL Matchday"
-   ]
   }
  ],
  "top_titles": [
   "Next Prime Minister of Spain?",
+  "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
   "Fed Decision in December?",
   "Timberwolves vs. Kings",
-  "Counter-Strike: Liquid vs MIBR (BO3) - PGL Major Singapore Stage 2",
+  "Counter-Strike: THE ONE vs Nemiga (BO3) - PGL Major Singapore Stage 2",
   "Next French Presidential Election",
   "Elon Musk # tweets November 24 - December 1, 2026?",
   "What price will Bitcoin hit in 2026?",
-  "UEFA Europa League: 2027 Champion",
   "What price will Bitcoin hit in November?",
+  "UEFA Europa League: 2027 Champion",
   "NBA: 2027 Champion",
-  "Democratic Presidential Nominee 2028",
   "Bitcoin above ___ on November 30?",
   "Elon Musk # tweets November 28 - November 30, 2026?",
-  "CD Guadalajara vs. CF Pachuca - More Markets",
+  "Democratic Presidential Nominee 2028",
   "H200 average rental price in December 2026?",
-  "CF Cruz Azul vs. Club León FC - More Markets",
   "Next Prime Minister of Sweden",
+  "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
   "B300 average rental price in January 2027?",
   "Prime Minister of Israel after the next election?",
-  "Counter-Strike: FlyQuest vs Eternal Fire (BO3) - PGL Major Singapore Stage 2",
-  "CF Cruz Azul vs. Club León FC",
+  "Counter-Strike: Astralis vs TheMongolz (BO3) - PGL Major Singapore Stage 2",
   "Which math problems will AI solve in 2026?",
   "H100 average rental price in January 2027?",
-  "Counter-Strike: THE ONE vs Nemiga (BO3) - PGL Major Singapore Stage 2",
-  "B300 average rental price in December 2026?"
+  "B300 average rental price in December 2026?",
+  "2026 World Chess Championship: Winner",
+  "Strait of Hormuz traffic returns to normal by November 30?"
  ]
 }
