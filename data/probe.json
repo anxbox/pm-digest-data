@@ -1,9 +1,9 @@
 {
- "ts": "2026-11-30T23:00:20.193531+00:00",
+ "ts": "2026-12-01T00:08:46.042760+00:00",
  "pages_fetched": 21,
- "events_total": 2099,
- "sub_markets_total": 42313,
- "single_game_events": 617,
+ "events_total": 2100,
+ "sub_markets_total": 42244,
+ "single_game_events": 624,
  "event_keys": [
   "active",
   "archived",
@@ -107,7 +107,6 @@
   "negRiskRequestID",
   "new",
   "oneMonthPriceChange",
-  "oneWeekPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -167,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4914241.88415",
-  "volume": "77110473.669586",
-  "openInterest": "11275959.272818001",
+  "liquidity": "4961445.24983",
+  "volume": "77175851.830982",
+  "openInterest": "11309017.351285",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-11-30T22:55:12.909533Z",
-  "competitive": "0.831289573280358",
-  "volume24hr": "6278067.210577",
-  "volume1wk": "23208796.836257998",
-  "volume1mo": "67179647.438047",
-  "volume1yr": "77110524.669586",
+  "updatedAt": "2026-12-01T00:03:11.728252Z",
+  "competitive": "0.8281708955488092",
+  "volume24hr": "6332782.36113",
+  "volume1wk": "23210198.934221998",
+  "volume1mo": "67249576.836087",
+  "volume1yr": "77181937.660982",
   "enableOrderBook": "True",
-  "liquidityClob": "4914241.88415",
+  "liquidityClob": "4961445.24983",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "199081.52406",
+  "liquidity": "212559.16803",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "11264844.59475",
+  "volume": "11264958.644749999",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-11-30T22:54:59.84373Z",
+  "updatedAt": "2026-12-01T00:02:59.347586Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "11264844.59475",
-  "liquidityNum": "199081.52406",
+  "volumeNum": "11264958.644749999",
+  "liquidityNum": "212559.16803",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "793441.3223339999",
-  "volume1wk": "2820814.774822",
-  "volume1mo": "9433056.200775",
-  "volume1yr": "11264844.59475",
+  "volume24hr": "791162.9723339999",
+  "volume1wk": "2790343.018822",
+  "volume1mo": "9433280.250774998",
+  "volume1yr": "11265068.644749997",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -262,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0235\", \"0.9765\"]",
+    "outcomePrices": "[\"0.0215\", \"0.9785\"]",
     "closed": "False"
    },
    {
@@ -271,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9505\", \"0.0495\"]",
+    "outcomePrices": "[\"0.955\", \"0.045\"]",
     "closed": "False"
    },
    {
@@ -286,14 +285,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 111,
-  "crypto": 162,
-  "sports": 665,
-  "tech": 508,
-  "culture": 99,
-  "geopolitics": 212,
-  "politics": 258,
-  "(空)": 84
+  "economy": 106,
+  "sports": 683,
+  "crypto": 154,
+  "tech": 497,
+  "culture": 100,
+  "geopolitics": 211,
+  "politics": 266,
+  "(空)": 83
  },
  "tag_samples": [
   {
@@ -308,6 +307,15 @@
    ]
   },
   {
+   "title": "Nuggets vs. Pistons",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Bitcoin",
@@ -316,15 +324,6 @@
     "Crypto Prices",
     "Crypto",
     "Earn 3.25%"
-   ]
-  },
-  {
-   "title": "Nuggets vs. Pistons",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
    ]
   },
   {
@@ -346,6 +345,23 @@
    ]
   },
   {
+   "title": "Panthers vs. Buccaneers",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Wizards vs. Hornets",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -355,55 +371,33 @@
     "Politics",
     "Global Elections"
    ]
-  },
-  {
-   "title": "What price will Bitcoin hit in November?",
-   "tags": [
-    "Bitcoin",
-    "Monthly",
-    "Hit Price",
-    "Crypto",
-    "Crypto Prices",
-    "Recurring"
-   ]
-  },
-  {
-   "title": "What price will Bitcoin hit on November 30?",
-   "tags": [
-    "Crypto",
-    "Crypto Prices",
-    "Recurring",
-    "Hide From New",
-    "Bitcoin",
-    "Daily"
-   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
-  "What price will Bitcoin hit in 2026?",
   "Nuggets vs. Pistons",
+  "What price will Bitcoin hit in 2026?",
   "Timberwolves vs. Kings",
   "Spurs vs. Bucks",
-  "Next French Presidential Election",
-  "What price will Bitcoin hit in November?",
-  "What price will Bitcoin hit on November 30?",
-  "UEFA Europa League: League Phase Winner",
   "Panthers vs. Buccaneers",
+  "Wizards vs. Hornets",
+  "Next French Presidential Election",
+  "What price will Bitcoin hit on November 30?",
+  "What price will Bitcoin hit in November?",
+  "UEFA Europa League: League Phase Winner",
   "NBA: 2027 Champion",
   "Lakers vs. Rockets",
-  "Extended FDV above ___ one day after launch?",
   "Elon Musk # tweets November 24 - December 1, 2026?",
-  "Next Prime Minister of Spain?",
   "Celtics vs. Mavericks",
-  "Prime Minister of Israel after the next election?",
+  "Extended FDV above ___ one day after launch?",
   "Israel x Iran ceasefire continues through...?",
+  "Prime Minister of Israel after the next election?",
+  "Next Prime Minister of Spain?",
   "Pelicans vs. Kings",
-  "Democratic Presidential Nominee 2028",
   "Presidential Election Winner 2028",
   "TIME Person of the Year 2026",
-  "Sport Lisboa e Benfica vs. FC Famalicão",
-  "Wizards vs. Hornets",
-  "Casa Pia AC vs. SC Braga"
+  "Democratic Presidential Nominee 2028",
+  "Bitcoin above ___ on December 1?",
+  "Sport Lisboa e Benfica vs. FC Famalicão"
  ]
 }
