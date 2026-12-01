@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-01T22:16:50.673658+00:00",
+ "ts": "2026-12-01T23:59:07.009610+00:00",
  "pages_fetched": 21,
- "events_total": 2099,
- "sub_markets_total": 42655,
- "single_game_events": 712,
+ "events_total": 2094,
+ "sub_markets_total": 42990,
+ "single_game_events": 666,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "5531596.6384",
-  "volume": "83471674.708703",
-  "openInterest": "12869311.708292002",
+  "liquidity": "5633238.92504",
+  "volume": "83611687.56847201",
+  "openInterest": "12896062.913362",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-01T22:14:20.784003Z",
-  "competitive": "0.8381103879382505",
-  "volume24hr": "6423032.292474001",
-  "volume1wk": "27405207.649086002",
-  "volume1mo": "73273347.426478",
-  "volume1yr": "83499032.148718",
+  "updatedAt": "2026-12-01T23:56:19.802968Z",
+  "competitive": "0.8356367311645914",
+  "volume24hr": "6437193.574157",
+  "volume1wk": "27399022.704981003",
+  "volume1mo": "73368680.14849901",
+  "volume1yr": "83619221.23513901",
   "enableOrderBook": "True",
-  "liquidityClob": "5531596.6384",
+  "liquidityClob": "5633238.92504",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1201733.26334",
+  "liquidity": "1201421.97643",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "11784543.53075",
+  "volume": "11789938.680750001",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-01T22:14:07.309809Z",
+  "updatedAt": "2026-12-01T23:58:07.374677Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "11784543.53075",
-  "liquidityNum": "1201733.26334",
+  "volumeNum": "11789938.680750001",
+  "liquidityNum": "1201421.97643",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "526173.9759999998",
-  "volume1wk": "2986849.4748219997",
-  "volume1mo": "9926704.566442",
-  "volume1yr": "11784543.53075",
+  "volume24hr": "524870.0359999998",
+  "volume1wk": "2992136.604822",
+  "volume1mo": "9927899.716442",
+  "volume1yr": "11789938.680750001",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -261,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0125\", \"0.9875\"]",
+    "outcomePrices": "[\"0.0115\", \"0.9885\"]",
     "closed": "False"
    },
    {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9395\", \"0.0605\"]",
+    "outcomePrices": "[\"0.9435\", \"0.0565\"]",
     "closed": "False"
    },
    {
@@ -279,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0465\", \"0.9535\"]",
+    "outcomePrices": "[\"0.0445\", \"0.9555\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 105,
-  "sports": 731,
-  "tech": 458,
-  "crypto": 168,
-  "politics": 262,
-  "culture": 85,
-  "geopolitics": 211,
-  "(空)": 79
+  "economy": 109,
+  "sports": 698,
+  "tech": 453,
+  "crypto": 188,
+  "politics": 263,
+  "culture": 83,
+  "geopolitics": 225,
+  "(空)": 75
  },
  "tag_samples": [
   {
@@ -308,6 +308,15 @@
   },
   {
    "title": "Pelicans vs. Kings",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
+   "title": "Pacers vs. Cavaliers",
    "tags": [
     "Sports",
     "NBA",
@@ -358,49 +367,40 @@
    ]
   },
   {
-   "title": "Pacers vs. Cavaliers",
+   "title": "Hawks vs. Heat",
    "tags": [
     "Sports",
     "NBA",
     "Games",
     "Basketball"
    ]
-  },
-  {
-   "title": "FC Bayern München vs. Hertha BSC",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "DFB-Pokal"
-   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "Pelicans vs. Kings",
+  "Pacers vs. Cavaliers",
   "Next French Presidential Election",
   "Celtics vs. Mavericks",
   "What price will Bitcoin hit in 2026?",
   "Prime Minister of Israel after the next election?",
-  "Pacers vs. Cavaliers",
-  "FC Bayern München vs. Hertha BSC",
-  "FC Bayern München vs. Hertha BSC - More Markets",
   "Hawks vs. Heat",
   "Next Senate Majority Leader?",
+  "Grizzlies vs. 76ers",
   "TIME Person of the Year 2026",
-  "Israel x Iran ceasefire continues through...?",
   "TIME Person of the Year 2026: Which theme?",
+  "Israel x Iran ceasefire continues through...?",
   "FC Internazionale Milano vs. Genoa CFC",
-  "What price will Bitcoin hit November 30-December 6?",
   "Knicks vs. Bulls",
-  "Highest grossing movie in 2026?",
-  "Will the RSA-2048 challenge number be factored by...?",
+  "What price will Bitcoin hit November 30-December 6?",
   "H100 average rental price in December 2026?",
-  "US announces end of Iranian blockade by...?",
-  "Republican Presidential Nominee 2028",
-  "Kim Jong Un visits China by...?",
   "Bitcoin above ___ on December 2?",
-  "B200 average rental price in December 2026?"
+  "Highest grossing movie in 2026?",
+  "US announces end of Iranian blockade by...?",
+  "Kim Jong Un visits China by...?",
+  "Republican Presidential Nominee 2028",
+  "B200 average rental price in December 2026?",
+  "What price will Bitcoin hit on December 1?",
+  "Will the RSA-2048 challenge number be factored by...?"
  ]
 }
