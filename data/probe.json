@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-01T09:29:08.829174+00:00",
+ "ts": "2026-12-01T11:51:12.955819+00:00",
  "pages_fetched": 21,
  "events_total": 2100,
- "sub_markets_total": 39413,
- "single_game_events": 707,
+ "sub_markets_total": 40567,
+ "single_game_events": 762,
  "event_keys": [
   "active",
   "archived",
@@ -106,7 +106,6 @@
   "negRiskOther",
   "negRiskRequestID",
   "new",
-  "oneDayPriceChange",
   "oneMonthPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
@@ -167,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "5625461.32263",
-  "volume": "78210132.077523",
-  "openInterest": "11582586.887229",
+  "liquidity": "5630783.26953",
+  "volume": "79188612.563608",
+  "openInterest": "12061073.314756999",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-01T09:23:10.840209Z",
-  "competitive": "0.8284832542822228",
-  "volume24hr": "5726997.595329",
-  "volume1wk": "23351721.323595002",
-  "volume1mo": "68061551.362871",
-  "volume1yr": "78230393.63275",
+  "updatedAt": "2026-12-01T11:49:12.807841Z",
+  "competitive": "0.8306667201062257",
+  "volume24hr": "6434631.692992",
+  "volume1wk": "24131270.825425003",
+  "volume1mo": "69011836.815312",
+  "volume1yr": "79202950.27655101",
   "enableOrderBook": "True",
-  "liquidityClob": "5625461.32263",
+  "liquidityClob": "5630783.26953",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "899989.63646",
+  "liquidity": "1049257.20262",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "11367175.864749998",
+  "volume": "11386000.168750001",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-01T09:22:58.861383Z",
+  "updatedAt": "2026-12-01T11:48:59.837793Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "11367175.864749998",
-  "liquidityNum": "899989.63646",
+  "volumeNum": "11386000.168750001",
+  "liquidityNum": "1049257.20262",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "617625.9299999999",
-  "volume1wk": "2762013.090822",
-  "volume1mo": "9515875.620775001",
-  "volume1yr": "11368566.43475",
+  "volume24hr": "610507.884",
+  "volume1wk": "2694469.818822",
+  "volume1mo": "9533211.144775",
+  "volume1yr": "11386000.168750001",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -262,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0225\", \"0.9775\"]",
+    "outcomePrices": "[\"0.0205\", \"0.9795\"]",
     "closed": "False"
    },
    {
@@ -271,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.955\", \"0.045\"]",
+    "outcomePrices": "[\"0.9515\", \"0.0485\"]",
     "closed": "False"
    },
    {
@@ -280,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0215\", \"0.9785\"]",
+    "outcomePrices": "[\"0.0245\", \"0.9755\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 97,
-  "sports": 711,
-  "crypto": 156,
-  "tech": 518,
-  "culture": 86,
-  "geopolitics": 192,
-  "politics": 272,
-  "(空)": 68
+  "economy": 95,
+  "sports": 754,
+  "crypto": 157,
+  "tech": 499,
+  "culture": 83,
+  "geopolitics": 191,
+  "politics": 259,
+  "(空)": 62
  },
  "tag_samples": [
   {
@@ -317,17 +316,6 @@
    ]
   },
   {
-   "title": "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore Stage 2",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Swiss Stage"
-   ]
-  },
-  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Bitcoin",
@@ -348,6 +336,17 @@
    ]
   },
   {
+   "title": "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Swiss Stage"
+   ]
+  },
+  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -356,6 +355,17 @@
     "World",
     "Politics",
     "Global Elections"
+   ]
+  },
+  {
+   "title": "Prime Minister of Israel after the next election?",
+   "tags": [
+    "Main Election",
+    "Israel Election",
+    "Politics",
+    "Middle East",
+    "Israel",
+    "Geopolitics"
    ]
   },
   {
@@ -368,41 +378,32 @@
     "Hide From New",
     "UEL Matchday"
    ]
-  },
-  {
-   "title": "Elon Musk # tweets November 24 - December 1, 2026?",
-   "tags": [
-    "Culture",
-    "Politics",
-    "Tweet Markets",
-    "Recurring"
-   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "Pelicans vs. Kings",
-  "Counter-Strike: 100 Thieves vs FlyQuest (BO3) - PGL Major Singapore Stage 2",
   "What price will Bitcoin hit in 2026?",
   "Celtics vs. Mavericks",
+  "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
   "Next French Presidential Election",
-  "UEFA Europa League: League Phase Winner",
-  "Elon Musk # tweets November 24 - December 1, 2026?",
-  "Bitcoin above ___ on December 1?",
-  "Israel x Iran ceasefire continues through...?",
-  "NBA: 2027 Champion",
   "Prime Minister of Israel after the next election?",
+  "UEFA Europa League: League Phase Winner",
+  "Bitcoin above ___ on December 1?",
+  "Elon Musk # tweets November 24 - December 1, 2026?",
+  "Israel x Iran ceasefire continues through...?",
   "TIME Person of the Year 2026",
-  "Democratic Presidential Nominee 2028",
   "Presidential Election Winner 2028",
-  "Will the RSA-2048 challenge number be factored by...?",
+  "Democratic Presidential Nominee 2028",
   "What price will Bitcoin hit November 30-December 6?",
-  "Next Prime Minister of Spain?",
+  "NBA: 2027 Champion",
+  "Will the RSA-2048 challenge number be factored by...?",
   "Highest grossing movie in 2026?",
   "B200 average rental price in December 2026?",
   "H200 average rental price in December 2026?",
+  "Chisinau 2: Kalin Ivanovski vs Denis Yevseyev",
+  "Next Prime Minister of Spain?",
   "US announces end of Iranian blockade by...?",
-  "Counter-Strike: TheMongolz vs Natus Vincere (BO3) - PGL Major Singapore Stage 2",
   "US x Iran Effective Ceasefire begins by...? (2 week pause)",
   "TIME Person of the Year 2026: Which theme?"
  ]
