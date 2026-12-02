@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-02T09:09:48.097046+00:00",
+ "ts": "2026-12-02T11:35:16.698275+00:00",
  "pages_fetched": 21,
- "events_total": 2082,
- "sub_markets_total": 40924,
- "single_game_events": 711,
+ "events_total": 2100,
+ "sub_markets_total": 40588,
+ "single_game_events": 743,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "5826882.5476",
-  "volume": "85149544.86039001",
-  "openInterest": "13186249.729417998",
+  "liquidity": "5910361.83936",
+  "volume": "85774300.381907",
+  "openInterest": "13356664.977269998",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-02T09:06:21.114995Z",
-  "competitive": "0.8368745330501629",
-  "volume24hr": "7032960.936203",
-  "volume1wk": "28140318.503376",
-  "volume1mo": "74899444.318143",
-  "volume1yr": "85174607.73053099",
+  "updatedAt": "2026-12-02T11:30:21.096877Z",
+  "competitive": "0.8356367311645914",
+  "volume24hr": "6663081.974184001",
+  "volume1wk": "28322731.526051",
+  "volume1mo": "75494169.802175",
+  "volume1yr": "85795006.21529499",
   "enableOrderBook": "True",
-  "liquidityClob": "5826882.5476",
+  "liquidityClob": "5910361.83936",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1162168.18114",
+  "liquidity": "1122837.99649",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "11994759.94975",
+  "volume": "12109469.739750002",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-02T09:06:07.654422Z",
+  "updatedAt": "2026-12-02T11:30:07.439877Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "11994759.94975",
-  "liquidityNum": "1162168.18114",
+  "volumeNum": "12109469.739750002",
+  "liquidityNum": "1122837.99649",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "628566.7549999998",
-  "volume1wk": "3127049.9828219996",
-  "volume1mo": "10128495.360442",
-  "volume1yr": "11994789.94975",
+  "volume24hr": "727244.4149999999",
+  "volume1wk": "3175684.9268219997",
+  "volume1mo": "10239643.964442",
+  "volume1yr": "12111604.58375",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -261,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0155\", \"0.9845\"]",
+    "outcomePrices": "[\"0.015\", \"0.985\"]",
     "closed": "False"
    },
    {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9415\", \"0.0585\"]",
+    "outcomePrices": "[\"0.9445\", \"0.0555\"]",
     "closed": "False"
    },
    {
@@ -279,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0425\", \"0.9575\"]",
+    "outcomePrices": "[\"0.0405\", \"0.9595\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 106,
-  "sports": 745,
-  "tech": 442,
-  "crypto": 171,
-  "geopolitics": 228,
-  "politics": 226,
-  "culture": 92,
-  "(空)": 72
+  "economy": 105,
+  "sports": 761,
+  "tech": 446,
+  "crypto": 170,
+  "geopolitics": 230,
+  "politics": 229,
+  "culture": 95,
+  "(空)": 64
  },
  "tag_samples": [
   {
@@ -307,7 +307,7 @@
    ]
   },
   {
-   "title": "Counter-Strike: BetBoom Team vs Nemiga (BO3) - PGL Major Singapore Stage 3",
+   "title": "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -318,7 +318,18 @@
    ]
   },
   {
-   "title": "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage 3",
+   "title": "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Swiss Stage"
+   ]
+  },
+  {
+   "title": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -340,7 +351,7 @@
    ]
   },
   {
-   "title": "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
+   "title": "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -371,44 +382,33 @@
     "Crypto",
     "Earn 3.25%"
    ]
-  },
-  {
-   "title": "Israel x Iran ceasefire continues through...?",
-   "tags": [
-    "Iran",
-    "Israel",
-    "Geopolitics",
-    "Israel x Iran",
-    "Israel Election",
-    "Iran Ceasefire"
-   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
-  "Counter-Strike: BetBoom Team vs Nemiga (BO3) - PGL Major Singapore Stage 3",
-  "Counter-Strike: MOUZ vs FUT Esports (BO3) - PGL Major Singapore Stage 3",
-  "Next French Presidential Election",
+  "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+  "Counter-Strike: Vitality vs G2 (BO3) - PGL Major Singapore Stage 3",
   "Counter-Strike: Spirit vs Astralis (BO3) - PGL Major Singapore Stage 3",
+  "Next French Presidential Election",
+  "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
   "Prime Minister of Israel after the next election?",
   "What price will Bitcoin hit in 2026?",
-  "Israel x Iran ceasefire continues through...?",
-  "Next Senate Majority Leader?",
   "H100 average rental price in December 2026?",
   "Bitcoin above ___ on December 2?",
+  "Israel x Iran ceasefire continues through...?",
+  "Next Senate Majority Leader?",
   "TIME Person of the Year 2026",
   "TIME Person of the Year 2026: Which theme?",
-  "Republican Presidential Nominee 2028",
-  "Counter-Strike: FURIA vs NIP (BO3) - PGL Major Singapore Stage 3",
   "What price will Bitcoin hit November 30-December 6?",
-  "Jensen Huang out as NVIDIA CEO again by...?",
-  "NBA: 2027 Champion",
-  "Crude Oil all time high by...?",
-  "PGL Major Singapore 2026: Winner",
-  "Counter-Strike: Legacy vs Natus Vincere (BO3) - PGL Major Singapore Stage 3",
+  "England Tour of Australia T20s: Australia vs England",
+  "Republican Presidential Nominee 2028",
   "Next Prime Minister of Serbia?",
+  "PGL Major Singapore 2026: Winner",
+  "NBA: 2027 Champion",
+  "Jensen Huang out as NVIDIA CEO again by...?",
+  "Crude Oil all time high by...?",
   "H100 average rental price in January 2027?",
-  "B200 average rental price in December 2026?",
-  "Elon Musk # tweets November 30 - December 2, 2026?"
+  "Elon Musk # tweets November 30 - December 2, 2026?",
+  "M15 Sharm ElSheikh: Roman Kharlamov vs Artur Kukasian"
  ]
 }
