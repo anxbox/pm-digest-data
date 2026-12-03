@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-03T21:34:52.172481+00:00",
+ "ts": "2026-12-03T23:21:01.752919+00:00",
  "pages_fetched": 21,
- "events_total": 2093,
- "sub_markets_total": 44802,
- "single_game_events": 703,
+ "events_total": 2100,
+ "sub_markets_total": 45192,
+ "single_game_events": 686,
  "event_keys": [
   "active",
   "archived",
@@ -105,8 +105,6 @@
   "negRiskOther",
   "negRiskRequestID",
   "new",
-  "oneDayPriceChange",
-  "oneHourPriceChange",
   "oneMonthPriceChange",
   "oneWeekPriceChange",
   "orderMinSize",
@@ -168,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "2974956.15842",
-  "volume": "94435270.256742",
-  "openInterest": "14678621.292956",
+  "liquidity": "3118791.49219",
+  "volume": "94821672.80333601",
+  "openInterest": "14677183.317824999",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-03T21:34:00.487609Z",
-  "competitive": "0.8362558733908608",
-  "volume24hr": "5849621.962796",
-  "volume1wk": "31836829.979969002",
-  "volume1mo": "83133288.32156602",
-  "volume1yr": "94601442.85386702",
+  "updatedAt": "2026-12-03T23:20:01.194373Z",
+  "competitive": "0.8350171105443664",
+  "volume24hr": "5655999.919259001",
+  "volume1wk": "32129259.225945",
+  "volume1mo": "83454322.28418401",
+  "volume1yr": "94930338.84407102",
   "enableOrderBook": "True",
-  "liquidityClob": "2974956.15842",
+  "liquidityClob": "3118791.49219",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -199,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "704490.80467",
+  "liquidity": "752666.00281",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "13723319.40941",
+  "volume": "13725319.409410004",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-03T21:33:48.700351Z",
+  "updatedAt": "2026-12-03T23:19:48.541106Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -223,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "13723319.40941",
-  "liquidityNum": "704490.80467",
+  "volumeNum": "13725319.409410004",
+  "liquidityNum": "752666.00281",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1313910.06766",
-  "volume1wk": "4269495.558994",
-  "volume1mo": "11693267.947436001",
-  "volume1yr": "13724319.409410002",
+  "volume24hr": "965988.15566",
+  "volume1wk": "4267555.558994",
+  "volume1mo": "11698667.947436001",
+  "volume1yr": "13730319.409410002",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -263,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0095\", \"0.9905\"]",
+    "outcomePrices": "[\"0.0105\", \"0.9895\"]",
     "closed": "False"
    },
    {
@@ -272,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9425\", \"0.0575\"]",
+    "outcomePrices": "[\"0.9445\", \"0.0555\"]",
     "closed": "False"
    },
    {
@@ -281,19 +279,19 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0495\", \"0.9505\"]",
+    "outcomePrices": "[\"0.0465\", \"0.9535\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 109,
-  "crypto": 177,
-  "sports": 738,
-  "tech": 446,
-  "culture": 88,
-  "geopolitics": 230,
-  "politics": 248,
+  "economy": 108,
+  "crypto": 185,
+  "sports": 727,
+  "tech": 457,
+  "culture": 87,
+  "geopolitics": 229,
+  "politics": 250,
   "(空)": 57
  },
  "tag_samples": [
@@ -320,25 +318,16 @@
    ]
   },
   {
-   "title": "Dota 2: Natus Vincere vs 1win (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
-   "title": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
    "title": "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
+   "title": "Dota 2: Team Resilience vs CyberHero (BO3) - DreamLeague Group Stage",
    "tags": [
     "Esports",
     "Dota 2",
@@ -358,6 +347,23 @@
    ]
   },
   {
+   "title": "Chiefs vs. Rams",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Dota 2: LEGION vs Team Tidebound (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
    "title": "What price will Bitcoin hit in December?",
    "tags": [
     "Bitcoin",
@@ -367,42 +373,33 @@
     "Crypto Prices",
     "Recurring"
    ]
-  },
-  {
-   "title": "Dota 2: Team Resilience vs CyberHero (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "What price will Bitcoin hit in 2026?",
-  "Dota 2: Natus Vincere vs 1win (BO3) - DreamLeague Group Stage",
-  "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Group Stage",
   "Dota 2: Froglings vs Yellow Submarine (BO3) - DreamLeague Group Stage",
-  "What price will Bitcoin hit November 30-December 6?",
-  "What price will Bitcoin hit in December?",
   "Dota 2: Team Resilience vs CyberHero (BO3) - DreamLeague Group Stage",
-  "Tottenham Hotspur FC vs. Fulham FC - More Markets",
-  "Next French Presidential Election",
-  "Tottenham Hotspur FC vs. Fulham FC",
-  "Dota 2: LEGION vs Team Tidebound (BO3) - DreamLeague Group Stage",
-  "Prime Minister of Israel after the next election?",
+  "What price will Bitcoin hit November 30-December 6?",
   "Chiefs vs. Rams",
+  "Dota 2: LEGION vs Team Tidebound (BO3) - DreamLeague Group Stage",
+  "What price will Bitcoin hit in December?",
+  "Next French Presidential Election",
+  "Prime Minister of Israel after the next election?",
   "What price will Bitcoin hit on December 3?",
   "Bitcoin above ___ on December 4?",
   "Will Satoshi move any Bitcoin by...?",
   "Dota 2: Team Yandex vs PlayTime (BO3) - DreamLeague Group Stage",
   "TIME Person of the Year 2026",
   "Jazz vs. Trail Blazers",
-  "What price will Ethereum hit in 2026?",
-  "Elon Musk # tweets November 27 - December 4, 2026?",
   "Jensen Huang out as NVIDIA CEO again by...?",
+  "What price will Ethereum hit in 2026?",
   "Will the RSA-2048 challenge number be factored by...?",
-  "Will the Iranian regime fall before 2027?"
+  "Elon Musk # tweets November 27 - December 4, 2026?",
+  "Will the Iranian regime fall before 2027?",
+  "Wizards vs. Heat",
+  "Juventus FC vs. US Sassuolo Calcio",
+  "NBA: 2027 Champion",
+  "Presidential Election Winner 2028"
  ]
 }
