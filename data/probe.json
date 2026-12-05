@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-05T09:17:09.123866+00:00",
+ "ts": "2026-12-05T10:18:17.879367+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 45695,
- "single_game_events": 821,
+ "events_total": 2094,
+ "sub_markets_total": 45256,
+ "single_game_events": 836,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "3997467.22268",
-  "volume": "106661530.632274",
-  "openInterest": "17196714.310569",
+  "liquidity": "3804619.24449",
+  "volume": "106702026.178098",
+  "openInterest": "17190739.690883",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-05T09:16:28.620802Z",
-  "competitive": "0.8212727715841264",
-  "volume24hr": "10656240.219519",
-  "volume1wk": "38146561.388638",
-  "volume1mo": "93683613.10028501",
-  "volume1yr": "106664421.2694",
+  "updatedAt": "2026-12-05T10:12:30.521505Z",
+  "competitive": "0.8206432817524837",
+  "volume24hr": "10486877.00001",
+  "volume1wk": "38164779.807744004",
+  "volume1mo": "93724022.331051",
+  "volume1yr": "106706762.280057",
   "enableOrderBook": "True",
-  "liquidityClob": "3997467.22268",
+  "liquidityClob": "3804619.24449",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "355793.32282",
+  "liquidity": "352761.42691",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "14935830.15941",
+  "volume": "14940510.15941",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-05T09:16:17.722749Z",
+  "updatedAt": "2026-12-05T10:12:17.478021Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "14935830.15941",
-  "liquidityNum": "355793.32282",
+  "volumeNum": "14940510.15941",
+  "liquidityNum": "352761.42691",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1131042.75",
-  "volume1wk": "5003240.779994",
-  "volume1mo": "12724896.25377",
-  "volume1yr": "14935830.15941",
+  "volume24hr": "1062167.75",
+  "volume1wk": "5007702.089994",
+  "volume1mo": "12729576.25377",
+  "volume1yr": "14940510.15941",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9665\", \"0.0335\"]",
+    "outcomePrices": "[\"0.9675\", \"0.0325\"]",
     "closed": "False"
    },
    {
@@ -279,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0125\", \"0.9875\"]",
+    "outcomePrices": "[\"0.0115\", \"0.9885\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 97,
-  "crypto": 182,
-  "sports": 801,
-  "tech": 458,
-  "politics": 228,
+  "economy": 96,
+  "crypto": 183,
+  "sports": 813,
+  "tech": 453,
+  "politics": 219,
   "culture": 84,
-  "geopolitics": 208,
-  "(空)": 42
+  "geopolitics": 206,
+  "(空)": 40
  },
  "tag_samples": [
   {
@@ -329,7 +329,7 @@
    ]
   },
   {
-   "title": "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+   "title": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -341,17 +341,6 @@
   },
   {
    "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Swiss Stage"
-   ]
-  },
-  {
-   "title": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -382,15 +371,25 @@
     "Politics",
     "Global Elections"
    ]
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "tags": [
+    "Bitcoin",
+    "Monthly",
+    "Hit Price",
+    "Crypto",
+    "Crypto Prices",
+    "Recurring"
+   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "What price will Bitcoin hit in 2026?",
   "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
-  "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
-  "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
   "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
+  "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
   "What price will Bitcoin hit November 30-December 6?",
   "Next French Presidential Election",
   "What price will Bitcoin hit in December?",
@@ -399,16 +398,17 @@
   "Will Satoshi move any Bitcoin by...?",
   "Bitcoin above ___ on December 5?",
   "Another Fed rate hike in 2026?",
-  "US x Iran Effective Ceasefire begins by...? (2 week pause)",
   "Elon Musk # tweets December 3 - December 5, 2026?",
+  "US x Iran Effective Ceasefire begins by...? (2 week pause)",
   "NBA: 2027 Champion",
+  "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
   "What price will Ethereum hit in December?",
   "What price will Ethereum hit in 2026?",
-  "Prime Minister of Israel after the next election?",
+  "Presidential Election Winner 2028",
   "Israel x Iran ceasefire continues through...?",
+  "Prime Minister of Israel after the next election?",
   "Elon Musk # tweets December 1 - December 8, 2026?",
-  "Fed Decision in January?",
-  "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-  "Presidential Election Winner 2028"
+  "What price will Bitcoin hit on December 5?",
+  "Fed Decision in January?"
  ]
 }
