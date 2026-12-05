@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-05T16:27:36.868287+00:00",
+ "ts": "2026-12-05T17:27:29.988589+00:00",
  "pages_fetched": 21,
- "events_total": 2083,
- "sub_markets_total": 48445,
- "single_game_events": 983,
+ "events_total": 2084,
+ "sub_markets_total": 47925,
+ "single_game_events": 971,
  "event_keys": [
   "active",
   "archived",
@@ -17,9 +17,11 @@
   "deploying",
   "deployingTimestamp",
   "description",
+  "elapsed",
   "enableNegRisk",
   "enableOrderBook",
   "endDate",
+  "ended",
   "eventDate",
   "eventMetadata",
   "eventWeek",
@@ -30,6 +32,7 @@
   "image",
   "liquidity",
   "liquidityClob",
+  "live",
   "markets",
   "negRisk",
   "negRiskAugmented",
@@ -37,8 +40,10 @@
   "new",
   "openInterest",
   "pendingDeployment",
+  "period",
   "resolutionSource",
   "restricted",
+  "score",
   "series",
   "seriesSlug",
   "showAllOutcomes",
@@ -173,18 +178,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1305610.8052",
-  "volume": "8275670.920937998",
-  "openInterest": "4494361.448604",
+  "liquidity": "288228.02844",
+  "volume": "8989349.717532",
+  "openInterest": "4946397.58741",
   "createdAt": "2026-11-27T15:50:42.608757Z",
-  "updatedAt": "2026-12-05T16:24:33.939847Z",
-  "competitive": "0.9890952251428006",
-  "volume24hr": "8263559.329200003",
-  "volume1wk": "8297166.155144004",
-  "volume1mo": "8297172.504538004",
-  "volume1yr": "8297172.504538004",
+  "updatedAt": "2026-12-05T17:26:31.745572Z",
+  "competitive": "0.8086151475045429",
+  "volume24hr": "9003225.472621005",
+  "volume1wk": "9037142.875628006",
+  "volume1mo": "9037182.393592006",
+  "volume1yr": "9037182.393592006",
   "enableOrderBook": "True",
-  "liquidityClob": "1305610.8052",
+  "liquidityClob": "288228.02844",
   "negRisk": "True",
   "negRiskMarketID": "0x393404b201ce5767b1e847bb97d3beffee50a5a46b6151436e6e6d0d50ddd100",
   "commentCount": "0",
@@ -204,18 +209,18 @@
   "slug": "epl-mun-cov-2026-12-05-mun",
   "resolutionSource": "https://www.premierleague.com/",
   "endDate": "2026-12-05T16:35:00Z",
-  "liquidity": "348669.1621",
+  "liquidity": "94242.49806",
   "startDate": "2026-11-27T15:50:53Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Repetitive-markets/premier+league.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Repetitive-markets/premier+league.jpg",
   "description": "In the upcoming Premier League game between Manchester United FC and Coventry City FC, originally scheduled for Saturday, December 5, 2026 at 10:00 AM ET (as of",
   "outcomes": "[\"Yes\", \"No\"]",
-  "outcomePrices": "[\"0.605\", \"0.395\"]",
-  "volume": "2206177.4160629995",
+  "outcomePrices": "[\"0.9855\", \"0.0145\"]",
+  "volume": "2514156.942305",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-11-27T15:50:42.858893Z",
-  "updatedAt": "2026-12-05T16:24:18.416922Z",
+  "updatedAt": "2026-12-05T17:26:18.565689Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -226,17 +231,17 @@
   "groupItemThreshold": "0",
   "questionID": "0x393404b201ce5767b1e847bb97d3beffee50a5a46b6151436e6e6d0d50ddd100",
   "enableOrderBook": "True",
-  "orderPriceMinTickSize": "0.01",
+  "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "2206177.4160629995",
-  "liquidityNum": "348669.1621",
+  "volumeNum": "2514156.942305",
+  "liquidityNum": "94242.49806",
   "endDateIso": "2026-12-05",
   "startDateIso": "2026-11-27",
   "hasReviewedDates": "True",
-  "volume24hr": "2209075.3576809997",
-  "volume1wk": "2221901.194288",
-  "volume1mo": "2221907.5436819997",
-  "volume1yr": "2221907.5436819997",
+  "volume24hr": "2539462.338719002",
+  "volume1wk": "2552365.6515180017",
+  "volume1mo": "2552373.429482002",
+  "volume1yr": "2552373.429482002",
   "gameStartTime": "2026-12-05 16:35:00+00"
  },
  "multi_option_event": {
@@ -250,7 +255,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.605\", \"0.395\"]",
+    "outcomePrices": "[\"0.9855\", \"0.0145\"]",
     "closed": "False"
    },
    {
@@ -259,7 +264,7 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.215\", \"0.785\"]",
+    "outcomePrices": "[\"0.011\", \"0.989\"]",
     "closed": "False"
    },
    {
@@ -268,19 +273,19 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.185\", \"0.815\"]",
+    "outcomePrices": "[\"0.0025\", \"0.9975\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 945,
-  "economy": 75,
-  "crypto": 165,
-  "tech": 430,
+  "sports": 942,
+  "economy": 80,
+  "crypto": 158,
+  "tech": 428,
   "politics": 192,
-  "culture": 76,
-  "geopolitics": 173,
+  "culture": 78,
+  "geopolitics": 179,
   "(空)": 27
  },
  "tag_samples": [
@@ -306,14 +311,13 @@
    ]
   },
   {
-   "title": "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
+   "title": "Will Satoshi move any Bitcoin by...?",
    "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Swiss Stage"
+    "Crypto Culture",
+    "Cryptography",
+    "Crypto",
+    "Bitcoin",
+    "Satoshi"
    ]
   },
   {
@@ -328,16 +332,6 @@
    ]
   },
   {
-   "title": "Will Satoshi move any Bitcoin by...?",
-   "tags": [
-    "Crypto Culture",
-    "Cryptography",
-    "Crypto",
-    "Bitcoin",
-    "Satoshi"
-   ]
-  },
-  {
    "title": "Manchester United FC vs. Coventry City FC - More Markets",
    "tags": [
     "Sports",
@@ -345,6 +339,15 @@
     "Soccer",
     "Premier League",
     "EPL"
+   ]
+  },
+  {
+   "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
    ]
   },
   {
@@ -357,42 +360,41 @@
    ]
   },
   {
-   "title": "Next French Presidential Election",
+   "title": "Manchester United FC vs. Coventry City FC - Exact Score",
    "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
-    "Politics",
-    "Global Elections"
+    "Sports",
+    "Games",
+    "Soccer",
+    "Premier League",
+    "EPL"
    ]
   }
  ],
  "top_titles": [
   "Manchester United FC vs. Coventry City FC",
   "Fed Decision in December?",
-  "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
-  "What price will Bitcoin hit in 2026?",
   "Will Satoshi move any Bitcoin by...?",
+  "What price will Bitcoin hit in 2026?",
   "Manchester United FC vs. Coventry City FC - More Markets",
-  "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
-  "Next French Presidential Election",
-  "Manchester United FC vs. Coventry City FC - Exact Score",
-  "What price will Bitcoin hit November 30-December 6?",
-  "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
-  "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
-  "Aston Villa FC vs. Crystal Palace FC - More Markets",
-  "What price will Bitcoin hit in December?",
   "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Group Stage",
-  "What price will Bitcoin hit on December 5?",
-  "RB Leipzig vs. 1. FSV Mainz 05",
-  "What price will Ethereum hit in 2026?",
-  "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-  "Elon Musk # tweets December 3 - December 5, 2026?",
-  "Dota 2: RISE vs HULIGANI (BO3) - DreamLeague Group Stage",
-  "UFC Fight Night: Mehemmedeli Osmanli vs. Pavel Andrusca (Bantamweight, Prelims)",
-  "Bitcoin above ___ on December 5?",
+  "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
+  "Manchester United FC vs. Coventry City FC - Exact Score",
+  "Next French Presidential Election",
+  "Dota 2: Team Nemesis vs Team Tidebound (BO3) - DreamLeague Group Stage",
+  "What price will Bitcoin hit November 30-December 6?",
+  "Dota 2: Team Yandex vs Natus Vincere (BO3) - DreamLeague Group Stage",
   "Dota 2: Team Resilience vs Team Lynx (BO3) - DreamLeague Group Stage",
-  "Dota 2: Team Liquid vs LEGION (BO3) - DreamLeague Group Stage"
+  "What price will Bitcoin hit in December?",
+  "What price will Bitcoin hit on December 5?",
+  "UFC Fight Night: Mateusz Rebecki vs. Elves Brener (Lightweight, Prelims)",
+  "Wake Forest vs. Miami (FL)",
+  "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+  "What price will Ethereum hit in 2026?",
+  "Elon Musk # tweets December 3 - December 5, 2026?",
+  "Indiana vs. UCLA",
+  "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
+  "Jensen Huang out as NVIDIA CEO again by...?",
+  "NBA: 2027 Champion",
+  "Democratic Presidential Nominee 2028"
  ]
 }
