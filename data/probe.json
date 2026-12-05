@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-05T08:19:21.144032+00:00",
+ "ts": "2026-12-05T09:17:09.123866+00:00",
  "pages_fetched": 21,
- "events_total": 2090,
- "sub_markets_total": 45639,
- "single_game_events": 807,
+ "events_total": 2100,
+ "sub_markets_total": 45695,
+ "single_game_events": 821,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "3802592.61217",
-  "volume": "106525849.901353",
-  "openInterest": "17141224.884227",
+  "liquidity": "3997467.22268",
+  "volume": "106661530.632274",
+  "openInterest": "17196714.310569",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-05T08:14:30.547292Z",
-  "competitive": "0.8219018768334833",
-  "volume24hr": "10668816.871482998",
-  "volume1wk": "38080338.728288",
-  "volume1mo": "93568030.903114",
-  "volume1yr": "106542433.455827",
+  "updatedAt": "2026-12-05T09:16:28.620802Z",
+  "competitive": "0.8212727715841264",
+  "volume24hr": "10656240.219519",
+  "volume1wk": "38146561.388638",
+  "volume1mo": "93683613.10028501",
+  "volume1yr": "106664421.2694",
   "enableOrderBook": "True",
-  "liquidityClob": "3802592.61217",
+  "liquidityClob": "3997467.22268",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,7 +197,7 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "355942.73203",
+  "liquidity": "355793.32282",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
@@ -208,7 +208,7 @@
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-05T08:14:17.940685Z",
+  "updatedAt": "2026-12-05T09:16:17.722749Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,14 +222,14 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "volumeNum": "14935830.15941",
-  "liquidityNum": "355942.73203",
+  "liquidityNum": "355793.32282",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
   "volume24hr": "1131042.75",
   "volume1wk": "5003240.779994",
-  "volume1mo": "12724922.33377",
-  "volume1yr": "14935830.159409998",
+  "volume1mo": "12724896.25377",
+  "volume1yr": "14935830.15941",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9655\", \"0.0345\"]",
+    "outcomePrices": "[\"0.9665\", \"0.0335\"]",
     "closed": "False"
    },
    {
@@ -279,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0135\", \"0.9865\"]",
+    "outcomePrices": "[\"0.0125\", \"0.9875\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 95,
-  "crypto": 184,
-  "sports": 789,
-  "tech": 456,
-  "politics": 237,
-  "culture": 82,
-  "geopolitics": 207,
-  "(空)": 40
+  "economy": 97,
+  "crypto": 182,
+  "sports": 801,
+  "tech": 458,
+  "politics": 228,
+  "culture": 84,
+  "geopolitics": 208,
+  "(空)": 42
  },
  "tag_samples": [
   {
@@ -340,6 +340,28 @@
    ]
   },
   {
+   "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Swiss Stage"
+   ]
+  },
+  {
+   "title": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Swiss Stage"
+   ]
+  },
+  {
    "title": "What price will Bitcoin hit November 30-December 6?",
    "tags": [
     "Crypto",
@@ -360,28 +382,6 @@
     "Politics",
     "Global Elections"
    ]
-  },
-  {
-   "title": "What price will Bitcoin hit in December?",
-   "tags": [
-    "Bitcoin",
-    "Monthly",
-    "Hit Price",
-    "Crypto",
-    "Crypto Prices",
-    "Recurring"
-   ]
-  },
-  {
-   "title": "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Swiss Stage"
-   ]
   }
  ],
  "top_titles": [
@@ -389,26 +389,26 @@
   "What price will Bitcoin hit in 2026?",
   "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
   "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+  "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
+  "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
   "What price will Bitcoin hit November 30-December 6?",
   "Next French Presidential Election",
   "What price will Bitcoin hit in December?",
-  "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
   "Democratic Presidential Nominee 2028",
   "Jensen Huang out as NVIDIA CEO again by...?",
   "Will Satoshi move any Bitcoin by...?",
   "Bitcoin above ___ on December 5?",
   "Another Fed rate hike in 2026?",
   "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-  "NBA: 2027 Champion",
-  "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
   "Elon Musk # tweets December 3 - December 5, 2026?",
+  "NBA: 2027 Champion",
   "What price will Ethereum hit in December?",
   "What price will Ethereum hit in 2026?",
   "Prime Minister of Israel after the next election?",
   "Israel x Iran ceasefire continues through...?",
-  "Presidential Election Winner 2028",
   "Elon Musk # tweets December 1 - December 8, 2026?",
+  "Fed Decision in January?",
   "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)",
-  "Fed Decision in January?"
+  "Presidential Election Winner 2028"
  ]
 }
