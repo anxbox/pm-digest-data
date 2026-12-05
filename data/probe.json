@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-05T12:10:17.426042+00:00",
+ "ts": "2026-12-05T13:29:15.423752+00:00",
  "pages_fetched": 21,
- "events_total": 2084,
- "sub_markets_total": 45955,
- "single_game_events": 886,
+ "events_total": 2090,
+ "sub_markets_total": 46805,
+ "single_game_events": 909,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "3926597.65914",
-  "volume": "107068193.369256",
-  "openInterest": "17267195.89466",
+  "liquidity": "3864564.35772",
+  "volume": "107233696.847503",
+  "openInterest": "17282273.734513",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-05T12:06:31.822046Z",
+  "updatedAt": "2026-12-05T13:26:30.330819Z",
   "competitive": "0.8219018768334833",
-  "volume24hr": "10762162.901765",
-  "volume1wk": "38320000.460309",
-  "volume1mo": "94082796.135272",
-  "volume1yr": "107068797.591362",
+  "volume24hr": "9686959.137367",
+  "volume1wk": "38277994.077873",
+  "volume1mo": "94225360.07627",
+  "volume1yr": "107237130.807503",
   "enableOrderBook": "True",
-  "liquidityClob": "3926597.65914",
+  "liquidityClob": "3864564.35772",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "389952.28161",
+  "liquidity": "389226.69327",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "14941510.159410002",
+  "volume": "14962440.159410002",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-05T12:06:18.26928Z",
+  "updatedAt": "2026-12-05T13:26:18.528113Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,14 +221,14 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "14941510.159410002",
-  "liquidityNum": "389952.28161",
+  "volumeNum": "14962440.159410002",
+  "liquidityNum": "389226.69327",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1078317.56",
-  "volume1wk": "4993620.063994",
-  "volume1mo": "12751078.52377",
+  "volume24hr": "1062307.56",
+  "volume1wk": "4981120.063994",
+  "volume1mo": "12750979.51127",
   "volume1yr": "14962440.159410004",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
@@ -252,7 +252,7 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0025\", \"0.9975\"]",
+    "outcomePrices": "[\"0.0015\", \"0.9985\"]",
     "closed": "False"
    },
    {
@@ -261,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0185\", \"0.9815\"]",
+    "outcomePrices": "[\"0.018\", \"0.982\"]",
     "closed": "False"
    },
    {
@@ -285,14 +285,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 89,
-  "sports": 850,
-  "crypto": 182,
-  "tech": 442,
-  "politics": 208,
-  "culture": 81,
-  "geopolitics": 193,
-  "(空)": 39
+  "economy": 88,
+  "sports": 869,
+  "crypto": 185,
+  "tech": 438,
+  "politics": 202,
+  "culture": 82,
+  "geopolitics": 189,
+  "(空)": 37
  },
  "tag_samples": [
   {
@@ -329,17 +329,6 @@
    ]
   },
   {
-   "title": "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Swiss Stage"
-   ]
-  },
-  {
    "title": "Will Satoshi move any Bitcoin by...?",
    "tags": [
     "Crypto Culture",
@@ -372,6 +361,15 @@
    ]
   },
   {
+   "title": "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
    "title": "What price will Bitcoin hit November 30-December 6?",
    "tags": [
     "Crypto",
@@ -387,27 +385,27 @@
   "Fed Decision in December?",
   "Counter-Strike: THE ONE vs MOUZ (BO3) - PGL Major Singapore Stage 3",
   "What price will Bitcoin hit in 2026?",
-  "Counter-Strike: Natus Vincere vs BB Team (BO3) - PGL Major Singapore Stage 3",
   "Will Satoshi move any Bitcoin by...?",
   "Counter-Strike: Aurora Gaming vs Team Falcons (BO3) - PGL Major Singapore Stage 3",
   "Counter-Strike: G2 vs Spirit (BO3) - PGL Major Singapore Stage 3",
-  "What price will Bitcoin hit November 30-December 6?",
-  "Next French Presidential Election",
-  "What price will Bitcoin hit in December?",
-  "Chelsea FC vs. Liverpool FC",
-  "Democratic Presidential Nominee 2028",
-  "What price will Bitcoin hit on December 5?",
-  "Jensen Huang out as NVIDIA CEO again by...?",
-  "Bitcoin above ___ on December 5?",
   "Dota 2: OG vs Aurora (BO3) - DreamLeague Group Stage",
+  "What price will Bitcoin hit November 30-December 6?",
+  "Manchester United FC vs. Coventry City FC - More Markets",
+  "Next French Presidential Election",
+  "Chelsea FC vs. Liverpool FC",
+  "What price will Bitcoin hit in December?",
+  "What price will Bitcoin hit on December 5?",
+  "Chelsea FC vs. Liverpool FC - More Markets",
+  "What price will Ethereum hit in 2026?",
+  "Democratic Presidential Nominee 2028",
+  "Dota 2: RISE vs HULIGANI (BO3) - DreamLeague Group Stage",
+  "Bitcoin above ___ on December 5?",
+  "Jensen Huang out as NVIDIA CEO again by...?",
+  "Dota 2: Team Liquid vs LEGION (BO3) - DreamLeague Group Stage",
   "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-  "Another Fed rate hike in 2026?",
   "Elon Musk # tweets December 3 - December 5, 2026?",
   "NBA: 2027 Champion",
   "What price will Ethereum hit in December?",
-  "What price will Ethereum hit in 2026?",
-  "Presidential Election Winner 2028",
-  "UEFA Europa League: League Phase Winner",
-  "Israel x Iran ceasefire continues through...?"
+  "Dota 2: PlayTime vs Xtreme Gaming (BO3) - DreamLeague Group Stage"
  ]
 }
