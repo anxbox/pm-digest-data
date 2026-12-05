@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-05T22:24:53.239413+00:00",
+ "ts": "2026-12-05T23:22:41.774659+00:00",
  "pages_fetched": 21,
- "events_total": 2082,
- "sub_markets_total": 46792,
- "single_game_events": 754,
+ "events_total": 2093,
+ "sub_markets_total": 47092,
+ "single_game_events": 748,
  "event_keys": [
   "active",
   "archived",
@@ -158,19 +158,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "349368.27086",
-  "volume": "15142620.582840001",
-  "openInterest": "4104356.302952",
+  "liquidity": "340600.96173",
+  "volume": "15257200.881729001",
+  "openInterest": "4138079.0944809997",
   "createdAt": "2026-01-09T18:03:51.547292Z",
-  "updatedAt": "2026-12-05T22:20:30.396083Z",
-  "competitive": "0.9995379635763368",
-  "volume24hr": "7571512.331124999",
-  "volume1wk": "8929047.200175999",
-  "volume1mo": "9559963.270941999",
-  "volume1yr": "15145407.225602001",
+  "updatedAt": "2026-12-05T23:16:28.889685Z",
+  "competitive": "0.9999797504100542",
+  "volume24hr": "7690412.99543",
+  "volume1wk": "9057224.465356002",
+  "volume1mo": "9689222.786122",
+  "volume1yr": "15274666.740782",
   "enableOrderBook": "True",
-  "liquidityClob": "349368.27086",
-  "commentCount": "547",
+  "liquidityClob": "340600.96173",
+  "commentCount": "585",
   "markets": "<list 3>",
   "tags": "<list 5>",
   "cyom": "False",
@@ -189,18 +189,18 @@
   "slug": "will-satoshi-move-any-bitcoin-in-2026",
   "resolutionSource": "https://intel.arkm.com/explorer/entity/satoshi-nakamoto",
   "endDate": "2027-01-01T04:59:00Z",
-  "liquidity": "230248.36192",
+  "liquidity": "223865.07574",
   "startDate": "2026-01-09T18:05:01.825138Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
   "description": "This market will resolve to “Yes” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer shows an “Outflow” or “Swaps” transaction at",
   "outcomes": "[\"Yes\", \"No\"]",
-  "outcomePrices": "[\"0.4795\", \"0.5205\"]",
-  "volume": "14812059.839511",
+  "outcomePrices": "[\"0.489\", \"0.511\"]",
+  "volume": "14900108.182068001",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-01-09T18:03:52.462137Z",
-  "updatedAt": "2026-12-05T22:22:18.705541Z",
+  "updatedAt": "2026-12-05T23:16:17.757453Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0x91430CaD2d3975766499717fA0D66A78D814E5c5",
@@ -214,15 +214,15 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "disputed",
-  "volumeNum": "14812059.839511",
-  "liquidityNum": "230248.36192",
+  "volumeNum": "14900108.182068001",
+  "liquidityNum": "223865.07574",
   "endDateIso": "2027-01-01",
   "startDateIso": "2026-01-09",
   "hasReviewedDates": "True",
-  "volume24hr": "7357254.007633999",
-  "volume1wk": "8617823.891492",
-  "volume1mo": "9248739.962258",
-  "volume1yr": "14834183.916917996"
+  "volume24hr": "7433028.926583",
+  "volume1wk": "8699642.004594002",
+  "volume1mo": "9331640.32536",
+  "volume1yr": "14917084.28002"
  },
  "multi_option_event": {
   "title": "Will Satoshi move any Bitcoin by...?",
@@ -235,7 +235,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.4795\", \"0.5205\"]",
+    "outcomePrices": "[\"0.489\", \"0.511\"]",
     "closed": "False"
    },
    {
@@ -244,7 +244,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.575\", \"0.425\"]",
+    "outcomePrices": "[\"0.59\", \"0.41\"]",
     "closed": "False"
    },
    {
@@ -253,19 +253,19 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.535\", \"0.465\"]",
+    "outcomePrices": "[\"0.575\", \"0.425\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "crypto": 183,
-  "economy": 101,
-  "sports": 756,
-  "tech": 473,
-  "politics": 234,
-  "geopolitics": 224,
-  "culture": 81,
+  "crypto": 173,
+  "economy": 104,
+  "sports": 757,
+  "tech": 480,
+  "politics": 243,
+  "geopolitics": 223,
+  "culture": 83,
   "(空)": 30
  },
  "tag_samples": [
@@ -319,15 +319,6 @@
    ]
   },
   {
-   "title": "FC Barcelona vs. RC Celta de Vigo - More Markets",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "La Liga"
-   ]
-  },
-  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -348,6 +339,15 @@
     "Bitcoin",
     "Daily"
    ]
+  },
+  {
+   "title": "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
   }
  ],
  "top_titles": [
@@ -356,25 +356,25 @@
   "What price will Bitcoin hit in 2026?",
   "Dota 2: PARIVISION vs 1win (BO3) - DreamLeague Group Stage",
   "Texas vs. Georgia",
-  "FC Barcelona vs. RC Celta de Vigo - More Markets",
   "Next French Presidential Election",
   "What price will Bitcoin hit on December 5?",
   "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
   "What price will Bitcoin hit in December?",
-  "What price will Bitcoin hit November 30-December 6?",
   "Indiana vs. UCLA",
   "Dota 2: Yellow Submarine vs CyberHero (BO3) - DreamLeague Group Stage",
   "Counter-Strike: BIG vs SAW (BO3) - ROG Journey Playoffs",
+  "What price will Bitcoin hit November 30-December 6?",
   "US x Iran Effective Ceasefire begins by...? (2 week pause)",
+  "Celtics vs. Pistons",
   "What price will Ethereum hit in 2026?",
   "Manta FC vs. Mushuc Runa SC",
   "Dota 2: DO KONCA vs Inner Circle (BO3) - DreamLeague Group Stage",
   "Jensen Huang out as NVIDIA CEO again by...?",
-  "Prime Minister of Israel after the next election?",
-  "Celtics vs. Pistons",
-  "Democratic Presidential Nominee 2028",
-  "Israel x Iran ceasefire continues through...?",
   "Bogota 2: Felipe Meligeni Alves vs Stefan Kozlov",
-  "Devils vs. Penguins"
+  "Prime Minister of Israel after the next election?",
+  "Israel x Iran ceasefire continues through...?",
+  "Democratic Presidential Nominee 2028",
+  "Presidential Election Winner 2028",
+  "PGL Major Singapore 2026: Winner"
  ]
 }
