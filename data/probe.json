@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-05T04:55:08.282796+00:00",
+ "ts": "2026-12-05T05:54:16.084978+00:00",
  "pages_fetched": 21,
- "events_total": 2090,
- "sub_markets_total": 44751,
- "single_game_events": 767,
+ "events_total": 2093,
+ "sub_markets_total": 44728,
+ "single_game_events": 780,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4944438.25712",
-  "volume": "105555878.44535801",
-  "openInterest": "16969410.057747",
+  "liquidity": "4854212.64929",
+  "volume": "105619630.999169",
+  "openInterest": "17007855.327854",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-05T04:52:31.651218Z",
-  "competitive": "0.8206432817524837",
-  "volume24hr": "10293546.353141",
-  "volume1wk": "37206678.976214",
-  "volume1mo": "92662377.909179",
-  "volume1yr": "105561551.571418",
+  "updatedAt": "2026-12-05T05:48:30.811805Z",
+  "competitive": "0.8219018768334833",
+  "volume24hr": "10084579.248860998",
+  "volume1wk": "37266729.204333",
+  "volume1mo": "92734386.102528",
+  "volume1yr": "105634426.215294",
   "enableOrderBook": "True",
-  "liquidityClob": "4944438.25712",
+  "liquidityClob": "4854212.64929",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,7 +197,7 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1055315.77022",
+  "liquidity": "1072216.08811",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
@@ -208,7 +208,7 @@
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-05T04:54:17.694156Z",
+  "updatedAt": "2026-12-05T05:48:18.407293Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,12 +222,12 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "volumeNum": "14455420.15941",
-  "liquidityNum": "1055315.77022",
+  "liquidityNum": "1072216.08811",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "723662.75",
-  "volume1wk": "4523278.239994001",
+  "volume24hr": "662932.75",
+  "volume1wk": "4522852.879994",
   "volume1mo": "12245444.66377",
   "volume1yr": "14455420.15941",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
@@ -261,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.016\", \"0.984\"]",
+    "outcomePrices": "[\"0.018\", \"0.982\"]",
     "closed": "False"
    },
    {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9685\", \"0.0315\"]",
+    "outcomePrices": "[\"0.9655\", \"0.0345\"]",
     "closed": "False"
    },
    {
@@ -286,12 +286,12 @@
  },
  "category_distribution": {
   "economy": 95,
-  "crypto": 194,
-  "sports": 771,
-  "tech": 458,
-  "politics": 243,
-  "culture": 80,
-  "geopolitics": 208,
+  "crypto": 186,
+  "tech": 460,
+  "sports": 776,
+  "politics": 240,
+  "culture": 86,
+  "geopolitics": 209,
   "(空)": 41
  },
  "tag_samples": [
@@ -318,23 +318,6 @@
    ]
   },
   {
-   "title": "Spurs vs. Mavericks",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
-   ]
-  },
-  {
-   "title": "Texas Tech vs. Utah",
-   "tags": [
-    "Sports",
-    "CFB",
-    "Games"
-   ]
-  },
-  {
    "title": "What price will Bitcoin hit November 30-December 6?",
    "tags": [
     "Crypto",
@@ -343,17 +326,6 @@
     "Hide From New",
     "Bitcoin",
     "Weekly"
-   ]
-  },
-  {
-   "title": "What price will Bitcoin hit on December 4?",
-   "tags": [
-    "Crypto",
-    "Crypto Prices",
-    "Recurring",
-    "Hide From New",
-    "Bitcoin",
-    "Daily"
    ]
   },
   {
@@ -368,6 +340,14 @@
    ]
   },
   {
+   "title": "North Dakota State vs. New Mexico",
+   "tags": [
+    "Sports",
+    "CFB",
+    "Games"
+   ]
+  },
+  {
    "title": "What price will Bitcoin hit in December?",
    "tags": [
     "Bitcoin",
@@ -377,33 +357,55 @@
     "Crypto Prices",
     "Recurring"
    ]
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "tags": [
+    "United States",
+    "Elections",
+    "Politics",
+    "US Election",
+    "World Elections",
+    "Earn 3.25%"
+   ]
+  },
+  {
+   "title": "Jensen Huang out as NVIDIA CEO again by...?",
+   "tags": [
+    "ceo",
+    "Tech",
+    "NVIDIA",
+    "resign",
+    "Finance",
+    "Big Tech"
+   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "What price will Bitcoin hit in 2026?",
-  "Spurs vs. Mavericks",
-  "Texas Tech vs. Utah",
   "What price will Bitcoin hit November 30-December 6?",
-  "What price will Bitcoin hit on December 4?",
   "Next French Presidential Election",
+  "North Dakota State vs. New Mexico",
   "What price will Bitcoin hit in December?",
-  "NBA: 2027 Champion",
   "Democratic Presidential Nominee 2028",
   "Jensen Huang out as NVIDIA CEO again by...?",
-  "North Dakota State vs. New Mexico",
   "Fed Decision in January?",
   "Will Satoshi move any Bitcoin by...?",
-  "Sabres vs. Canucks",
-  "Prime Minister of Israel after the next election?",
+  "Counter-Strike: NIP vs Vitality (BO3) - PGL Major Singapore Stage 3",
+  "NBA: 2027 Champion",
   "Another Fed rate hike in 2026?",
   "Bitcoin above ___ on December 5?",
+  "Prime Minister of Israel after the next election?",
+  "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
   "Elon Musk # tweets December 3 - December 5, 2026?",
   "What price will Ethereum hit in December?",
   "What price will Ethereum hit in 2026?",
-  "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
   "Israel x Iran ceasefire continues through...?",
   "US x Iran Effective Ceasefire begins by...? (2 week pause)",
-  "Presidential Election Winner 2028"
+  "Presidential Election Winner 2028",
+  "Kraken vs. Ducks",
+  "Elon Musk # tweets December 1 - December 8, 2026?",
+  "UFC Fight Night: Yaroslav Amosov vs. Ian Machado Garry (Welterweight, Main Card)"
  ]
 }
