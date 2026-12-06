@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-06T16:27:01.888006+00:00",
+ "ts": "2026-12-06T17:25:48.320073+00:00",
  "pages_fetched": 21,
- "events_total": 2075,
- "sub_markets_total": 46994,
- "single_game_events": 934,
+ "events_total": 2072,
+ "sub_markets_total": 47085,
+ "single_game_events": 907,
  "event_keys": [
   "active",
   "archived",
@@ -166,18 +166,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "2694663.991",
-  "volume": "11078524.924047003",
-  "openInterest": "5313412.536508999",
+  "liquidity": "2295529.54016",
+  "volume": "11105070.354046999",
+  "openInterest": "4184435.623371001",
   "createdAt": "2026-12-05T15:05:32.135985Z",
-  "updatedAt": "2026-12-06T16:22:31.946233Z",
+  "updatedAt": "2026-12-06T17:24:31.273731Z",
   "competitive": "0.8620689655172414",
-  "volume24hr": "11076372.253771003",
-  "volume1wk": "11078524.924047003",
-  "volume1mo": "11078524.924047003",
-  "volume1yr": "11078524.924047003",
+  "volume24hr": "11100077.4736",
+  "volume1wk": "11105070.354046999",
+  "volume1mo": "11105070.354046999",
+  "volume1yr": "11105070.354046999",
   "enableOrderBook": "True",
-  "liquidityClob": "2694663.991",
+  "liquidityClob": "2295529.54016",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 29>",
@@ -207,7 +207,7 @@
   "active": "True",
   "closed": "True",
   "createdAt": "2026-12-05T15:05:32.418137Z",
-  "updatedAt": "2026-12-06T16:22:30.994705Z",
+  "updatedAt": "2026-12-06T17:22:32.164263Z",
   "closedTime": "2026-12-06 15:27:34.26563+00",
   "new": "False",
   "featured": "False",
@@ -223,10 +223,10 @@
   "endDateIso": "2026-12-06",
   "startDateIso": "2026-12-05",
   "hasReviewedDates": "True",
-  "volume24hr": "1444884.797777",
-  "volume1wk": "1444884.797777",
-  "volume1mo": "1444884.797777",
-  "volume1yr": "1444884.797777",
+  "volume24hr": "1444884.7977769997",
+  "volume1wk": "1444884.7977769997",
+  "volume1mo": "1444884.7977769997",
+  "volume1yr": "1444884.7977769997",
   "gameStartTime": "2026-12-06 12:20:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"846552674762440826641800489453678023984878929930872486219002297557081653248\", \"846552674762440826641800489453678023984878929930872486219002297557081653249\"]",
@@ -235,17 +235,8 @@
  "multi_option_event": {
   "title": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
   "slug": "cs2-mouz-ts7-2026-12-06",
-  "n_sub": 19,
+  "n_sub": 9,
   "sub_markets": [
-   {
-    "question": "Counter-Strike: MOUZ vs Spirit - Map 2 Winner",
-    "groupItemTitle": "Map 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"MOUZ\", \"Spirit\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
    {
     "question": "Counter-Strike: MOUZ vs Spirit (BO3) - PGL Major Singapore Stage 3",
     "groupItemTitle": "Match Winner",
@@ -274,25 +265,34 @@
     "closed": "False"
    },
    {
-    "question": "Map 2 Total Rounds: Over/Under 21.5",
-    "groupItemTitle": "Map 2 Total Rounds: Over/Under 21.5",
+    "question": "Map 3 Rounds Handicap: Spirit (-3.5) vs MOUZ (+3.5)",
+    "groupItemTitle": "Map 3 Rounds Handicap: Spirit (-3.5) vs MOUZ (+3.5)",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Spirit\", \"MOUZ\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Map 3 Total Rounds: Over/Under 21.5",
+    "groupItemTitle": "Map 3 Total Rounds: Over/Under 21.5",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.1\", \"0.9\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 907,
-  "crypto": 135,
-  "economy": 92,
-  "tech": 453,
-  "politics": 198,
-  "geopolitics": 197,
-  "culture": 68,
-  "(空)": 25
+  "sports": 897,
+  "crypto": 133,
+  "economy": 95,
+  "tech": 444,
+  "politics": 202,
+  "geopolitics": 202,
+  "culture": 72,
+  "(空)": 27
  },
  "tag_samples": [
   {
@@ -337,6 +337,15 @@
    ]
   },
   {
+   "title": "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
    "title": "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
    "tags": [
     "Esports",
@@ -355,21 +364,11 @@
    ]
   },
   {
-   "title": "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
+   "title": "Chargers vs. Buccaneers",
    "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
-   "title": "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
+    "Sports",
+    "NFL",
+    "Games"
    ]
   }
  ],
@@ -378,26 +377,26 @@
   "Will Satoshi move any Bitcoin by...?",
   "Athletic Club vs. Real Madrid CF",
   "Fed Decision in December?",
+  "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
   "Dota 2: PlayTime vs Team Nemesis (BO3) - DreamLeague Group Stage",
   "Dota 2: Team Liquid vs Team Yandex (BO3) - DreamLeague Group Stage",
+  "Chargers vs. Buccaneers",
   "Dota 2: RISE vs Team Tidebound (BO3) - DreamLeague Group Stage",
   "Dota 2: Natus Vincere vs Xtreme Gaming (BO3) - DreamLeague Group Stage",
-  "What price will Bitcoin hit in 2026?",
-  "Dota 2: OG vs 1win (BO3) - DreamLeague Group Stage",
   "Dota 2: PARIVISION vs Aurora (BO3) - DreamLeague Group Stage",
+  "What price will Bitcoin hit in 2026?",
+  "Dota 2: DO KONCA vs HULIGANI (BO3) - DreamLeague Group Stage",
+  "Athletic Club vs. Real Madrid CF - More Markets",
+  "Tottenham Hotspur FC vs. Arsenal FC - More Markets",
   "Prime Minister of Israel after the next election?",
   "Jaguars vs. Bears",
   "What price will Bitcoin hit November 30-December 6?",
-  "Athletic Club vs. Real Madrid CF - More Markets",
-  "Dota 2: DO KONCA vs HULIGANI (BO3) - DreamLeague Group Stage",
+  "Dota 2: Yellow Submarine vs Team Lynx (BO3) - DreamLeague Group Stage",
+  "Tottenham Hotspur FC vs. Arsenal FC",
+  "Commanders vs. Titans",
   "Will the US confirm that aliens exist by...?",
   "Next French Presidential Election",
-  "What price will Bitcoin hit in December?",
-  "What price will Bitcoin hit on December 6?",
-  "Clarity Act (H.R.3633) signed into law in 2026?",
-  "Abu Dhabi Grand Prix: Driver Winner",
-  "FC Schalke 04 vs. BV Borussia 09 Dortmund",
-  "Israel x Iran ceasefire continues through...?",
-  "ADO Den Haag vs. SBV Excelsior"
+  "Angers: Clara Burel vs Aliona Falei",
+  "What price will Bitcoin hit in December?"
  ]
 }
