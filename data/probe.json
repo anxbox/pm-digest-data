@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-06T01:55:13.829231+00:00",
+ "ts": "2026-12-06T02:47:55.043530+00:00",
  "pages_fetched": 21,
- "events_total": 2085,
- "sub_markets_total": 46518,
- "single_game_events": 711,
+ "events_total": 2099,
+ "sub_markets_total": 46867,
+ "single_game_events": 712,
  "event_keys": [
   "active",
   "archived",
@@ -158,19 +158,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "220336.47003",
-  "volume": "16029266.016785",
-  "openInterest": "4143704.919454",
+  "liquidity": "88007.71577",
+  "volume": "17694520.858677",
+  "openInterest": "3716652.968591",
   "createdAt": "2026-01-09T18:03:51.547292Z",
-  "updatedAt": "2026-12-06T01:50:27.830351Z",
-  "competitive": "0.8990986535997662",
-  "volume24hr": "8995526.788898999",
-  "volume1wk": "10391770.661754",
-  "volume1mo": "11022306.951779999",
-  "volume1yr": "16609212.93718",
+  "updatedAt": "2026-12-06T02:46:27.944946Z",
+  "competitive": "0.9071117561683599",
+  "volume24hr": "10068550.128364002",
+  "volume1wk": "11486535.242555",
+  "volume1mo": "12117051.532581002",
+  "volume1yr": "17703977.517981",
   "enableOrderBook": "True",
-  "liquidityClob": "220336.47003",
-  "commentCount": "637",
+  "liquidityClob": "88007.71577",
+  "commentCount": "667",
   "markets": "<list 3>",
   "tags": "<list 5>",
   "cyom": "False",
@@ -189,18 +189,18 @@
   "slug": "will-satoshi-move-any-bitcoin-in-2026",
   "resolutionSource": "https://intel.arkm.com/explorer/entity/satoshi-nakamoto",
   "endDate": "2027-01-01T04:59:00Z",
-  "liquidity": "203294.46926",
+  "liquidity": "186120.96615",
   "startDate": "2026-01-09T18:05:01.825138Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
   "description": "This market will resolve to “Yes” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer shows an “Outflow” or “Swaps” transaction at",
   "outcomes": "[\"Yes\", \"No\"]",
-  "outcomePrices": "[\"0.036\", \"0.964\"]",
-  "volume": "15598195.213569999",
+  "outcomePrices": "[\"0.0485\", \"0.9515\"]",
+  "volume": "17210939.415145",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-01-09T18:03:52.462137Z",
-  "updatedAt": "2026-12-06T01:50:18.058164Z",
+  "updatedAt": "2026-12-06T02:46:17.804219Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0x91430CaD2d3975766499717fA0D66A78D814E5c5",
@@ -214,15 +214,15 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "disputed",
-  "volumeNum": "15598195.213569999",
-  "liquidityNum": "203294.46926",
+  "volumeNum": "17210939.415145",
+  "liquidityNum": "186120.96615",
   "endDateIso": "2027-01-01",
   "startDateIso": "2026-01-09",
   "hasReviewedDates": "True",
-  "volume24hr": "8661555.23305",
-  "volume1wk": "9949208.33796",
-  "volume1mo": "10579744.627985999",
-  "volume1yr": "16166650.613386"
+  "volume24hr": "9689348.906235002",
+  "volume1wk": "10998703.470128",
+  "volume1mo": "11629219.760154001",
+  "volume1yr": "17216145.745554"
  },
  "multi_option_event": {
   "title": "Will Satoshi move any Bitcoin by...?",
@@ -235,7 +235,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.036\", \"0.964\"]",
+    "outcomePrices": "[\"0.0485\", \"0.9515\"]",
     "closed": "False"
    },
    {
@@ -244,7 +244,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.165\", \"0.835\"]",
+    "outcomePrices": "[\"0.18\", \"0.82\"]",
     "closed": "False"
    },
    {
@@ -253,20 +253,20 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.14\", \"0.86\"]",
+    "outcomePrices": "[\"0.135\", \"0.865\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "crypto": 175,
-  "economy": 103,
-  "sports": 737,
-  "tech": 483,
-  "politics": 241,
-  "geopolitics": 228,
-  "culture": 84,
-  "(空)": 34
+  "crypto": 176,
+  "sports": 740,
+  "economy": 104,
+  "tech": 487,
+  "politics": 236,
+  "geopolitics": 234,
+  "culture": 87,
+  "(空)": 35
  },
  "tag_samples": [
   {
@@ -277,6 +277,15 @@
     "Crypto",
     "Bitcoin",
     "Satoshi"
+   ]
+  },
+  {
+   "title": "Celtics vs. Pistons",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
    ]
   },
   {
@@ -302,15 +311,6 @@
    ]
   },
   {
-   "title": "Celtics vs. Pistons",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
-   ]
-  },
-  {
    "title": "Indiana vs. UCLA",
    "tags": [
     "Sports",
@@ -330,15 +330,6 @@
    ]
   },
   {
-   "title": "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -348,33 +339,42 @@
     "Politics",
     "Global Elections"
    ]
+  },
+  {
+   "title": "Grizzlies vs. Trail Blazers",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
   }
  ],
  "top_titles": [
   "Will Satoshi move any Bitcoin by...?",
+  "Celtics vs. Pistons",
   "Fed Decision in December?",
   "What price will Bitcoin hit in 2026?",
-  "Celtics vs. Pistons",
   "Indiana vs. UCLA",
   "What price will Bitcoin hit on December 5?",
-  "Dota 2: GamerLegion vs Froglings (BO3) - DreamLeague Group Stage",
   "Next French Presidential Election",
+  "Grizzlies vs. Trail Blazers",
   "What price will Bitcoin hit November 30-December 6?",
   "What price will Bitcoin hit in December?",
-  "Grizzlies vs. Trail Blazers",
-  "US x Iran Effective Ceasefire begins by...? (2 week pause)",
   "Prime Minister of Israel after the next election?",
-  "What price will Ethereum hit in 2026?",
+  "US x Iran Effective Ceasefire begins by...? (2 week pause)",
   "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
-  "Israel x Iran ceasefire continues through...?",
+  "What price will Ethereum hit in 2026?",
   "Presidential Election Winner 2028",
-  "Jensen Huang out as NVIDIA CEO again by...?",
   "NK Slaven Belupo vs. HNK Hajduk Split",
-  "PGL Major Singapore 2026: Winner",
+  "Israel x Iran ceasefire continues through...?",
   "Elon Musk # tweets December 1 - December 8, 2026?",
+  "Jensen Huang out as NVIDIA CEO again by...?",
+  "PGL Major Singapore 2026: Winner",
+  "North Texas vs. UTSA",
+  "New England Revolution vs. Columbus Crew - More Markets",
   "B200 average rental price in December 2026?",
   "NBA: 2027 Champion",
-  "North Texas vs. UTSA",
-  "Counter-Strike: FORZE Reload vs Donstu Esports (BO3) - CCT Europe Group Stage"
+  "Avalanche vs. Rangers"
  ]
 }
