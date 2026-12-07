@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-06T23:24:15.929362+00:00",
+ "ts": "2026-12-07T00:24:47.167292+00:00",
  "pages_fetched": 21,
- "events_total": 2099,
- "sub_markets_total": 43052,
- "single_game_events": 695,
+ "events_total": 2088,
+ "sub_markets_total": 43199,
+ "single_game_events": 656,
  "event_keys": [
   "active",
   "archived",
@@ -159,18 +159,18 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "379347.71369",
-  "volume": "20934385.672748003",
-  "openInterest": "3761048.775624",
+  "liquidity": "343900.59136",
+  "volume": "20962479.093075",
+  "openInterest": "3765678.375303",
   "createdAt": "2026-01-09T18:03:51.547292Z",
-  "updatedAt": "2026-12-06T23:22:29.520876Z",
-  "competitive": "0.8936350841134023",
-  "volume24hr": "5660234.331966",
-  "volume1wk": "14710372.189061",
-  "volume1mo": "15341704.653242998",
-  "volume1yr": "20934901.072747998",
+  "updatedAt": "2026-12-07T00:18:27.644798Z",
+  "competitive": "0.8880797495615106",
+  "volume24hr": "5540815.445839",
+  "volume1wk": "14740152.209388",
+  "volume1mo": "15371453.967325997",
+  "volume1yr": "20964681.093074996",
   "enableOrderBook": "True",
-  "liquidityClob": "379347.71369",
+  "liquidityClob": "343900.59136",
   "commentCount": "780",
   "markets": "<list 3>",
   "tags": "<list 5>",
@@ -190,18 +190,18 @@
   "slug": "will-satoshi-move-any-bitcoin-in-2026",
   "resolutionSource": "https://intel.arkm.com/explorer/entity/satoshi-nakamoto",
   "endDate": "2027-01-01T04:59:00Z",
-  "liquidity": "251786.29819",
+  "liquidity": "216698.88248",
   "startDate": "2026-01-09T18:05:01.825138Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-satoshi-move-any-bitcoin-in-2025--yj25LtDXYuO.jpg",
   "description": "This market will resolve to “Yes” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer shows an “Outflow” or “Swaps” transaction at",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.047\", \"0.953\"]",
-  "volume": "20282878.896041",
+  "volume": "20304462.783034",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-01-09T18:03:52.462137Z",
-  "updatedAt": "2026-12-06T23:22:17.227763Z",
+  "updatedAt": "2026-12-07T00:18:17.279879Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0x91430CaD2d3975766499717fA0D66A78D814E5c5",
@@ -215,15 +215,15 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "disputed",
-  "volumeNum": "20282878.896041",
-  "liquidityNum": "251786.29819",
+  "volumeNum": "20304462.783034",
+  "liquidityNum": "216698.88248",
   "endDateIso": "2027-01-01",
   "startDateIso": "2026-01-09",
   "hasReviewedDates": "True",
-  "volume24hr": "5336207.706622001",
-  "volume1wk": "14060752.849438999",
-  "volume1mo": "14692085.313620998",
-  "volume1yr": "20285281.733125996"
+  "volume24hr": "5245287.019139",
+  "volume1wk": "14082135.899347",
+  "volume1mo": "14713437.657284997",
+  "volume1yr": "20306664.783033993"
  },
  "multi_option_event": {
   "title": "Will Satoshi move any Bitcoin by...?",
@@ -260,14 +260,14 @@
   ]
  },
  "category_distribution": {
-  "crypto": 159,
+  "crypto": 157,
   "economy": 103,
-  "sports": 756,
+  "sports": 731,
   "tech": 502,
-  "geopolitics": 242,
-  "politics": 218,
-  "culture": 84,
-  "(空)": 35
+  "geopolitics": 248,
+  "politics": 225,
+  "culture": 86,
+  "(空)": 36
  },
  "tag_samples": [
   {
@@ -292,6 +292,23 @@
    ]
   },
   {
+   "title": "Clippers vs. Timberwolves",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
+   "title": "Bills vs. Patriots",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
    "title": "Dolphins vs. Broncos",
    "tags": [
     "Sports",
@@ -300,7 +317,16 @@
    ]
   },
   {
-   "title": "Bills vs. Patriots",
+   "title": "Bucks vs. Jazz",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
+   "title": "Panthers vs. Vikings",
    "tags": [
     "Sports",
     "NFL",
@@ -317,59 +343,33 @@
     "Politics",
     "Global Elections"
    ]
-  },
-  {
-   "title": "Bucks vs. Jazz",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
-   ]
-  },
-  {
-   "title": "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
-   "title": "Panthers vs. Vikings",
-   "tags": [
-    "Sports",
-    "NFL",
-    "Games"
-   ]
   }
  ],
  "top_titles": [
   "Will Satoshi move any Bitcoin by...?",
   "Fed Decision in December?",
-  "Dolphins vs. Broncos",
+  "Clippers vs. Timberwolves",
   "Bills vs. Patriots",
-  "Next French Presidential Election",
+  "Dolphins vs. Broncos",
   "Bucks vs. Jazz",
-  "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
   "Panthers vs. Vikings",
+  "Next French Presidential Election",
+  "Eagles vs. Cardinals",
+  "Dota 2: LGD Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
   "Prime Minister of Israel after the next election?",
   "Dota 2: GamerLegion vs Inner Circle (BO3) - DreamLeague Group Stage",
   "Russia military action against EU country by...?",
   "What price will Bitcoin hit in 2026?",
-  "Eagles vs. Cardinals",
-  "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
   "Magic vs. Cavaliers",
+  "Dota 2: Team Spirit vs LEGION (BO3) - DreamLeague Group Stage",
   "What price will Bitcoin hit November 30-December 6?",
   "What price will Bitcoin hit on December 6?",
+  "Wizards vs. Knicks",
+  "Lakers vs. Thunder",
   "Dota 2: Team Resilience vs Froglings (BO3) - DreamLeague Group Stage",
   "Will the US confirm that aliens exist by...?",
-  "Wizards vs. Knicks",
   "What price will Bitcoin hit in December?",
-  "Elon Musk # tweets December 1 - December 8, 2026?",
   "Clarity Act (H.R.3633) signed into law in 2026?",
-  "PGL Major Singapore 2026: Winner",
-  "ADO Den Haag vs. SBV Excelsior"
+  "Elon Musk # tweets December 1 - December 8, 2026?"
  ]
 }
