@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-07T20:11:45.190079+00:00",
+ "ts": "2026-12-07T21:20:05.546497+00:00",
  "pages_fetched": 21,
- "events_total": 2091,
- "sub_markets_total": 39863,
- "single_game_events": 626,
+ "events_total": 2099,
+ "sub_markets_total": 39625,
+ "single_game_events": 614,
  "event_keys": [
   "active",
   "archived",
@@ -167,19 +167,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "3660685.31784",
-  "volume": "118395861.41400301",
-  "openInterest": "18967975.705418",
+  "liquidity": "3859057.88791",
+  "volume": "118695202.63377601",
+  "openInterest": "19062231.212118004",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-07T20:08:40.574177Z",
+  "updatedAt": "2026-12-07T21:14:41.194061Z",
   "competitive": "0.8168584888648914",
-  "volume24hr": "7320747.518257",
-  "volume1wk": "41784722.753262",
-  "volume1mo": "101795070.280054",
-  "volume1yr": "118397566.41400298",
+  "volume24hr": "7308834.890181",
+  "volume1wk": "41755440.8054",
+  "volume1mo": "102121823.372133",
+  "volume1yr": "118725678.934612",
   "enableOrderBook": "True",
-  "liquidityClob": "3660685.31784",
+  "liquidityClob": "3859057.88791",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +198,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "461073.75709",
+  "liquidity": "481073.54452",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "17574419.961581",
+  "volume": "17605334.321581002",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-07T20:08:31.071849Z",
+  "updatedAt": "2026-12-07T21:12:31.26484Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +222,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "17574419.961581",
-  "liquidityNum": "461073.75709",
+  "volumeNum": "17605334.321581002",
+  "liquidityNum": "481073.54452",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1731454.578171",
-  "volume1wk": "6529784.506831",
-  "volume1mo": "14822438.392920999",
-  "volume1yr": "17574419.961580995",
+  "volume24hr": "1651849.4673350004",
+  "volume1wk": "6349995.756831",
+  "volume1mo": "14855852.752920998",
+  "volume1yr": "17607834.321581",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -262,7 +262,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0145\", \"0.9855\"]",
+    "outcomePrices": "[\"0.0155\", \"0.9845\"]",
     "closed": "False"
    },
    {
@@ -280,20 +280,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0095\", \"0.9905\"]",
+    "outcomePrices": "[\"0.0085\", \"0.9915\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 95,
-  "sports": 663,
-  "crypto": 148,
-  "tech": 513,
-  "geopolitics": 274,
-  "culture": 90,
-  "politics": 233,
-  "(空)": 75
+  "economy": 98,
+  "sports": 651,
+  "crypto": 147,
+  "tech": 522,
+  "geopolitics": 278,
+  "culture": 96,
+  "politics": 230,
+  "(空)": 77
  },
  "tag_samples": [
   {
@@ -308,25 +308,16 @@
    ]
   },
   {
-   "title": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
-   "title": "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
    "title": "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
+   "title": "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
    "tags": [
     "Esports",
     "Dota 2",
@@ -346,6 +337,15 @@
    ]
   },
   {
+   "title": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -357,14 +357,6 @@
    ]
   },
   {
-   "title": "Eagles vs. Cardinals",
-   "tags": [
-    "Sports",
-    "NFL",
-    "Games"
-   ]
-  },
-  {
    "title": "Dota 2: Team Tidebound vs Team Resilience (BO3) - DreamLeague Group Stage",
    "tags": [
     "Esports",
@@ -372,33 +364,41 @@
     "Games",
     "Sports"
    ]
+  },
+  {
+   "title": "Eagles vs. Cardinals",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
-  "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
-  "Dota 2: OG vs Team Spirit (BO3) - DreamLeague Group Stage",
   "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
+  "Dota 2: GamerLegion vs Team Nemesis (BO3) - DreamLeague Group Stage",
   "What price will Bitcoin hit in 2026?",
-  "Next French Presidential Election",
-  "Eagles vs. Cardinals",
-  "Dota 2: Team Tidebound vs Team Resilience (BO3) - DreamLeague Group Stage",
-  "Dota 2: Aurora vs Yellow Submarine (BO3) - DreamLeague Group Stage",
-  "Russia military action against EU country by...?",
   "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+  "Next French Presidential Election",
+  "Dota 2: Team Tidebound vs Team Resilience (BO3) - DreamLeague Group Stage",
+  "Eagles vs. Cardinals",
+  "Russia military action against EU country by...?",
   "Elon Musk # tweets December 1 - December 8, 2026?",
   "Nonthaburi 3: Markus Malaszszak vs Yasutaka Uchiyama",
   "What price will Bitcoin hit on December 7?",
   "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
+  "Warriors vs. Pelicans",
   "Will Satoshi move any Bitcoin by...?",
   "Prime Minister of Israel after the next election?",
-  "Presidential Election Winner 2028",
-  "Avalanche vs. Islanders",
   "Cowboys vs. Seahawks",
+  "Presidential Election Winner 2028",
   "What price will Bitcoin hit in December?",
-  "Warriors vs. Pelicans",
   "NBA: 2027 Champion",
-  "TIME Person of the Year 2026: Which theme?",
+  "Heat vs. Pacers",
+  "Sevilla FC vs. Málaga CF",
+  "ACF Fiorentina vs. Cagliari Calcio - More Markets",
+  "Tesla and SpaceX merger officially announced by...?",
   "Jensen Huang out as NVIDIA CEO again by...?"
  ]
 }
