@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-08T20:55:47.528543+00:00",
+ "ts": "2026-12-08T21:51:08.395215+00:00",
  "pages_fetched": 21,
- "events_total": 2090,
- "sub_markets_total": 39087,
- "single_game_events": 712,
+ "events_total": 2098,
+ "sub_markets_total": 39659,
+ "single_game_events": 704,
  "event_keys": [
   "active",
   "archived",
@@ -105,7 +105,6 @@
   "negRiskOther",
   "negRiskRequestID",
   "new",
-  "oneDayPriceChange",
   "oneMonthPriceChange",
   "oneWeekPriceChange",
   "orderMinSize",
@@ -167,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4865200.96641",
-  "volume": "131770825.82065699",
-  "openInterest": "22168425.746222",
+  "liquidity": "4716799.46472",
+  "volume": "132784304.79700701",
+  "openInterest": "22347341.493607998",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-08T20:54:45.221431Z",
-  "competitive": "0.8133777871406599",
-  "volume24hr": "13351875.979064003",
-  "volume1wk": "48716338.621195",
-  "volume1mo": "115304891.087244",
-  "volume1yr": "132003691.885709",
+  "updatedAt": "2026-12-08T21:46:41.396912Z",
+  "competitive": "0.8143281029717886",
+  "volume24hr": "13833598.584153",
+  "volume1wk": "49411498.051686004",
+  "volume1mo": "116115311.36924101",
+  "volume1yr": "132814509.307",
   "enableOrderBook": "True",
-  "liquidityClob": "4865200.96641",
+  "liquidityClob": "4716799.46472",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1167651.20504",
+  "liquidity": "1170554.1661",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "19379275.055580996",
+  "volume": "19494035.055580996",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-08T20:54:31.923502Z",
+  "updatedAt": "2026-12-08T21:46:32.102559Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "19379275.055580996",
-  "liquidityNum": "1167651.20504",
+  "volumeNum": "19494035.055580996",
+  "liquidityNum": "1170554.1661",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1902340.734",
-  "volume1wk": "7788271.140830999",
-  "volume1mo": "16717405.449121",
-  "volume1yr": "19482175.055581",
+  "volume24hr": "1866175.4449999998",
+  "volume1wk": "7709491.524830999",
+  "volume1mo": "16729265.449121",
+  "volume1yr": "19494035.055581",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -262,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0135\", \"0.9865\"]",
+    "outcomePrices": "[\"0.014\", \"0.986\"]",
     "closed": "False"
    },
    {
@@ -271,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9785\", \"0.0215\"]",
+    "outcomePrices": "[\"0.9775\", \"0.0225\"]",
     "closed": "False"
    },
    {
@@ -286,14 +285,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 103,
-  "sports": 695,
-  "politics": 242,
-  "tech": 507,
-  "crypto": 159,
-  "geopolitics": 240,
-  "culture": 90,
-  "(空)": 54
+  "economy": 107,
+  "sports": 693,
+  "politics": 254,
+  "tech": 499,
+  "crypto": 161,
+  "geopolitics": 236,
+  "culture": 93,
+  "(空)": 55
  },
  "tag_samples": [
   {
@@ -328,14 +327,12 @@
    ]
   },
   {
-   "title": "Presidential Election Winner 2028",
+   "title": "FC Bayern München vs. SK Slavia Praha",
    "tags": [
-    "President",
-    "United States",
-    "US Election",
-    "Elections",
-    "Politics",
-    "World Elections"
+    "Sports",
+    "Games",
+    "Soccer",
+    "UCL"
    ]
   },
   {
@@ -348,7 +345,18 @@
    ]
   },
   {
-   "title": "FC Bayern München vs. SK Slavia Praha",
+   "title": "Presidential Election Winner 2028",
+   "tags": [
+    "President",
+    "United States",
+    "US Election",
+    "Elections",
+    "Politics",
+    "World Elections"
+   ]
+  },
+  {
+   "title": "FC Barcelona vs. Manchester City FC - More Markets",
    "tags": [
     "Sports",
     "Games",
@@ -364,42 +372,33 @@
     "Soccer",
     "UCL"
    ]
-  },
-  {
-   "title": "FC Barcelona vs. Manchester City FC - More Markets",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
-   ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "FC Barcelona vs. Manchester City FC",
   "Democratic Presidential Nominee 2028",
-  "Presidential Election Winner 2028",
-  "Aston Villa FC vs. Paris Saint-Germain FC",
   "FC Bayern München vs. SK Slavia Praha",
-  "AS Roma vs. Sporting CP",
+  "Aston Villa FC vs. Paris Saint-Germain FC",
+  "Presidential Election Winner 2028",
   "FC Barcelona vs. Manchester City FC - More Markets",
+  "AS Roma vs. Sporting CP",
   "Next French Presidential Election",
+  "FC Bayern München vs. SK Slavia Praha - More Markets",
   "What price will Bitcoin hit in 2026?",
   "Next General Secretary of the Chinese Communist Party?",
-  "FC Bayern München vs. SK Slavia Praha - More Markets",
-  "Al Gharafa SC vs. Al Nassr Club",
   "Aston Villa FC vs. Paris Saint-Germain FC - More Markets",
   "Republican Presidential Nominee 2028",
+  "Manchester United FC vs. RB Leipzig - More Markets",
+  "SSC Napoli vs. Club Brugge KV",
+  "Manchester United FC vs. RB Leipzig",
   "Prime Minister of Israel after the next election?",
   "Rio de Janeiro: Vladyslav Orlov vs Franco Ribero",
+  "Al Gharafa SC vs. Al Nassr Club",
+  "AEK vs. Galatasaray SK",
   "What price will Bitcoin hit on December 8?",
   "Dota 2: Zero Tenacity vs V (BO3) - EPL Masters Play-In Group B",
-  "Manchester United FC vs. RB Leipzig - More Markets",
   "Celtics vs. Hawks",
-  "SSC Napoli vs. Club Brugge KV",
-  "Will Satoshi move any Bitcoin by...?",
-  "Manchester United FC vs. RB Leipzig",
-  "TIME Person of the Year 2026"
+  "Will Satoshi move any Bitcoin by...?"
  ]
 }
