@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-08T12:42:35.769411+00:00",
+ "ts": "2026-12-08T14:13:24.510618+00:00",
  "pages_fetched": 21,
- "events_total": 2084,
- "sub_markets_total": 37215,
- "single_game_events": 689,
+ "events_total": 2096,
+ "sub_markets_total": 37345,
+ "single_game_events": 714,
  "event_keys": [
   "active",
   "archived",
@@ -66,7 +66,6 @@
   "archived",
   "automaticallyActive",
   "bestAsk",
-  "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
@@ -106,8 +105,8 @@
   "negRiskOther",
   "negRiskRequestID",
   "new",
-  "oneHourPriceChange",
   "oneMonthPriceChange",
+  "oneWeekPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -167,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4912979.49382",
-  "volume": "125458419.22197202",
-  "openInterest": "20524373.841908",
+  "liquidity": "4901765.9919",
+  "volume": "126490841.52187401",
+  "openInterest": "20880404.240888",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-08T12:36:42.12465Z",
-  "competitive": "0.8136946435905578",
-  "volume24hr": "10060917.357672",
-  "volume1wk": "46242911.233113",
-  "volume1mo": "108858786.303661",
-  "volume1yr": "125514097.235959",
+  "updatedAt": "2026-12-08T14:10:41.72835Z",
+  "competitive": "0.8143281029717886",
+  "volume24hr": "10696027.634839002",
+  "volume1wk": "46880320.187308",
+  "volume1mo": "109861240.656719",
+  "volume1yr": "126518868.73105499",
   "enableOrderBook": "True",
-  "liquidityClob": "4912979.49382",
+  "liquidityClob": "4901765.9919",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "367945.06657",
+  "liquidity": "565073.69322",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
-  "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "19004219.000581",
+  "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+  "volume": "19132093.705580994",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-08T12:38:30.874522Z",
+  "updatedAt": "2026-12-08T14:10:31.008487Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "19004219.000581",
-  "liquidityNum": "367945.06657",
+  "volumeNum": "19132093.705580994",
+  "liquidityNum": "565073.69322",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1930657.775",
-  "volume1wk": "7616987.121830999",
-  "volume1mo": "16254380.744321",
-  "volume1yr": "19006613.530581",
+  "volume24hr": "1933711.836",
+  "volume1wk": "7734611.936830999",
+  "volume1mo": "16379860.919321",
+  "volume1yr": "19132093.705581002",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -244,7 +243,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0015\", \"0.9985\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -253,7 +252,7 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0025\", \"0.9975\"]",
+    "outcomePrices": "[\"0.0015\", \"0.9985\"]",
     "closed": "False"
    },
    {
@@ -271,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9785\", \"0.0215\"]",
+    "outcomePrices": "[\"0.9775\", \"0.0225\"]",
     "closed": "False"
    },
    {
@@ -286,14 +285,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 102,
-  "tech": 488,
-  "culture": 93,
-  "crypto": 161,
-  "geopolitics": 264,
-  "politics": 223,
-  "sports": 684,
-  "(空)": 69
+  "economy": 103,
+  "politics": 235,
+  "culture": 94,
+  "tech": 494,
+  "crypto": 158,
+  "geopolitics": 252,
+  "sports": 696,
+  "(空)": 64
  },
  "tag_samples": [
   {
@@ -308,14 +307,25 @@
    ]
   },
   {
-   "title": "Next French Presidential Election",
+   "title": "Democratic Presidential Nominee 2028",
    "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
+    "United States",
+    "Elections",
     "Politics",
-    "Global Elections"
+    "US Election",
+    "World Elections",
+    "Earn 3.25%"
+   ]
+  },
+  {
+   "title": "Presidential Election Winner 2028",
+   "tags": [
+    "President",
+    "United States",
+    "US Election",
+    "Elections",
+    "Politics",
+    "World Elections"
    ]
   },
   {
@@ -325,6 +335,17 @@
     "Politics",
     "Tweet Markets",
     "Recurring"
+   ]
+  },
+  {
+   "title": "Next French Presidential Election",
+   "tags": [
+    "French Election",
+    "Main Election",
+    "France",
+    "World",
+    "Politics",
+    "Global Elections"
    ]
   },
   {
@@ -350,63 +371,39 @@
    ]
   },
   {
-   "title": "Prime Minister of Israel after the next election?",
+   "title": "Rio de Janeiro: Nicolas Zanellato vs Maxime Janvier",
    "tags": [
-    "Main Election",
-    "Israel Election",
-    "Politics",
-    "Middle East",
-    "Israel",
-    "Geopolitics"
-   ]
-  },
-  {
-   "title": "H100 average rental price in December 2026?",
-   "tags": [
-    "AI",
-    "H100",
-    "Ornn",
-    "Tech",
-    "NVIDIA",
-    "Compute"
-   ]
-  },
-  {
-   "title": "Will Satoshi move any Bitcoin by...?",
-   "tags": [
-    "Crypto Culture",
-    "Cryptography",
-    "Crypto",
-    "Bitcoin",
-    "Satoshi"
+    "Tennis",
+    "Sports",
+    "Games"
    ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
-  "Next French Presidential Election",
+  "Democratic Presidential Nominee 2028",
+  "Presidential Election Winner 2028",
   "Elon Musk # tweets December 1 - December 8, 2026?",
+  "Next French Presidential Election",
   "What price will Bitcoin hit in 2026?",
   "Next General Secretary of the Chinese Communist Party?",
+  "Rio de Janeiro: Nicolas Zanellato vs Maxime Janvier",
   "Prime Minister of Israel after the next election?",
   "H100 average rental price in December 2026?",
-  "Will Satoshi move any Bitcoin by...?",
   "What price will Bitcoin hit December 7-13?",
-  "US announces end of Iranian blockade by...?",
-  "Republican Presidential Nominee 2028",
   "Aston Villa FC vs. Paris Saint-Germain FC",
+  "US announces end of Iranian blockade by...?",
+  "Will Satoshi move any Bitcoin by...?",
+  "Republican Presidential Nominee 2028",
   "What price will Ethereum hit December 7-13?",
   "NBA: 2027 Champion",
-  "Presidential Election Winner 2028",
-  "Jensen Huang out as NVIDIA CEO again by...?",
+  "Highest grossing movie in 2026?",
   "H100 average rental price in January 2027?",
-  "TIME Person of the Year 2026",
-  "Russia military action against EU country by...?",
+  "Gukesh vs. Sindarov: Game 12",
+  "Counter-Strike: NAVI Junior vs Prestige (BO3) - European Pro League Group D",
+  "Jensen Huang out as NVIDIA CEO again by...?",
   "What price will Bitcoin hit on December 8?",
   "Bitcoin above ___ on December 8?",
-  "What price will Bitcoin hit in December?",
-  "TIME Person of the Year 2026: Which theme?",
-  "Another Fed rate hike in 2026?",
-  "H200 average rental price in December 2026?"
+  "TIME Person of the Year 2026"
  ]
 }
