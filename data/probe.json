@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-07T23:34:53.634610+00:00",
+ "ts": "2026-12-08T00:30:32.579558+00:00",
  "pages_fetched": 21,
- "events_total": 2093,
- "sub_markets_total": 39531,
- "single_game_events": 596,
+ "events_total": 2100,
+ "sub_markets_total": 39631,
+ "single_game_events": 578,
  "event_keys": [
   "active",
   "archived",
@@ -167,19 +167,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4326929.6002",
-  "volume": "119552075.49774902",
-  "openInterest": "19354990.193564996",
+  "liquidity": "4554858.28713",
+  "volume": "119874411.155242",
+  "openInterest": "19494342.923168",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-07T23:32:40.621961Z",
-  "competitive": "0.816542497770839",
-  "volume24hr": "7920626.2296899995",
-  "volume1wk": "42430732.975483",
-  "volume1mo": "102977786.514716",
-  "volume1yr": "119589047.140572",
+  "updatedAt": "2026-12-08T00:28:40.887867Z",
+  "competitive": "0.8171743907352036",
+  "volume24hr": "7907773.659744001",
+  "volume1wk": "42693796.869753",
+  "volume1mo": "103355848.169062",
+  "volume1yr": "119967733.58751601",
   "enableOrderBook": "True",
-  "liquidityClob": "4326929.6002",
+  "liquidityClob": "4554858.28713",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +198,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "511488.26176",
+  "liquidity": "675932.90582",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "17727935.110581",
+  "volume": "17768182.160581",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-07T23:32:30.752842Z",
+  "updatedAt": "2026-12-08T00:28:31.027951Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +222,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "17727935.110581",
-  "liquidityNum": "511488.26176",
+  "volumeNum": "17768182.160581",
+  "liquidityNum": "675932.90582",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1675376.045",
-  "volume1wk": "6463080.515831",
-  "volume1mo": "14975953.541920999",
-  "volume1yr": "17727935.110581",
+  "volume24hr": "1613159.6009999998",
+  "volume1wk": "6474632.535830999",
+  "volume1mo": "15016200.591920998",
+  "volume1yr": "17768182.160581",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -262,7 +262,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0145\", \"0.9855\"]",
+    "outcomePrices": "[\"0.0155\", \"0.9845\"]",
     "closed": "False"
    },
    {
@@ -286,14 +286,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 96,
-  "sports": 644,
-  "crypto": 157,
-  "tech": 504,
-  "culture": 99,
-  "geopolitics": 276,
-  "politics": 233,
-  "(空)": 84
+  "economy": 100,
+  "sports": 641,
+  "crypto": 161,
+  "tech": 498,
+  "culture": 98,
+  "geopolitics": 277,
+  "politics": 239,
+  "(空)": 86
  },
  "tag_samples": [
   {
@@ -317,21 +317,21 @@
    ]
   },
   {
-   "title": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
    "title": "Heat vs. Pacers",
    "tags": [
     "Sports",
     "NBA",
     "Games",
     "Basketball"
+   ]
+  },
+  {
+   "title": "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
    ]
   },
   {
@@ -365,42 +365,40 @@
    ]
   },
   {
-   "title": "What price will Bitcoin hit on December 7?",
+   "title": "Warriors vs. Pelicans",
    "tags": [
-    "Crypto",
-    "Crypto Prices",
-    "Recurring",
-    "Hide From New",
-    "Bitcoin",
-    "Daily"
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
    ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "Dota 2: PARIVISION vs LGD Gaming (BO3) - DreamLeague Group Stage",
-  "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
   "Heat vs. Pacers",
+  "Dota 2: Xtreme Gaming vs CyberHero (BO3) - DreamLeague Group Stage",
   "What price will Bitcoin hit in 2026?",
   "Next French Presidential Election",
   "Cowboys vs. Seahawks",
+  "Warriors vs. Pelicans",
+  "Hornets vs. Raptors",
   "What price will Bitcoin hit on December 7?",
   "Elon Musk # tweets December 1 - December 8, 2026?",
-  "Nonthaburi 3: Markus Malaszszak vs Yasutaka Uchiyama",
-  "Warriors vs. Pelicans",
   "Dota 2: HULIGANI vs LEGION (BO3) - DreamLeague Group Stage",
-  "Eagles vs. Cardinals",
   "Russia military action against EU country by...?",
   "US announces end of Iranian blockade by...?",
+  "Nets vs. Bulls",
   "Presidential Election Winner 2028",
   "NBA: 2027 Champion",
-  "What price will Bitcoin hit in December?",
-  "Nets vs. Bulls",
-  "Tesla and SpaceX merger officially announced by...?",
-  "Jensen Huang out as NVIDIA CEO again by...?",
-  "Another Fed rate hike in 2026?",
   "Will Satoshi move any Bitcoin by...?",
   "Prime Minister of Israel after the next election?",
-  "H100 average rental price in December 2026?"
+  "What price will Bitcoin hit in December?",
+  "What price will Bitcoin hit December 7-13?",
+  "Tesla and SpaceX merger officially announced by...?",
+  "Another Fed rate hike in 2026?",
+  "Counter-Strike: Turma do Pagode vs BARCA (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+  "Jensen Huang out as NVIDIA CEO again by...?"
  ]
 }
