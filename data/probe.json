@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-08T21:51:08.395215+00:00",
+ "ts": "2026-12-08T22:51:50.073887+00:00",
  "pages_fetched": 21,
- "events_total": 2098,
- "sub_markets_total": 39659,
- "single_game_events": 704,
+ "events_total": 2100,
+ "sub_markets_total": 40255,
+ "single_game_events": 646,
  "event_keys": [
   "active",
   "archived",
@@ -166,19 +166,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "4716799.46472",
-  "volume": "132784304.79700701",
-  "openInterest": "22347341.493607998",
+  "liquidity": "4906877.18819",
+  "volume": "133385847.91231899",
+  "openInterest": "22479273.882721998",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-08T21:46:41.396912Z",
-  "competitive": "0.8143281029717886",
-  "volume24hr": "13833598.584153",
-  "volume1wk": "49411498.051686004",
-  "volume1mo": "116115311.36924101",
-  "volume1yr": "132814509.307",
+  "updatedAt": "2026-12-08T22:50:42.281685Z",
+  "competitive": "0.8136946435905578",
+  "volume24hr": "14308833.944016",
+  "volume1wk": "50011164.516771",
+  "volume1mo": "116846633.32430701",
+  "volume1yr": "133551401.607245",
   "enableOrderBook": "True",
-  "liquidityClob": "4716799.46472",
+  "liquidityClob": "4906877.18819",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1170554.1661",
+  "liquidity": "830145.95758",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "19494035.055580996",
+  "volume": "19759279.155580997",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-08T21:46:32.102559Z",
+  "updatedAt": "2026-12-08T22:50:31.64235Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "19494035.055580996",
-  "liquidityNum": "1170554.1661",
+  "volumeNum": "19759279.155580997",
+  "liquidityNum": "830145.95758",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "1866175.4449999998",
-  "volume1wk": "7709491.524830999",
-  "volume1mo": "16729265.449121",
-  "volume1yr": "19494035.055581",
+  "volume24hr": "2168344.045",
+  "volume1wk": "8074685.624830998",
+  "volume1mo": "17089161.530046",
+  "volume1yr": "19859279.155580997",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -261,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.014\", \"0.986\"]",
+    "outcomePrices": "[\"0.0135\", \"0.9865\"]",
     "closed": "False"
    },
    {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9775\", \"0.0225\"]",
+    "outcomePrices": "[\"0.9785\", \"0.0215\"]",
     "closed": "False"
    },
    {
@@ -279,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0075\", \"0.9925\"]",
+    "outcomePrices": "[\"0.0065\", \"0.9935\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "economy": 107,
-  "sports": 693,
-  "politics": 254,
-  "tech": 499,
-  "crypto": 161,
-  "geopolitics": 236,
-  "culture": 93,
-  "(空)": 55
+  "economy": 108,
+  "politics": 273,
+  "tech": 502,
+  "crypto": 173,
+  "geopolitics": 242,
+  "sports": 659,
+  "culture": 90,
+  "(空)": 53
  },
  "tag_samples": [
   {
@@ -307,15 +307,6 @@
    ]
   },
   {
-   "title": "FC Barcelona vs. Manchester City FC",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
-   ]
-  },
-  {
    "title": "Democratic Presidential Nominee 2028",
    "tags": [
     "United States",
@@ -324,24 +315,6 @@
     "US Election",
     "World Elections",
     "Earn 3.25%"
-   ]
-  },
-  {
-   "title": "FC Bayern München vs. SK Slavia Praha",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
-   ]
-  },
-  {
-   "title": "Aston Villa FC vs. Paris Saint-Germain FC",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
    ]
   },
   {
@@ -356,49 +329,84 @@
    ]
   },
   {
-   "title": "FC Barcelona vs. Manchester City FC - More Markets",
+   "title": "Next French Presidential Election",
    "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
+    "French Election",
+    "Main Election",
+    "France",
+    "World",
+    "Politics",
+    "Global Elections"
    ]
   },
   {
-   "title": "AS Roma vs. Sporting CP",
+   "title": "What price will Bitcoin hit in 2026?",
+   "tags": [
+    "Bitcoin",
+    "Yearly",
+    "Hit Price",
+    "Crypto Prices",
+    "Crypto",
+    "Earn 3.25%"
+   ]
+  },
+  {
+   "title": "Next General Secretary of the Chinese Communist Party?",
+   "tags": [
+    "Xi",
+    "China",
+    "World",
+    "purges",
+    "Politics",
+    "Geopolitics"
+   ]
+  },
+  {
+   "title": "Republican Presidential Nominee 2028",
+   "tags": [
+    "United States",
+    "Politics",
+    "US Election",
+    "Elections",
+    "World Elections",
+    "Global Elections"
+   ]
+  },
+  {
+   "title": "Spurs vs. Grizzlies",
    "tags": [
     "Sports",
+    "NBA",
     "Games",
-    "Soccer",
-    "UCL"
+    "Basketball"
    ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
-  "FC Barcelona vs. Manchester City FC",
   "Democratic Presidential Nominee 2028",
-  "FC Bayern München vs. SK Slavia Praha",
-  "Aston Villa FC vs. Paris Saint-Germain FC",
   "Presidential Election Winner 2028",
-  "FC Barcelona vs. Manchester City FC - More Markets",
-  "AS Roma vs. Sporting CP",
   "Next French Presidential Election",
-  "FC Bayern München vs. SK Slavia Praha - More Markets",
   "What price will Bitcoin hit in 2026?",
   "Next General Secretary of the Chinese Communist Party?",
-  "Aston Villa FC vs. Paris Saint-Germain FC - More Markets",
   "Republican Presidential Nominee 2028",
-  "Manchester United FC vs. RB Leipzig - More Markets",
-  "SSC Napoli vs. Club Brugge KV",
-  "Manchester United FC vs. RB Leipzig",
+  "Spurs vs. Grizzlies",
   "Prime Minister of Israel after the next election?",
-  "Rio de Janeiro: Vladyslav Orlov vs Franco Ribero",
-  "Al Gharafa SC vs. Al Nassr Club",
-  "AEK vs. Galatasaray SK",
+  "Celtics vs. Hawks",
   "What price will Bitcoin hit on December 8?",
   "Dota 2: Zero Tenacity vs V (BO3) - EPL Masters Play-In Group B",
-  "Celtics vs. Hawks",
-  "Will Satoshi move any Bitcoin by...?"
+  "Will Satoshi move any Bitcoin by...?",
+  "TIME Person of the Year 2026",
+  "What price will Bitcoin hit in December?",
+  "What price will Bitcoin hit December 7-13?",
+  "What price will Ethereum hit December 7-13?",
+  "H100 average rental price in December 2026?",
+  "Highest grossing movie in 2026?",
+  "Jensen Huang out as NVIDIA CEO again by...?",
+  "NBA: 2027 Champion",
+  "UEFA Champions League: 2027 Champion",
+  "H100 average rental price in January 2027?",
+  "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+  "Elon Musk # tweets December 7 - December 9, 2026?"
  ]
 }
