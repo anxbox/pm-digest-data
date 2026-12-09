@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-09T03:59:35.746643+00:00",
+ "ts": "2026-12-09T05:31:04.212711+00:00",
  "pages_fetched": 21,
- "events_total": 2092,
- "sub_markets_total": 39355,
- "single_game_events": 621,
+ "events_total": 2100,
+ "sub_markets_total": 39035,
+ "single_game_events": 629,
  "event_keys": [
   "active",
   "archived",
@@ -167,19 +167,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "6233334.19868",
-  "volume": "139109479.063233",
-  "openInterest": "23942442.856487",
+  "liquidity": "6670462.47847",
+  "volume": "140271642.86016598",
+  "openInterest": "24569761.562944",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-09T03:58:42.786663Z",
-  "competitive": "0.8124267165713318",
-  "volume24hr": "17246219.907466",
-  "volume1wk": "54784991.496363",
-  "volume1mo": "122430633.571657",
-  "volume1yr": "139201025.456672",
+  "updatedAt": "2026-12-09T05:26:42.937264Z",
+  "competitive": "0.8111574710137947",
+  "volume24hr": "18179043.528757",
+  "volume1wk": "55675257.519419",
+  "volume1mo": "123578420.647428",
+  "volume1yr": "140354630.638547",
   "enableOrderBook": "True",
-  "liquidityClob": "6233334.19868",
+  "liquidityClob": "6670462.47847",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -198,18 +198,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "898152.13531",
+  "liquidity": "1198620.9616",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0015\", \"0.9985\"]",
-  "volume": "20893743.110580996",
+  "volume": "20953968.923581",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-09T03:58:31.716788Z",
+  "updatedAt": "2026-12-09T05:26:32.088308Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -222,15 +222,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "20893743.110580996",
-  "liquidityNum": "898152.13531",
+  "volumeNum": "20953968.923581",
+  "liquidityNum": "1198620.9616",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "3147173.153",
-  "volume1wk": "9032329.928830998",
-  "volume1mo": "18137344.608046",
-  "volume1yr": "20919355.313581",
+  "volume24hr": "3123009.763",
+  "volume1wk": "9007007.710831",
+  "volume1mo": "18173233.918046",
+  "volume1yr": "20955458.923580997",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -262,7 +262,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0075\", \"0.9925\"]",
+    "outcomePrices": "[\"0.008\", \"0.992\"]",
     "closed": "False"
    },
    {
@@ -271,7 +271,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9805\", \"0.0195\"]",
+    "outcomePrices": "[\"0.9825\", \"0.0175\"]",
     "closed": "False"
    },
    {
@@ -286,14 +286,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 106,
-  "politics": 266,
-  "sports": 649,
+  "economy": 108,
+  "politics": 262,
+  "sports": 659,
   "tech": 501,
-  "crypto": 181,
-  "geopolitics": 245,
-  "culture": 86,
-  "(空)": 58
+  "crypto": 170,
+  "culture": 89,
+  "geopolitics": 249,
+  "(空)": 62
  },
  "tag_samples": [
   {
@@ -350,17 +350,6 @@
    ]
   },
   {
-   "title": "What price will Bitcoin hit on December 8?",
-   "tags": [
-    "Crypto",
-    "Crypto Prices",
-    "Recurring",
-    "Hide From New",
-    "Bitcoin",
-    "Daily"
-   ]
-  },
-  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Bitcoin",
@@ -369,6 +358,17 @@
     "Crypto Prices",
     "Crypto",
     "Earn 5%"
+   ]
+  },
+  {
+   "title": "What price will Bitcoin hit on December 8?",
+   "tags": [
+    "Crypto",
+    "Crypto Prices",
+    "Recurring",
+    "Hide From New",
+    "Bitcoin",
+    "Daily"
    ]
   },
   {
@@ -389,25 +389,25 @@
   "Spurs vs. Grizzlies",
   "Presidential Election Winner 2028",
   "Next French Presidential Election",
-  "What price will Bitcoin hit on December 8?",
   "What price will Bitcoin hit in 2026?",
+  "What price will Bitcoin hit on December 8?",
   "Prime Minister of Israel after the next election?",
-  "Next General Secretary of the Chinese Communist Party?",
-  "Predators vs. Flames",
   "TIME Person of the Year 2026",
-  "What price will Bitcoin hit in December?",
   "Republican Presidential Nominee 2028",
-  "Counter-Strike: ShindeN vs paiN (BO3) - ESL Challenger League South America Cup #4 Playoffs",
+  "What price will Bitcoin hit in December?",
+  "Next General Secretary of the Chinese Communist Party?",
   "Kraken vs. Sharks",
-  "What price will Ethereum hit December 7-13?",
   "Next Prime Minister of Serbia?",
   "Will Satoshi move any Bitcoin by...?",
   "Highest grossing movie in 2026?",
   "What price will Bitcoin hit December 7-13?",
+  "What price will Ethereum hit December 7-13?",
   "Jensen Huang out as NVIDIA CEO again by...?",
   "H100 average rental price in December 2026?",
+  "Counter-Strike: Voca vs LAG Gaming (BO3) - ESL Challenger League North America Cup #4 Playoffs",
+  "Fed Decision in January?",
   "UEFA Champions League: 2027 Champion",
-  "Elon Musk # tweets December 7 - December 9, 2026?",
-  "Elon Musk # tweets December 4 - December 11, 2026?"
+  "Elon Musk # tweets December 4 - December 11, 2026?",
+  "Elon Musk # tweets December 7 - December 9, 2026?"
  ]
 }
