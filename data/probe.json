@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-09T19:30:36.122274+00:00",
+ "ts": "2026-12-09T20:48:04.576647+00:00",
  "pages_fetched": 21,
  "events_total": 2097,
- "sub_markets_total": 40738,
- "single_game_events": 728,
+ "sub_markets_total": 42219,
+ "single_game_events": 725,
  "event_keys": [
   "active",
   "archived",
@@ -167,22 +167,22 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "8247436.43577",
-  "volume": "190187336.993036",
-  "openInterest": "38617096.462765",
+  "liquidity": "7510745.24452",
+  "volume": "190566883.543036",
+  "openInterest": "38723866.462765",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-09T19:27:08.326199Z",
+  "updatedAt": "2026-12-09T20:43:35.567903Z",
   "competitive": "0.8003199679231757",
-  "volume24hr": "60090254.62383599",
-  "volume1wk": "102012404.36345199",
-  "volume1mo": "172922071.0681",
-  "volume1yr": "190414375.133036",
+  "volume24hr": "59386516.456778",
+  "volume1wk": "102084138.681106",
+  "volume1mo": "173196059.279684",
+  "volume1yr": "190715227.08303604",
   "enableOrderBook": "True",
-  "liquidityClob": "8247436.43577",
+  "liquidityClob": "7510745.24452",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
-  "commentCount": "0",
+  "commentCount": "1",
   "markets": "<list 5>",
   "series": "<list 1>",
   "tags": "<list 10>",
@@ -198,18 +198,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1835801.98985",
+  "liquidity": "1810436.01701",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "29552913.472249",
+  "volume": "29686466.832249",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-09T19:22:57.64821Z",
+  "updatedAt": "2026-12-09T20:39:24.11353Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -223,14 +223,14 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "umaResolutionStatus": "proposed",
-  "volumeNum": "29552913.472249",
-  "liquidityNum": "1835801.98985",
+  "volumeNum": "29686466.832249",
+  "liquidityNum": "1810436.01701",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "10365893.126667997",
-  "volume1wk": "17398116.050499",
-  "volume1mo": "26593605.481739",
+  "volume24hr": "10358463.126667999",
+  "volume1wk": "17277098.930499",
+  "volume1mo": "26593349.441739004",
   "volume1yr": "29686466.832249004"
  },
  "multi_option_event": {
@@ -286,14 +286,14 @@
   ]
  },
  "category_distribution": {
-  "economy": 98,
-  "sports": 710,
-  "politics": 253,
-  "culture": 79,
-  "crypto": 165,
+  "economy": 105,
+  "sports": 713,
+  "politics": 250,
+  "culture": 83,
+  "crypto": 162,
   "tech": 497,
-  "geopolitics": 233,
-  "(空)": 62
+  "geopolitics": 228,
+  "(空)": 59
  },
  "tag_samples": [
   {
@@ -317,7 +317,7 @@
    ]
   },
   {
-   "title": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
+   "title": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
     "Dota 2",
@@ -326,7 +326,7 @@
    ]
   },
   {
-   "title": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
+   "title": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
     "Dota 2",
@@ -346,7 +346,7 @@
    ]
   },
   {
-   "title": "Real Betis Balompié vs. Como 1907",
+   "title": "Arsenal FC vs. Real Madrid CF - More Markets",
    "tags": [
     "Sports",
     "Games",
@@ -355,49 +355,52 @@
    ]
   },
   {
-   "title": "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk",
+   "title": "Fed Decision in January?",
    "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
+    "Fed",
+    "fomc",
+    "Trump",
+    "Economy",
+    "Fed Rates",
+    "Kevin Warsh"
    ]
   },
   {
-   "title": "Real Betis Balompié vs. Como 1907 - More Markets",
+   "title": "TIME Person of the Year 2026",
    "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
+    "Culture",
+    "magazine",
+    "poty",
+    "Time POTY",
+    "Best of 2026"
    ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "Arsenal FC vs. Real Madrid CF",
-  "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
   "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
+  "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
   "Democratic Presidential Nominee 2028",
-  "Real Betis Balompié vs. Como 1907",
-  "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk",
-  "Real Betis Balompié vs. Como 1907 - More Markets",
-  "Presidential Election Winner 2028",
+  "Arsenal FC vs. Real Madrid CF - More Markets",
+  "Fed Decision in January?",
   "TIME Person of the Year 2026",
   "What price will Bitcoin hit in December?",
-  "What price will Bitcoin hit in 2026?",
   "What price will Bitcoin hit on December 9?",
+  "Presidential Election Winner 2028",
+  "La Paz: Alan Magadan vs Juan Sebastian Gomez",
   "Prime Minister of Israel after the next election?",
-  "Next French Presidential Election",
-  "Fed Decision in January?",
+  "What price will Bitcoin hit in 2026?",
   "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
+  "Next French Presidential Election",
+  "VfB Stuttgart vs. Lille OSC",
   "What price will Bitcoin hit December 7-13?",
   "Republican Presidential Nominee 2028",
-  "Next Prime Minister of Serbia?",
+  "Liverpool FC vs. FC Porto",
   "Another Fed rate hike in 2026?",
-  "Dota 2: Legends Gaming vs Spirit Academy (BO3) - EPL Masters Play-In Group A",
-  "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #14 Playoffs",
-  "Elon Musk # tweets December 4 - December 11, 2026?",
-  "TIME Person of the Year 2026: Which theme?"
+  "PSV vs. Club Atlético de Madrid",
+  "Next Prime Minister of Serbia?",
+  "LASK Linz vs. Fenerbahçe SK",
+  "Racing Club de Lens vs. FK Bodø/Glimt"
  ]
 }
