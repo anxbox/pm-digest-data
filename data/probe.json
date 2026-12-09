@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-09T18:19:12.910828+00:00",
+ "ts": "2026-12-09T19:30:36.122274+00:00",
  "pages_fetched": 21,
- "events_total": 2096,
- "sub_markets_total": 40715,
+ "events_total": 2097,
+ "sub_markets_total": 40738,
  "single_game_events": 728,
  "event_keys": [
   "active",
@@ -132,6 +132,7 @@
   "takerBaseFee",
   "tradingEligible",
   "umaBond",
+  "umaResolutionStatus",
   "umaResolutionStatuses",
   "umaReward",
   "updatedAt",
@@ -166,19 +167,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "5090419.0361",
-  "volume": "182822725.26196703",
-  "openInterest": "36259504.30154999",
+  "liquidity": "8247436.43577",
+  "volume": "190187336.993036",
+  "openInterest": "38617096.462765",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-09T18:15:08.670891Z",
-  "competitive": "0.8124267165713318",
-  "volume24hr": "53543291.400589004",
-  "volume1wk": "95069956.634203",
-  "volume1mo": "165934415.790313",
-  "volume1yr": "183346139.732716",
+  "updatedAt": "2026-12-09T19:27:08.326199Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "60090254.62383599",
+  "volume1wk": "102012404.36345199",
+  "volume1mo": "172922071.0681",
+  "volume1yr": "190414375.133036",
   "enableOrderBook": "True",
-  "liquidityClob": "5090419.0361",
+  "liquidityClob": "8247436.43577",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
   "commentCount": "0",
@@ -197,18 +198,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1772771.9096",
+  "liquidity": "1835801.98985",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "29266259.732249",
+  "volume": "29552913.472249",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-09T18:14:57.980901Z",
+  "updatedAt": "2026-12-09T19:22:57.64821Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,16 +222,16 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "29266259.732249",
-  "liquidityNum": "1772771.9096",
+  "umaResolutionStatus": "proposed",
+  "volumeNum": "29552913.472249",
+  "liquidityNum": "1835801.98985",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "10029966.026668",
-  "volume1wk": "17032273.220499",
-  "volume1mo": "26225838.381739",
-  "volume1yr": "29318699.732249",
-  "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
+  "volume24hr": "10365893.126667997",
+  "volume1wk": "17398116.050499",
+  "volume1mo": "26593605.481739",
+  "volume1yr": "29686466.832249004"
  },
  "multi_option_event": {
   "title": "Fed Decision in December?",
@@ -252,7 +253,7 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0025\", \"0.9975\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -261,7 +262,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0115\", \"0.9885\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -270,7 +271,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9805\", \"0.0195\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -279,20 +280,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0075\", \"0.9925\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
   "economy": 98,
-  "sports": 715,
-  "politics": 258,
-  "crypto": 151,
-  "culture": 77,
-  "tech": 502,
-  "geopolitics": 239,
-  "(空)": 56
+  "sports": 710,
+  "politics": 253,
+  "culture": 79,
+  "crypto": 165,
+  "tech": 497,
+  "geopolitics": 233,
+  "(空)": 62
  },
  "tag_samples": [
   {
@@ -307,6 +308,15 @@
    ]
   },
   {
+   "title": "Arsenal FC vs. Real Madrid CF",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "UCL"
+   ]
+  },
+  {
    "title": "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
@@ -316,12 +326,12 @@
    ]
   },
   {
-   "title": "Arsenal FC vs. Real Madrid CF",
+   "title": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
    "tags": [
-    "Sports",
+    "Esports",
+    "Dota 2",
     "Games",
-    "Soccer",
-    "UCL"
+    "Sports"
    ]
   },
   {
@@ -336,17 +346,6 @@
    ]
   },
   {
-   "title": "Presidential Election Winner 2028",
-   "tags": [
-    "President",
-    "United States",
-    "US Election",
-    "Elections",
-    "Politics",
-    "World Elections"
-   ]
-  },
-  {
    "title": "Real Betis Balompié vs. Como 1907",
    "tags": [
     "Sports",
@@ -356,52 +355,49 @@
    ]
   },
   {
-   "title": "What price will Bitcoin hit in December?",
+   "title": "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk",
    "tags": [
-    "Bitcoin",
-    "Monthly",
-    "Hit Price",
-    "Crypto",
-    "Crypto Prices",
-    "Recurring"
+    "Sports",
+    "Games",
+    "Soccer",
+    "UCL"
    ]
   },
   {
-   "title": "TIME Person of the Year 2026",
+   "title": "Real Betis Balompié vs. Como 1907 - More Markets",
    "tags": [
-    "Culture",
-    "magazine",
-    "poty",
-    "Time POTY",
-    "Best of 2026"
+    "Sports",
+    "Games",
+    "Soccer",
+    "UCL"
    ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
-  "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
   "Arsenal FC vs. Real Madrid CF",
+  "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
+  "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
   "Democratic Presidential Nominee 2028",
-  "Presidential Election Winner 2028",
   "Real Betis Balompié vs. Como 1907",
-  "What price will Bitcoin hit in December?",
-  "TIME Person of the Year 2026",
-  "What price will Bitcoin hit in 2026?",
   "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk",
+  "Real Betis Balompié vs. Como 1907 - More Markets",
+  "Presidential Election Winner 2028",
+  "TIME Person of the Year 2026",
+  "What price will Bitcoin hit in December?",
+  "What price will Bitcoin hit in 2026?",
   "What price will Bitcoin hit on December 9?",
-  "Next French Presidential Election",
   "Prime Minister of Israel after the next election?",
+  "Next French Presidential Election",
+  "Fed Decision in January?",
+  "BV Borussia 09 Dortmund vs. FC Internazionale Milano",
   "What price will Bitcoin hit December 7-13?",
   "Republican Presidential Nominee 2028",
   "Next Prime Minister of Serbia?",
-  "Real Betis Balompié vs. Como 1907 - More Markets",
   "Another Fed rate hike in 2026?",
   "Dota 2: Legends Gaming vs Spirit Academy (BO3) - EPL Masters Play-In Group A",
   "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #14 Playoffs",
   "Elon Musk # tweets December 4 - December 11, 2026?",
-  "UEFA Champions League: 2027 Champion",
-  "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger League Europe Cup #14 Playoffs",
-  "Elon Musk # tweets December 7 - December 9, 2026?",
-  "Highest grossing movie in 2026?"
+  "TIME Person of the Year 2026: Which theme?"
  ]
 }
