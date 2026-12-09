@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-09T16:58:57.239597+00:00",
+ "ts": "2026-12-09T18:19:12.910828+00:00",
  "pages_fetched": 21,
- "events_total": 2053,
- "sub_markets_total": 39151,
- "single_game_events": 700,
+ "events_total": 2096,
+ "sub_markets_total": 40715,
+ "single_game_events": 728,
  "event_keys": [
   "active",
   "archived",
@@ -166,22 +166,22 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "3582728.99165",
-  "volume": "174483753.802851",
-  "openInterest": "33755735.659776",
+  "liquidity": "5090419.0361",
+  "volume": "182822725.26196703",
+  "openInterest": "36259504.30154999",
   "sortBy": "ascending",
   "createdAt": "2026-07-30T00:36:56.42426Z",
-  "updatedAt": "2026-12-09T16:57:31.915792Z",
-  "competitive": "0.8136946435905578",
-  "volume24hr": "46710016.701317996",
-  "volume1wk": "86633031.26792",
-  "volume1mo": "157382019.65994102",
-  "volume1yr": "174786394.080121",
+  "updatedAt": "2026-12-09T18:15:08.670891Z",
+  "competitive": "0.8124267165713318",
+  "volume24hr": "53543291.400589004",
+  "volume1wk": "95069956.634203",
+  "volume1mo": "165934415.790313",
+  "volume1yr": "183346139.732716",
   "enableOrderBook": "True",
-  "liquidityClob": "3582728.99165",
+  "liquidityClob": "5090419.0361",
   "negRisk": "True",
   "negRiskMarketID": "0xa74f5328517db0e030a5e62edc800e37bd36ca6e455571b14e8bb2b0dd38d700",
-  "commentCount": "1",
+  "commentCount": "0",
   "markets": "<list 5>",
   "series": "<list 1>",
   "tags": "<list 10>",
@@ -197,18 +197,18 @@
   "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
   "resolutionSource": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
   "endDate": "2026-12-09T23:59:00Z",
-  "liquidity": "1318065.38501",
+  "liquidity": "1772771.9096",
   "startDate": "2026-07-30T00:53:15.730668Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/fed-decision-in-september-762-c4RyWuxRPo1L.jpg",
   "description": "The FED interest rates are defined in this market by the upper bound of the target federal funds range. The decisions on the target federal funds range are made",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "28230299.732249003",
+  "volume": "29266259.732249",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-07-30T00:36:56.830135Z",
-  "updatedAt": "2026-12-09T16:57:20.09031Z",
+  "updatedAt": "2026-12-09T18:14:57.980901Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -221,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "28230299.732249003",
-  "liquidityNum": "1318065.38501",
+  "volumeNum": "29266259.732249",
+  "liquidityNum": "1772771.9096",
   "endDateIso": "2026-12-09",
   "startDateIso": "2026-07-30",
   "hasReviewedDates": "True",
-  "volume24hr": "8961466.026668",
-  "volume1wk": "15962135.956499003",
-  "volume1mo": "25152483.881738998",
-  "volume1yr": "28245219.732249",
+  "volume24hr": "10029966.026668",
+  "volume1wk": "17032273.220499",
+  "volume1mo": "26225838.381739",
+  "volume1yr": "29318699.732249",
   "clobTokenIds": "[\"17640596861394454242836532536014033416733783473450136742726948856144855149507\", \"10423673626377530789149720287419191120396356671195972578858475044053097674219"
  },
  "multi_option_event": {
@@ -261,7 +261,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0145\", \"0.9855\"]",
+    "outcomePrices": "[\"0.0115\", \"0.9885\"]",
     "closed": "False"
    },
    {
@@ -270,7 +270,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.9795\", \"0.0205\"]",
+    "outcomePrices": "[\"0.9805\", \"0.0195\"]",
     "closed": "False"
    },
    {
@@ -279,20 +279,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0045\", \"0.9955\"]",
+    "outcomePrices": "[\"0.0075\", \"0.9925\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
   "economy": 98,
-  "sports": 672,
-  "politics": 251,
-  "crypto": 168,
-  "tech": 499,
-  "culture": 75,
-  "geopolitics": 232,
-  "(空)": 58
+  "sports": 715,
+  "politics": 258,
+  "crypto": 151,
+  "culture": 77,
+  "tech": 502,
+  "geopolitics": 239,
+  "(空)": 56
  },
  "tag_samples": [
   {
@@ -316,12 +316,12 @@
    ]
   },
   {
-   "title": "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
+   "title": "Arsenal FC vs. Real Madrid CF",
    "tags": [
-    "Esports",
-    "Dota 2",
+    "Sports",
     "Games",
-    "Sports"
+    "Soccer",
+    "UCL"
    ]
   },
   {
@@ -336,15 +336,6 @@
    ]
   },
   {
-   "title": "Arsenal FC vs. Real Madrid CF",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "UCL"
-   ]
-  },
-  {
    "title": "Presidential Election Winner 2028",
    "tags": [
     "President",
@@ -353,6 +344,15 @@
     "Elections",
     "Politics",
     "World Elections"
+   ]
+  },
+  {
+   "title": "Real Betis Balompié vs. Como 1907",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "UCL"
    ]
   },
   {
@@ -367,42 +367,41 @@
    ]
   },
   {
-   "title": "Next French Presidential Election",
+   "title": "TIME Person of the Year 2026",
    "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
-    "Politics",
-    "Global Elections"
+    "Culture",
+    "magazine",
+    "poty",
+    "Time POTY",
+    "Best of 2026"
    ]
   }
  ],
  "top_titles": [
   "Fed Decision in December?",
   "Dota 2: Team Yandex vs DO KONCA (BO3) - DreamLeague Playoffs",
-  "Dota 2: 1win vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-  "Democratic Presidential Nominee 2028",
   "Arsenal FC vs. Real Madrid CF",
+  "Democratic Presidential Nominee 2028",
   "Presidential Election Winner 2028",
+  "Real Betis Balompié vs. Como 1907",
   "What price will Bitcoin hit in December?",
-  "Next French Presidential Election",
-  "What price will Bitcoin hit in 2026?",
   "TIME Person of the Year 2026",
-  "Prime Minister of Israel after the next election?",
+  "What price will Bitcoin hit in 2026?",
+  "ŠK Slovan Bratislava vs. FK Shakhtar Donetsk",
   "What price will Bitcoin hit on December 9?",
+  "Next French Presidential Election",
+  "Prime Minister of Israel after the next election?",
   "What price will Bitcoin hit December 7-13?",
-  "Trnava 2: Petr Brunclik vs Michal Krajci",
   "Republican Presidential Nominee 2028",
   "Next Prime Minister of Serbia?",
+  "Real Betis Balompié vs. Como 1907 - More Markets",
   "Another Fed rate hike in 2026?",
   "Dota 2: Legends Gaming vs Spirit Academy (BO3) - EPL Masters Play-In Group A",
+  "Counter-Strike: magic vs 33 (BO3) - ESL Challenger League Europe Cup #14 Playoffs",
   "Elon Musk # tweets December 4 - December 11, 2026?",
-  "Bitcoin above ___ on December 9?",
   "UEFA Champions League: 2027 Champion",
-  "Elon Musk # tweets December 7 - December 9, 2026?",
-  "Real Betis Balompié vs. Como 1907",
   "Counter-Strike: WBT Academy vs Team Nemesis (BO3) - ESL Challenger League Europe Cup #14 Playoffs",
+  "Elon Musk # tweets December 7 - December 9, 2026?",
   "Highest grossing movie in 2026?"
  ]
 }
