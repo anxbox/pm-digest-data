@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-10T06:30:02.345036+00:00",
+ "ts": "2026-12-10T08:53:36.970856+00:00",
  "pages_fetched": 21,
- "events_total": 2093,
- "sub_markets_total": 45711,
- "single_game_events": 642,
+ "events_total": 2092,
+ "sub_markets_total": 45929,
+ "single_game_events": 658,
  "event_keys": [
   "active",
   "archived",
@@ -162,19 +162,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "867657.05174",
-  "volume": "9155836.992829",
-  "openInterest": "4282934.623552999",
+  "liquidity": "617796.27914",
+  "volume": "9404324.196992",
+  "openInterest": "4351844.979605999",
   "sortBy": "price",
   "createdAt": "2026-05-26T18:53:57.783221Z",
-  "updatedAt": "2026-12-10T06:23:34.593305Z",
-  "competitive": "0.9748866755170129",
-  "volume24hr": "3688515.8568120003",
-  "volume1wk": "5687050.754346",
-  "volume1mo": "8839359.728125",
-  "volume1yr": "9160083.223834999",
+  "updatedAt": "2026-12-10T08:51:35.470747Z",
+  "competitive": "0.8990986535997662",
+  "volume24hr": "3896513.128051",
+  "volume1wk": "5916420.015521",
+  "volume1mo": "9085074.387724",
+  "volume1yr": "9405869.506455",
   "enableOrderBook": "True",
-  "liquidityClob": "867657.05174",
+  "liquidityClob": "617796.27914",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 53>",
@@ -192,18 +192,18 @@
   "conditionId": "0xac2d277720c1ff8581fd267f845ba9d2aa596cefd388f986827cb2326dc2c2fc",
   "slug": "will-jeremy-hansen-be-time-person-of-the-year-2026",
   "endDate": "2027-07-01T03:59:00Z",
-  "liquidity": "17363.7516",
+  "liquidity": "10553.55301",
   "startDate": "2026-05-26T20:28:16.9722Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/time-2024-person-of-the-year-opFCUnLfR7Sv.png",
   "description": "This market will resolve to “Yes” if the listed person, group, entity, or thing is TIME Person of the Year for 2026. Otherwise, this market will resolve to “No”",
   "outcomes": "[\"Yes\", \"No\"]",
   "outcomePrices": "[\"0.005\", \"0.995\"]",
-  "volume": "13736.431805",
+  "volume": "13946.431805",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-05-26T18:53:58.183711Z",
-  "updatedAt": "2026-12-10T06:23:24.105771Z",
+  "updatedAt": "2026-12-10T08:51:23.823978Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xF43d55F3A8B7484Ed4B6931f93CB6F9eF5Dd369D",
@@ -216,15 +216,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "13736.431805",
-  "liquidityNum": "17363.7516",
+  "volumeNum": "13946.431805",
+  "liquidityNum": "10553.55301",
   "endDateIso": "2027-07-01",
   "startDateIso": "2026-05-26",
   "hasReviewedDates": "True",
-  "volume24hr": "7004.025847",
-  "volume1wk": "7409.724621",
-  "volume1mo": "12904.967076",
-  "volume1yr": "13736.431804999998",
+  "volume24hr": "7214.025847000001",
+  "volume1wk": "7601.124621000001",
+  "volume1mo": "13114.967076",
+  "volume1yr": "13946.431804999998",
   "clobTokenIds": "[\"18068959109553661931790112639773899175554897183189397093171814149635609935799\", \"11629684724669838579107486241145562454602335832049201636246187319643204633328",
   "comboStatus": "disabled"
  },
@@ -248,7 +248,7 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0035\", \"0.9965\"]",
+    "outcomePrices": "[\"0.0065\", \"0.9935\"]",
     "closed": "False"
    },
    {
@@ -257,7 +257,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.005\", \"0.995\"]",
+    "outcomePrices": "[\"0.0095\", \"0.9905\"]",
     "closed": "False"
    },
    {
@@ -266,7 +266,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.0045\", \"0.9955\"]",
+    "outcomePrices": "[\"0.006\", \"0.994\"]",
     "closed": "False"
    },
    {
@@ -281,13 +281,13 @@
   ]
  },
  "category_distribution": {
-  "culture": 82,
-  "economy": 102,
+  "culture": 81,
+  "sports": 665,
+  "economy": 103,
   "tech": 495,
-  "politics": 273,
-  "sports": 656,
-  "crypto": 182,
-  "geopolitics": 239,
+  "politics": 264,
+  "crypto": 188,
+  "geopolitics": 232,
   "(空)": 64
  },
  "tag_samples": [
@@ -299,6 +299,17 @@
     "poty",
     "Time POTY",
     "Best of 2026"
+   ]
+  },
+  {
+   "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Knockout Stage"
    ]
   },
   {
@@ -324,17 +335,6 @@
    ]
   },
   {
-   "title": "Democratic Presidential Nominee 2028",
-   "tags": [
-    "United States",
-    "Elections",
-    "Politics",
-    "US Election",
-    "World Elections",
-    "Earn 5%"
-   ]
-  },
-  {
    "title": "TIME Person of the Year 2026: Which theme?",
    "tags": [
     "poty",
@@ -345,24 +345,13 @@
    ]
   },
   {
-   "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+   "title": "Democratic Presidential Nominee 2028",
    "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Knockout Stage"
-   ]
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "tags": [
-    "Bitcoin",
-    "Yearly",
-    "Hit Price",
-    "Crypto Prices",
-    "Crypto",
+    "United States",
+    "Elections",
+    "Politics",
+    "US Election",
+    "World Elections",
     "Earn 5%"
    ]
   },
@@ -376,33 +365,44 @@
     "Politics",
     "Global Elections"
    ]
+  },
+  {
+   "title": "What price will Bitcoin hit in 2026?",
+   "tags": [
+    "Bitcoin",
+    "Yearly",
+    "Hit Price",
+    "Crypto Prices",
+    "Crypto",
+    "Earn 5%"
+   ]
   }
  ],
  "top_titles": [
   "TIME Person of the Year 2026",
+  "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
   "Fed Decision in January?",
   "Prime Minister of Israel after the next election?",
-  "Democratic Presidential Nominee 2028",
   "TIME Person of the Year 2026: Which theme?",
-  "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
-  "What price will Bitcoin hit in 2026?",
+  "Democratic Presidential Nominee 2028",
   "Next French Presidential Election",
+  "What price will Bitcoin hit in 2026?",
   "Jensen Huang out as NVIDIA CEO again by...?",
-  "What price will Bitcoin hit in December?",
   "Will the Iranian regime fall before 2027?",
+  "What price will Bitcoin hit in December?",
   "What price will Bitcoin hit December 7-13?",
-  "UEFA Champions League: 2027 Champion",
-  "Presidential Election Winner 2028",
   "Elon Musk # tweets December 4 - December 11, 2026?",
-  "Highest grossing movie in 2026?",
-  "Bitcoin above ___ on December 10?",
-  "Republican Presidential Nominee 2028",
-  "NBA: 2027 Champion",
-  "Next Prime Minister of Serbia?",
-  "Will the U.S. invade Iran before 2027?",
+  "UEFA Champions League: 2027 Champion",
   "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-  "H100 average rental price in December 2026?",
-  "Utah State Aggies vs. BYU Cougars",
-  "Nonthaburi 3: Filip Peliwo vs Marat Sharipov"
+  "Presidential Election Winner 2028",
+  "Bitcoin above ___ on December 10?",
+  "Highest grossing movie in 2026?",
+  "NBA: 2027 Champion",
+  "Nonthaburi 3: Naoya Honda vs Jie Cui",
+  "Republican Presidential Nominee 2028",
+  "PGL Major Singapore 2026: Winner",
+  "Will the U.S. invade Iran before 2027?",
+  "Next Prime Minister of Serbia?",
+  "How many Fed rate cuts in 2026?"
  ]
 }
