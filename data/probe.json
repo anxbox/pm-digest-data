@@ -1,8 +1,8 @@
 {
- "ts": "2026-12-10T14:35:55.228879+00:00",
+ "ts": "2026-12-10T16:16:35.559810+00:00",
  "pages_fetched": 21,
- "events_total": 2097,
- "sub_markets_total": 45500,
+ "events_total": 2095,
+ "sub_markets_total": 45406,
  "single_game_events": 731,
  "event_keys": [
   "active",
@@ -68,12 +68,13 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -99,9 +100,6 @@
   "id",
   "image",
   "lastTradePrice",
-  "liquidity",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
@@ -167,18 +165,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "2866152.47147",
-  "volume": "8665938.369697",
-  "openInterest": "6741508.958887001",
+  "liquidity": "6983504.62097",
+  "volume": "9738612.354610004",
+  "openInterest": "6047931.204583999",
   "createdAt": "2026-12-07T12:05:21.202618Z",
-  "updatedAt": "2026-12-10T14:35:15.425042Z",
-  "competitive": "0.8617716171639915",
-  "volume24hr": "8514965.367358001",
-  "volume1wk": "8665938.369697",
-  "volume1mo": "8665938.369697",
-  "volume1yr": "8665938.369697",
+  "updatedAt": "2026-12-10T16:16:10.218789Z",
+  "competitive": "0.9999750006249843",
+  "volume24hr": "9585431.023837004",
+  "volume1wk": "9738612.354610004",
+  "volume1mo": "9738612.354610004",
+  "volume1yr": "9738612.354610004",
   "enableOrderBook": "True",
-  "liquidityClob": "2866152.47147",
+  "liquidityClob": "6983504.62097",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 24>",
@@ -198,18 +196,18 @@
   "slug": "cs2-fut-navi-2026-12-10-game1",
   "resolutionSource": "https://hltv.org",
   "endDate": "2026-12-10T18:20:00Z",
-  "liquidity": "812411.07447",
   "startDate": "2026-12-07T12:05:33Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "description": "This market refers to the Counter-Strike Quarterfinal 4 match between FUT Esports and Natus Vincere in the PGL Major Singapore Playoffs, initially scheduled for",
   "outcomes": "[\"FUT Esports\", \"Natus Vincere\"]",
-  "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "1423015.5764580003",
+  "outcomePrices": "[\"0\", \"1\"]",
+  "volume": "1436817.3064580001",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-12-07T12:05:21.451719Z",
-  "updatedAt": "2026-12-10T14:33:34.445388Z",
+  "updatedAt": "2026-12-10T16:06:11.091997Z",
+  "closedTime": "2026-12-10 15:23:00.620048+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -220,33 +218,24 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1423015.5764580003",
-  "liquidityNum": "812411.07447",
+  "volumeNum": "1436817.306458",
   "endDateIso": "2026-12-10",
   "startDateIso": "2026-12-07",
   "hasReviewedDates": "True",
-  "volume24hr": "1422351.2607790001",
-  "volume1wk": "1423015.5764580003",
-  "volume1mo": "1423015.5764580003",
-  "volume1yr": "1423015.5764580003",
+  "volume24hr": "1436152.990779",
+  "volume1wk": "1436817.306458",
+  "volume1mo": "1436817.306458",
+  "volume1yr": "1436817.306458",
   "gameStartTime": "2026-12-10 12:20:00+00",
   "secondsDelay": "1",
-  "clobTokenIds": "[\"889764021195104397228872886218012924178140281338208673432139993608150319104\", \"889764021195104397228872886218012924178140281338208673432139993608150319105\"]"
+  "clobTokenIds": "[\"889764021195104397228872886218012924178140281338208673432139993608150319104\", \"889764021195104397228872886218012924178140281338208673432139993608150319105\"]",
+  "positionIds": "<list 2>"
  },
  "multi_option_event": {
   "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
   "slug": "cs2-fut-navi-2026-12-10",
-  "n_sub": 24,
+  "n_sub": 20,
   "sub_markets": [
-   {
-    "question": "Counter-Strike: FUT Esports vs Natus Vincere - Map 1 Winner",
-    "groupItemTitle": "Map 1 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"FUT Esports\", \"Natus Vincere\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
    {
     "question": "Counter-Strike: FUT Esports vs Natus Vincere - Map 2 Winner",
     "groupItemTitle": "Map 2 Winner",
@@ -282,17 +271,26 @@
     "outcomes": "[\"FUT Esports\", \"Natus Vincere\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
+   },
+   {
+    "question": "Map 1 Total Rounds: Over/Under 21.5",
+    "groupItemTitle": "Map 1 Total Rounds: Over/Under 21.5",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 695,
-  "culture": 84,
-  "economy": 105,
+  "sports": 694,
+  "economy": 100,
   "tech": 519,
-  "politics": 235,
-  "geopolitics": 240,
-  "crypto": 159,
+  "politics": 255,
+  "geopolitics": 233,
+  "crypto": 153,
+  "culture": 81,
   "(空)": 60
  },
  "tag_samples": [
@@ -308,13 +306,14 @@
    ]
   },
   {
-   "title": "TIME Person of the Year 2026",
+   "title": "Fed Decision in January?",
    "tags": [
-    "Culture",
-    "magazine",
-    "poty",
-    "Time POTY",
-    "Best of 2026"
+    "Fed",
+    "fomc",
+    "Trump",
+    "Economy",
+    "Fed Rates",
+    "Kevin Warsh"
    ]
   },
   {
@@ -327,35 +326,12 @@
    ]
   },
   {
-   "title": "Fed Decision in January?",
+   "title": "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
    "tags": [
-    "Fed",
-    "fomc",
-    "Trump",
-    "Economy",
-    "Fed Rates",
-    "Kevin Warsh"
-   ]
-  },
-  {
-   "title": "TIME Person of the Year 2026: Which theme?",
-   "tags": [
-    "poty",
-    "Culture",
-    "magazine",
-    "Time POTY",
-    "Best of 2026"
-   ]
-  },
-  {
-   "title": "Prime Minister of Israel after the next election?",
-   "tags": [
-    "Main Election",
-    "Israel Election",
-    "Politics",
-    "Middle East",
-    "Israel",
-    "Geopolitics"
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
    ]
   },
   {
@@ -370,6 +346,17 @@
    ]
   },
   {
+   "title": "Prime Minister of Israel after the next election?",
+   "tags": [
+    "Main Election",
+    "Israel Election",
+    "Politics",
+    "Middle East",
+    "Israel",
+    "Geopolitics"
+   ]
+  },
+  {
    "title": "Democratic Presidential Nominee 2028",
    "tags": [
     "United States",
@@ -379,33 +366,44 @@
     "World Elections",
     "Earn 5%"
    ]
+  },
+  {
+   "title": "Jensen Huang out as NVIDIA CEO again by...?",
+   "tags": [
+    "ceo",
+    "Tech",
+    "NVIDIA",
+    "resign",
+    "Finance",
+    "Big Tech"
+   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-  "TIME Person of the Year 2026",
-  "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
   "Fed Decision in January?",
-  "TIME Person of the Year 2026: Which theme?",
-  "Prime Minister of Israel after the next election?",
+  "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+  "Dota 2: Team Yandex vs 1win (BO3) - DreamLeague Playoffs",
   "Next French Presidential Election",
+  "Prime Minister of Israel after the next election?",
   "Democratic Presidential Nominee 2028",
   "Jensen Huang out as NVIDIA CEO again by...?",
   "Will the Iranian regime fall before 2027?",
-  "What price will Bitcoin hit in 2026?",
-  "What price will Bitcoin hit in December?",
-  "Elon Musk # tweets December 4 - December 11, 2026?",
   "Bitcoin above ___ on December 10?",
+  "What price will Bitcoin hit in 2026?",
+  "Elon Musk # tweets December 4 - December 11, 2026?",
   "UEFA Champions League: 2027 Champion",
-  "Presidential Election Winner 2028",
-  "What price will Bitcoin hit December 7-13?",
-  "Copenhagen: Georgii Kravchenko vs Alec Deckers",
-  "Will the U.S. invade Iran before 2027?",
-  "Republican Presidential Nominee 2028",
+  "Copenhagen: Johannus Monday vs August Holmgren",
+  "What price will Bitcoin hit in December?",
   "PGL Major Singapore 2026: Winner",
-  "Venezuela leader end of 2026?",
+  "What price will Bitcoin hit December 7-13?",
+  "Presidential Election Winner 2028",
+  "Will the U.S. invade Iran before 2027?",
+  "Israel x Iran ceasefire continues through...?",
+  "Bulls vs. Magic",
   "Fed Decision in March?",
-  "What price will Bitcoin hit on December 10?",
-  "Next Gen ATP Finals, Group B: Rei Sakamoto vs Pierluigi Basile"
+  "Republican Presidential Nominee 2028",
+  "Venezuela leader end of 2026?",
+  "What price will Bitcoin hit on December 10?"
  ]
 }
