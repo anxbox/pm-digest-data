@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-09T23:29:13.053235+00:00",
+ "ts": "2026-12-10T00:43:58.241442+00:00",
  "pages_fetched": 21,
- "events_total": 2098,
- "sub_markets_total": 43953,
- "single_game_events": 689,
+ "events_total": 2087,
+ "sub_markets_total": 44137,
+ "single_game_events": 655,
  "event_keys": [
   "active",
   "archived",
@@ -68,11 +68,13 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
   "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
   "competitive",
   "conditionId",
@@ -101,6 +103,7 @@
   "image",
   "lastTradePrice",
   "liquidity",
+  "liquidityAmm",
   "liquidityClob",
   "liquidityNum",
   "makerBaseFee",
@@ -168,18 +171,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1055044.41346",
-  "volume": "3108133.422211",
-  "openInterest": "1692669.4244579999",
+  "liquidity": "7530.20852",
+  "volume": "3116157.5622110018",
+  "openInterest": "1680637.4456140003",
   "createdAt": "2026-12-07T21:29:17.691522Z",
-  "updatedAt": "2026-12-09T23:25:35.772833Z",
-  "competitive": "0.8031967229573703",
-  "volume24hr": "3106552.53128",
-  "volume1wk": "3108133.422211",
-  "volume1mo": "3108133.422211",
-  "volume1yr": "3108133.422211",
+  "updatedAt": "2026-12-10T00:41:34.792217Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "3114576.671279999",
+  "volume1wk": "3116157.562210999",
+  "volume1mo": "3116157.562210999",
+  "volume1yr": "3116157.562210999",
   "enableOrderBook": "True",
-  "liquidityClob": "1055044.41346",
+  "liquidityClob": "7530.20852",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 18>",
@@ -199,18 +202,19 @@
   "slug": "dota2-navi-ts8-2026-12-09-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-10T00:00:00Z",
-  "liquidity": "295428.84501",
+  "liquidity": "0",
   "startDate": "2026-12-07T21:29:26Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Upper Bracket Quarterfinal 3 match between Natus Vincere and Team Spirit in the DreamLeague Playoffs, initially scheduled for D",
   "outcomes": "[\"Natus Vincere\", \"Team Spirit\"]",
-  "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-  "volume": "1096355.3932000001",
+  "outcomePrices": "[\"1\", \"0\"]",
+  "volume": "1103775.6032000002",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-12-07T21:29:17.911799Z",
-  "updatedAt": "2026-12-09T23:23:24.089079Z",
+  "updatedAt": "2026-12-10T00:38:32.751753Z",
+  "closedTime": "2026-12-10 00:38:32.725654+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -221,60 +225,23 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1096355.3932",
-  "liquidityNum": "295428.84501",
+  "volumeNum": "1103775.6032000002",
+  "liquidityNum": "0",
   "endDateIso": "2026-12-10",
   "startDateIso": "2026-12-07",
   "hasReviewedDates": "True",
-  "volume24hr": "1096355.3932",
-  "volume1wk": "1096355.3932",
-  "volume1mo": "1096355.3932",
-  "volume1yr": "1096355.3932",
+  "volume24hr": "1103775.6031999998",
+  "volume1wk": "1103775.6031999998",
+  "volume1mo": "1103775.6031999998",
+  "volume1yr": "1103775.6031999998",
   "gameStartTime": "2026-12-09 18:00:00+00",
-  "secondsDelay": "1",
-  "clobTokenIds": "[\"700003396441540408512158116801988858870249935976127840161630166398267293696\", \"700003396441540408512158116801988858870249935976127840161630166398267293697\"]"
+  "secondsDelay": "1"
  },
  "multi_option_event": {
   "title": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
   "slug": "dota2-navi-ts8-2026-12-09",
-  "n_sub": 18,
+  "n_sub": 3,
   "sub_markets": [
-   {
-    "question": "Dota 2: Natus Vincere vs Team Spirit - Game 1 Winner",
-    "groupItemTitle": "Game 1 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"Team Spirit\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Dota 2: Natus Vincere vs Team Spirit - Game 2 Winner",
-    "groupItemTitle": "Game 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"Team Spirit\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
-    "groupItemTitle": "Match Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"Team Spirit\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Games Total: O/U 2.5",
-    "groupItemTitle": "O/U 2.5 Games",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
    {
     "question": "Game Handicap: TS (-1.5) vs Natus Vincere (+1.5)",
     "groupItemTitle": "Game Handicap: TS (-1.5) vs Natus Vincere (+1.5)",
@@ -283,18 +250,36 @@
     "outcomes": "[\"Team Spirit\", \"Natus Vincere\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 55.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 1?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 55.5 in Game 2?",
+    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 2?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 686,
-  "culture": 84,
-  "politics": 259,
-  "economy": 103,
-  "tech": 498,
-  "crypto": 168,
-  "geopolitics": 237,
-  "(空)": 63
+  "sports": 669,
+  "culture": 85,
+  "economy": 100,
+  "politics": 265,
+  "tech": 490,
+  "crypto": 177,
+  "geopolitics": 236,
+  "(空)": 65
  },
  "tag_samples": [
   {
@@ -317,17 +302,6 @@
    ]
   },
   {
-   "title": "Democratic Presidential Nominee 2028",
-   "tags": [
-    "United States",
-    "Elections",
-    "Politics",
-    "US Election",
-    "World Elections",
-    "Earn 5%"
-   ]
-  },
-  {
    "title": "Fed Decision in January?",
    "tags": [
     "Fed",
@@ -336,6 +310,17 @@
     "Economy",
     "Fed Rates",
     "Kevin Warsh"
+   ]
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "tags": [
+    "United States",
+    "Elections",
+    "Politics",
+    "US Election",
+    "World Elections",
+    "Earn 5%"
    ]
   },
   {
@@ -361,17 +346,6 @@
    ]
   },
   {
-   "title": "Next French Presidential Election",
-   "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
-    "Politics",
-    "Global Elections"
-   ]
-  },
-  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Bitcoin",
@@ -381,33 +355,44 @@
     "Crypto",
     "Earn 5%"
    ]
+  },
+  {
+   "title": "Next French Presidential Election",
+   "tags": [
+    "French Election",
+    "Main Election",
+    "France",
+    "World",
+    "Politics",
+    "Global Elections"
+   ]
   }
  ],
  "top_titles": [
   "Dota 2: Natus Vincere vs Team Spirit (BO3) - DreamLeague Playoffs",
   "TIME Person of the Year 2026",
-  "Democratic Presidential Nominee 2028",
   "Fed Decision in January?",
+  "Democratic Presidential Nominee 2028",
   "Prime Minister of Israel after the next election?",
   "What price will Bitcoin hit on December 9?",
-  "Next French Presidential Election",
   "What price will Bitcoin hit in 2026?",
+  "Next French Presidential Election",
   "TIME Person of the Year 2026: Which theme?",
   "What price will Bitcoin hit in December?",
   "Jensen Huang out as NVIDIA CEO again by...?",
   "Presidential Election Winner 2028",
   "What price will Bitcoin hit December 7-13?",
+  "Will the Iranian regime fall before 2027?",
   "UEFA Champions League: 2027 Champion",
   "Elon Musk # tweets December 4 - December 11, 2026?",
-  "Next Prime Minister of Serbia?",
+  "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South America Cup #4 Playoffs",
   "Republican Presidential Nominee 2028",
   "Highest grossing movie in 2026?",
-  "Will the Iranian regime fall before 2027?",
-  "Bitcoin above ___ on December 10?",
-  "Counter-Strike: paiN vs DENDELE CS (BO3) - ESL Challenger League South America Cup #4 Playoffs",
-  "Will the U.S. invade Iran before 2027?",
-  "How many Fed rate cuts in 2026?",
   "NBA: 2027 Champion",
-  "H100 average rental price in December 2026?"
+  "Next Prime Minister of Serbia?",
+  "Will the U.S. invade Iran before 2027?",
+  "Bitcoin above ___ on December 10?",
+  "Red Wings vs. Devils",
+  "West Virginia Mountaineers vs. Pittsburgh Panthers"
  ]
 }
