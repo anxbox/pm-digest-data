@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-10T10:41:19.616501+00:00",
+ "ts": "2026-12-10T12:28:49.374802+00:00",
  "pages_fetched": 21,
- "events_total": 2057,
- "sub_markets_total": 44897,
- "single_game_events": 660,
+ "events_total": 2099,
+ "sub_markets_total": 44624,
+ "single_game_events": 702,
  "event_keys": [
   "active",
   "archived",
@@ -110,7 +110,6 @@
   "new",
   "onchainEventId",
   "oneDayPriceChange",
-  "oneHourPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -169,21 +168,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "2602183.27657",
-  "volume": "4867329.394817",
-  "openInterest": "3892959.6876299996",
+  "liquidity": "5422352.5367",
+  "volume": "7153029.278807998",
+  "openInterest": "4173165.7015400003",
   "createdAt": "2026-12-07T09:05:20.15043Z",
-  "updatedAt": "2026-12-10T10:38:44.32121Z",
-  "competitive": "0.9999750006249843",
-  "volume24hr": "4627394.712515",
-  "volume1wk": "4867329.394817",
-  "volume1mo": "4867329.394817",
-  "volume1yr": "4867329.394817",
+  "updatedAt": "2026-12-10T12:25:37.300694Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "6893555.105158999",
+  "volume1wk": "7153029.278807998",
+  "volume1mo": "7153029.278807998",
+  "volume1yr": "7153029.278807998",
   "enableOrderBook": "True",
-  "liquidityClob": "2602183.27657",
+  "liquidityClob": "5422352.5367",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 20>",
+  "markets": "<list 22>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -200,18 +199,18 @@
   "slug": "cs2-g2-nip-2026-12-10-game1",
   "resolutionSource": "https://hltv.org",
   "endDate": "2026-12-10T15:00:00Z",
-  "liquidity": "1995112.76875",
+  "liquidity": "1252541.8179",
   "startDate": "2026-12-07T09:05:31Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "description": "This market refers to the Counter-Strike Quarterfinal 3 match between G2 and NIP in the PGL Major Singapore Playoffs, initially scheduled for December 10, 2026 ",
   "outcomes": "[\"G2\", \"NIP\"]",
   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-  "volume": "1200241.553776",
+  "volume": "1230107.53377599995",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-07T09:05:20.467851Z",
-  "updatedAt": "2026-12-10T10:37:24.249174Z",
+  "updatedAt": "2026-12-10T12:25:24.482525Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -222,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1200241.553776",
-  "liquidityNum": "1995112.76875",
+  "volumeNum": "1230107.533776",
+  "liquidityNum": "1252541.8179",
   "endDateIso": "2026-12-10",
   "startDateIso": "2026-12-07",
   "hasReviewedDates": "True",
-  "volume24hr": "1200042.918061",
-  "volume1wk": "1200241.553776",
-  "volume1mo": "1200241.553776",
-  "volume1yr": "1200241.553776",
+  "volume24hr": "1229908.8980609998",
+  "volume1wk": "1230107.533776",
+  "volume1mo": "1230107.533776",
+  "volume1yr": "1230107.533776",
   "gameStartTime": "2026-12-10 09:00:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"485770114832363631800993131022814141242166738090690337552471538579579863040\", \"485770114832363631800993131022814141242166738090690337552471538579579863041\"]"
@@ -238,7 +237,7 @@
  "multi_option_event": {
   "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
   "slug": "cs2-g2-nip-2026-12-10",
-  "n_sub": 20,
+  "n_sub": 15,
   "sub_markets": [
    {
     "question": "Counter-Strike: G2 vs NIP - Map 1 Winner",
@@ -255,7 +254,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"NIP\"]",
-    "outcomePrices": "[\"0.835\", \"0.165\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -264,7 +263,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"NIP\"]",
-    "outcomePrices": "[\"0.935\", \"0.065\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -273,7 +272,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.16\", \"0.84\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -282,24 +281,35 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"NIP\"]",
-    "outcomePrices": "[\"0.84\", \"0.16\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 651,
-  "culture": 78,
-  "economy": 102,
-  "tech": 501,
-  "politics": 259,
-  "crypto": 175,
-  "geopolitics": 229,
-  "(空)": 62
+  "sports": 674,
+  "culture": 82,
+  "economy": 105,
+  "tech": 519,
+  "politics": 246,
+  "geopolitics": 236,
+  "crypto": 173,
+  "(空)": 64
  },
  "tag_samples": [
   {
    "title": "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Knockout Stage"
+   ]
+  },
+  {
+   "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -342,35 +352,12 @@
    ]
   },
   {
-   "title": "Democratic Presidential Nominee 2028",
-   "tags": [
-    "United States",
-    "Elections",
-    "Politics",
-    "US Election",
-    "World Elections",
-    "Earn 5%"
-   ]
-  },
-  {
-   "title": "TIME Person of the Year 2026: Which theme?",
-   "tags": [
-    "poty",
-    "Culture",
-    "magazine",
-    "Time POTY",
-    "Best of 2026"
-   ]
-  },
-  {
-   "title": "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+   "title": "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
-    "counter strike 2",
+    "Dota 2",
     "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Knockout Stage"
+    "Sports"
    ]
   },
   {
@@ -383,33 +370,44 @@
     "Politics",
     "Global Elections"
    ]
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "tags": [
+    "United States",
+    "Elections",
+    "Politics",
+    "US Election",
+    "World Elections",
+    "Earn 5%"
+   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: G2 vs NIP (BO3) - PGL Major Singapore Playoffs",
+  "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
   "TIME Person of the Year 2026",
   "Fed Decision in January?",
   "Prime Minister of Israel after the next election?",
+  "Dota 2: Team Liquid vs LGD Gaming (BO3) - DreamLeague Playoffs",
+  "Next French Presidential Election",
   "Democratic Presidential Nominee 2028",
   "TIME Person of the Year 2026: Which theme?",
-  "Counter-Strike: FUT Esports vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-  "Next French Presidential Election",
-  "What price will Bitcoin hit in 2026?",
   "Jensen Huang out as NVIDIA CEO again by...?",
   "Will the Iranian regime fall before 2027?",
+  "What price will Bitcoin hit in 2026?",
   "What price will Bitcoin hit in December?",
   "Elon Musk # tweets December 4 - December 11, 2026?",
-  "What price will Bitcoin hit December 7-13?",
-  "UEFA Champions League: 2027 Champion",
   "Presidential Election Winner 2028",
+  "UEFA Champions League: 2027 Champion",
   "Bitcoin above ___ on December 10?",
-  "NBA: 2027 Champion",
+  "What price will Bitcoin hit December 7-13?",
   "PGL Major Singapore 2026: Winner",
   "Will the U.S. invade Iran before 2027?",
   "Republican Presidential Nominee 2028",
-  "Next Prime Minister of Serbia?",
+  "NBA: 2027 Champion",
   "Highest grossing movie in 2026?",
-  "Venezuela leader end of 2026?",
-  "How many Fed rate cuts in 2026?"
+  "Next Prime Minister of Serbia?",
+  "Venezuela leader end of 2026?"
  ]
 }
