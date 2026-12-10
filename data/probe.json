@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-10T20:43:34.542529+00:00",
+ "ts": "2026-12-10T22:11:14.903362+00:00",
  "pages_fetched": 21,
- "events_total": 2097,
- "sub_markets_total": 46065,
- "single_game_events": 730,
+ "events_total": 2100,
+ "sub_markets_total": 46175,
+ "single_game_events": 661,
  "event_keys": [
   "active",
   "archived",
@@ -167,18 +167,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "2180648.59509",
-  "volume": "3111632.560333001",
-  "openInterest": "1768286.9662839998",
+  "liquidity": "2842312.54399",
+  "volume": "4336646.923346001",
+  "openInterest": "2484664.725276",
   "createdAt": "2026-12-10T13:29:12.237898Z",
-  "updatedAt": "2026-12-10T20:39:57.939193Z",
-  "competitive": "0.9928268261808434",
-  "volume24hr": "3111632.560333001",
-  "volume1wk": "3111632.560333001",
-  "volume1mo": "3111632.560333001",
-  "volume1yr": "3111632.560333001",
+  "updatedAt": "2026-12-10T22:10:03.976219Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "4336646.923346001",
+  "volume1wk": "4336646.923346001",
+  "volume1mo": "4336646.923346001",
+  "volume1yr": "4336646.923346001",
   "enableOrderBook": "True",
-  "liquidityClob": "2180648.59509",
+  "liquidityClob": "2842312.54399",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 17>",
@@ -198,18 +198,18 @@
   "slug": "dota2-navi-liquid-2026-12-10-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-11T00:00:00Z",
-  "liquidity": "634792.23269",
+  "liquidity": "536944.33499",
   "startDate": "2026-12-10T13:29:24Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Upper Bracket Semifinal 2 match between Natus Vincere and Team Liquid in the DreamLeague Playoffs, initially scheduled for Dece",
   "outcomes": "[\"Natus Vincere\", \"Team Liquid\"]",
   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-  "volume": "1294746.0779019982",
+  "volume": "1307921.3579019997",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-10T13:29:12.502857Z",
-  "updatedAt": "2026-12-10T20:39:50.813762Z",
+  "updatedAt": "2026-12-10T22:05:50.903978Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -220,15 +220,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1294746.0779019983",
-  "liquidityNum": "634792.23269",
+  "volumeNum": "1307921.3579019997",
+  "liquidityNum": "536944.33499",
   "endDateIso": "2026-12-11",
   "startDateIso": "2026-12-10",
   "hasReviewedDates": "True",
-  "volume24hr": "1294746.0779019983",
-  "volume1wk": "1294746.0779019983",
-  "volume1mo": "1294746.0779019983",
-  "volume1yr": "1294746.0779019983",
+  "volume24hr": "1307921.3579019997",
+  "volume1wk": "1307921.3579019997",
+  "volume1mo": "1307921.3579019997",
+  "volume1yr": "1307921.3579019997",
   "gameStartTime": "2026-12-10 18:00:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"657135917474366870084899584870289348221628199829052432040825566203033419776\", \"657135917474366870084899584870289348221628199829052432040825566203033419777\"]"
@@ -262,7 +262,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Natus Vincere\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.405\", \"0.595\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -286,14 +286,14 @@
   ]
  },
  "category_distribution": {
-  "sports": 708,
-  "economy": 93,
-  "tech": 499,
-  "politics": 246,
-  "geopolitics": 248,
+  "sports": 647,
+  "economy": 99,
+  "tech": 503,
+  "politics": 267,
   "crypto": 155,
-  "culture": 82,
-  "(空)": 66
+  "culture": 87,
+  "geopolitics": 271,
+  "(空)": 71
  },
  "tag_samples": [
   {
@@ -339,36 +339,12 @@
    ]
   },
   {
-   "title": "Democratic Presidential Nominee 2028",
+   "title": "Real Sociedad de Fútbol vs. SC União Torreense",
    "tags": [
-    "United States",
-    "Elections",
-    "Politics",
-    "US Election",
-    "World Elections",
-    "Earn 5%"
-   ]
-  },
-  {
-   "title": "Jensen Huang out as NVIDIA CEO again by...?",
-   "tags": [
-    "ceo",
-    "Tech",
-    "NVIDIA",
-    "resign",
-    "Finance",
-    "Big Tech"
-   ]
-  },
-  {
-   "title": "Will the Iranian regime fall before 2027?",
-   "tags": [
-    "Reza Pahlavi",
-    "Iran Regime",
-    "Iran",
-    "Israel",
-    "World",
-    "Trump"
+    "Sports",
+    "Games",
+    "Soccer",
+    "UEL"
    ]
   },
   {
@@ -379,6 +355,25 @@
     "Soccer",
     "UEL"
    ]
+  },
+  {
+   "title": "Next Gen ATP Finals, Group A: Martin Landaluce vs Darwin Blanch",
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ]
+  },
+  {
+   "title": "Democratic Presidential Nominee 2028",
+   "tags": [
+    "United States",
+    "Elections",
+    "Politics",
+    "US Election",
+    "World Elections",
+    "Earn 5%"
+   ]
   }
  ],
  "top_titles": [
@@ -386,26 +381,26 @@
   "Fed Decision in January?",
   "Next French Presidential Election",
   "Prime Minister of Israel after the next election?",
-  "Democratic Presidential Nominee 2028",
-  "Jensen Huang out as NVIDIA CEO again by...?",
-  "Will the Iranian regime fall before 2027?",
+  "Real Sociedad de Fútbol vs. SC União Torreense",
   "AC Milan vs. Sunderland AFC",
+  "Next Gen ATP Finals, Group A: Martin Landaluce vs Darwin Blanch",
+  "Democratic Presidential Nominee 2028",
+  "Bayer 04 Leverkusen vs. Beşiktaş JK",
   "Presidential Election Winner 2028",
-  "UEFA Champions League: 2027 Champion",
   "What price will Bitcoin hit in 2026?",
   "Elon Musk # tweets December 4 - December 11, 2026?",
-  "PGL Major Singapore 2026: Winner",
+  "AFC Bournemouth vs. FC Viktoria Plzeň",
   "Israel x Iran ceasefire continues through...?",
-  "Bayer 04 Leverkusen vs. Beşiktaş JK",
+  "PGL Major Singapore 2026: Winner",
+  "Real Sociedad de Fútbol vs. SC União Torreense - More Markets",
   "Next General Secretary of the Chinese Communist Party?",
-  "Counter-Strike: Envy vs Johnny Speeds (BO3) - CCT Europe Playoffs",
-  "Olympique de Marseille vs. RC Celta de Vigo",
-  "What price will Bitcoin hit in December?",
+  "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler",
+  "Bayer 04 Leverkusen vs. Beşiktaş JK - More Markets",
   "Bulls vs. Magic",
+  "UEFA Champions League: 2027 Champion",
   "What price will Bitcoin hit on December 10?",
-  "Jagiellonia Białystok vs. Crystal Palace FC",
-  "What price will Bitcoin hit December 7-13?",
-  "Republican Presidential Nominee 2028",
-  "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler"
+  "AC Milan vs. Sunderland AFC - More Markets",
+  "What price will Bitcoin hit in December?",
+  "Jensen Huang out as NVIDIA CEO again by...?"
  ]
 }
