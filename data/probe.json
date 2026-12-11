@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-11T10:21:31.394110+00:00",
+ "ts": "2026-12-11T12:02:04.548190+00:00",
  "pages_fetched": 21,
- "events_total": 2099,
- "sub_markets_total": 39845,
- "single_game_events": 662,
+ "events_total": 2100,
+ "sub_markets_total": 40227,
+ "single_game_events": 666,
  "event_keys": [
   "active",
   "archived",
@@ -110,7 +110,6 @@
   "new",
   "onchainEventId",
   "oneDayPriceChange",
-  "oneHourPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -169,21 +168,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "2613514.62603",
-  "volume": "3255594.290364",
-  "openInterest": "2704012.1196459997",
+  "liquidity": "11528254.69182",
+  "volume": "6730124.897020002",
+  "openInterest": "3985530.405619001",
   "createdAt": "2026-12-08T09:05:16.378239Z",
-  "updatedAt": "2026-12-11T10:17:11.757124Z",
-  "competitive": "0.9969841230278408",
-  "volume24hr": "3141953.0825620005",
-  "volume1wk": "3255594.290364",
-  "volume1mo": "3255594.290364",
-  "volume1yr": "3255594.290364",
+  "updatedAt": "2026-12-11T11:58:01.732142Z",
+  "competitive": "1",
+  "volume24hr": "6614168.477854002",
+  "volume1wk": "6730124.897020002",
+  "volume1mo": "6730124.897020002",
+  "volume1yr": "6730124.897020002",
   "enableOrderBook": "True",
-  "liquidityClob": "2613514.62603",
+  "liquidityClob": "11528254.69182",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 21>",
+  "markets": "<list 26>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -200,18 +199,18 @@
   "slug": "cs2-one6-vit-2026-12-11-game1",
   "resolutionSource": "https://hltv.org",
   "endDate": "2026-12-11T15:00:00Z",
-  "liquidity": "342041.005",
+  "liquidity": "1544906.67985",
   "startDate": "2026-12-08T09:05:28Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "description": "This market refers to the Counter-Strike Quarterfinal 2 match between THE ONE and Vitality in the PGL Major Singapore Playoffs, initially scheduled for December",
   "outcomes": "[\"THE ONE\", \"Vitality\"]",
-  "outcomePrices": "[\"0.995\", \"0.005\"]",
-  "volume": "620084.69833899982",
+  "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+  "volume": "890862.81549100031",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-08T09:05:16.638204Z",
-  "updatedAt": "2026-12-11T10:15:50.83064Z",
+  "updatedAt": "2026-12-11T11:57:50.642996Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -222,15 +221,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "620084.6983389998",
-  "liquidityNum": "342041.005",
+  "volumeNum": "890862.8154910003",
+  "liquidityNum": "1544906.67985",
   "endDateIso": "2026-12-11",
   "startDateIso": "2026-12-08",
   "hasReviewedDates": "True",
-  "volume24hr": "619968.4883389999",
-  "volume1wk": "620084.6983389998",
-  "volume1mo": "620084.6983389998",
-  "volume1yr": "620084.6983389998",
+  "volume24hr": "890741.6054910003",
+  "volume1wk": "890862.8154910003",
+  "volume1mo": "890862.8154910003",
+  "volume1yr": "890862.8154910003",
   "gameStartTime": "2026-12-11 09:00:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"723577609456816141352861515250383125340952636336376949916117182439479050240\", \"723577609456816141352861515250383125340952636336376949916117182439479050241\"]"
@@ -238,7 +237,7 @@
  "multi_option_event": {
   "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
   "slug": "cs2-one6-vit-2026-12-11",
-  "n_sub": 21,
+  "n_sub": 24,
   "sub_markets": [
    {
     "question": "Counter-Strike: THE ONE vs Vitality - Map 1 Winner",
@@ -246,7 +245,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"THE ONE\", \"Vitality\"]",
-    "outcomePrices": "[\"0.995\", \"0.005\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -255,7 +254,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"THE ONE\", \"Vitality\"]",
-    "outcomePrices": "[\"0.205\", \"0.795\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -264,7 +263,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"THE ONE\", \"Vitality\"]",
-    "outcomePrices": "[\"0.385\", \"0.615\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -273,7 +272,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.8\", \"0.2\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -282,24 +281,35 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Vitality\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.005\", \"0.995\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 675,
-  "economy": 100,
-  "tech": 491,
-  "crypto": 160,
-  "culture": 92,
-  "politics": 275,
-  "geopolitics": 240,
-  "(空)": 66
+  "sports": 673,
+  "economy": 99,
+  "tech": 497,
+  "crypto": 159,
+  "culture": 90,
+  "politics": 270,
+  "geopolitics": 241,
+  "(空)": 71
  },
  "tag_samples": [
   {
    "title": "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Knockout Stage"
+   ]
+  },
+  {
+   "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -332,14 +342,12 @@
    ]
   },
   {
-   "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+   "title": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
-    "counter strike 2",
+    "Dota 2",
     "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Knockout Stage"
+    "Sports"
    ]
   },
   {
@@ -363,53 +371,42 @@
    ]
   },
   {
-   "title": "Presidential Election Winner 2028",
+   "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
    "tags": [
-    "President",
-    "United States",
-    "US Election",
-    "Elections",
-    "Politics",
-    "World Elections"
-   ]
-  },
-  {
-   "title": "Highest grossing movie in 2026?",
-   "tags": [
-    "Rewards 20, 4.5, 50",
-    "The Odyssey",
-    "Culture",
-    "Movies",
-    "Spider-Man",
-    "Avengers: Doomsday"
+    "Boxing",
+    "Sports",
+    "tyson fury",
+    "Heavyweight",
+    "Combat Sports",
+    "anthony joshua"
    ]
   }
  ],
  "top_titles": [
   "Counter-Strike: THE ONE vs Vitality (BO3) - PGL Major Singapore Playoffs",
+  "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
   "Fed Decision in January?",
   "Next French Presidential Election",
-  "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+  "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
   "What price will Bitcoin hit in 2026?",
   "Elon Musk # tweets December 4 - December 11, 2026?",
+  "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
   "Presidential Election Winner 2028",
-  "Highest grossing movie in 2026?",
-  "Israel x Iran ceasefire continues through...?",
-  "Democratic Presidential Nominee 2028",
   "UEFA Champions League: 2027 Champion",
-  "NBA: 2027 Champion",
+  "Highest grossing movie in 2026?",
+  "Predict.fun FDV above ___ one day after launch?",
+  "Israel x Iran ceasefire continues through...?",
   "PGL Major Singapore 2026: Winner",
+  "Democratic Presidential Nominee 2028",
+  "NBA: 2027 Champion",
   "Next General Secretary of the Chinese Communist Party?",
   "What price will Bitcoin hit in December?",
   "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler",
-  "What price will Bitcoin hit on December 10?",
   "Jensen Huang out as NVIDIA CEO again by...?",
-  "Predict.fun FDV above ___ one day after launch?",
+  "Republican Presidential Nominee 2028",
+  "What price will Bitcoin hit on December 10?",
   "Bitcoin above ___ on December 11?",
   "What price will Bitcoin hit December 7-13?",
-  "Republican Presidential Nominee 2028",
-  "Will Satoshi move any Bitcoin by...?",
-  "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
-  "US x Iran Effective Ceasefire begins by...? (2 week pause)"
+  "Will the US confirm that aliens exist by...?"
  ]
 }
