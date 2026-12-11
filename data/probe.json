@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-11T17:17:08.776283+00:00",
+ "ts": "2026-12-11T18:40:37.243968+00:00",
  "pages_fetched": 21,
- "events_total": 2093,
- "sub_markets_total": 40625,
- "single_game_events": 710,
+ "events_total": 2092,
+ "sub_markets_total": 40582,
+ "single_game_events": 721,
  "event_keys": [
   "active",
   "archived",
@@ -165,18 +165,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "8128657.5485",
-  "volume": "14060494.294785008",
-  "openInterest": "7818363.2378050005",
+  "liquidity": "6150165.33525",
+  "volume": "14161032.37478501",
+  "openInterest": "6726654.829384",
   "createdAt": "2026-12-08T12:05:19.330319Z",
-  "updatedAt": "2026-12-11T17:14:04.302312Z",
-  "competitive": "0.8617716171639915",
-  "volume24hr": "13796329.966941006",
-  "volume1wk": "14060494.294785008",
-  "volume1mo": "14060494.294785008",
-  "volume1yr": "14060494.294785008",
+  "updatedAt": "2026-12-11T18:36:01.534793Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "13893372.411509007",
+  "volume1wk": "14161032.374785008",
+  "volume1mo": "14161032.374785008",
+  "volume1yr": "14161032.374785008",
   "enableOrderBook": "True",
-  "liquidityClob": "8128657.5485",
+  "liquidityClob": "6150165.33525",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 31>",
@@ -202,11 +202,11 @@
   "description": "This market refers to the Counter-Strike Quarterfinal 1 match between FURIA and Spirit in the PGL Major Singapore Playoffs, initially scheduled for December 11,",
   "outcomes": "[\"FURIA\", \"Spirit\"]",
   "outcomePrices": "[\"0\", \"1\"]",
-  "volume": "1637200.78780800125",
+  "volume": "1637200.7878080013",
   "active": "True",
   "closed": "True",
   "createdAt": "2026-12-08T12:05:19.585962Z",
-  "updatedAt": "2026-12-11T17:08:03.32248Z",
+  "updatedAt": "2026-12-11T18:22:02.222408Z",
   "closedTime": "2026-12-11 16:16:55.815693+00",
   "new": "False",
   "featured": "False",
@@ -222,10 +222,10 @@
   "endDateIso": "2026-12-11",
   "startDateIso": "2026-12-08",
   "hasReviewedDates": "True",
-  "volume24hr": "1635763.2168960012",
-  "volume1wk": "1637200.7878080013",
-  "volume1mo": "1637200.7878080013",
-  "volume1yr": "1637200.7878080013",
+  "volume24hr": "1635763.2168960008",
+  "volume1wk": "1637200.7878080006",
+  "volume1mo": "1637200.7878080006",
+  "volume1yr": "1637200.7878080006",
   "gameStartTime": "2026-12-11 12:40:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"747673083963229637084383872340456995646734956380392413231458507420749266944\", \"747673083963229637084383872340456995646734956380392413231458507420749266945\"]",
@@ -234,7 +234,7 @@
  "multi_option_event": {
   "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
   "slug": "cs2-furia-ts7-2026-12-11",
-  "n_sub": 20,
+  "n_sub": 15,
   "sub_markets": [
    {
     "question": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
@@ -264,15 +264,6 @@
     "closed": "False"
    },
    {
-    "question": "Map 2 Rounds Handicap: FURIA (-3.5) vs Spirit (+3.5)",
-    "groupItemTitle": "Map 2 Rounds Handicap: FURIA (-3.5) vs Spirit (+3.5)",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"FURIA\", \"Spirit\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
     "question": "Map 2 Total Rounds: Over/Under 21.5",
     "groupItemTitle": "Map 2 Total Rounds: Over/Under 21.5",
     "groupItemThreshold": "None",
@@ -280,18 +271,27 @@
     "outcomes": "[\"Over\", \"Under\"]",
     "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
+   },
+   {
+    "question": "Map 3 Rounds Handicap: FURIA (-3.5) vs Spirit (+3.5)",
+    "groupItemTitle": "Map 3 Rounds Handicap: FURIA (-3.5) vs Spirit (+3.5)",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"FURIA\", \"Spirit\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 714,
-  "economy": 103,
-  "culture": 91,
-  "tech": 459,
-  "crypto": 164,
-  "politics": 260,
+  "sports": 719,
+  "economy": 99,
+  "crypto": 170,
+  "tech": 462,
+  "culture": 84,
+  "politics": 257,
   "geopolitics": 230,
-  "(空)": 72
+  "(空)": 71
  },
  "tag_samples": [
   {
@@ -303,15 +303,6 @@
     "Sports",
     "PGL Major Singapore 2026",
     "Knockout Stage"
-   ]
-  },
-  {
-   "title": "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
    ]
   },
   {
@@ -335,12 +326,14 @@
    ]
   },
   {
-   "title": "Elon Musk # tweets December 4 - December 11, 2026?",
+   "title": "What price will Bitcoin hit in 2026?",
    "tags": [
-    "Culture",
-    "Politics",
-    "Tweet Markets",
-    "Recurring"
+    "Bitcoin",
+    "Yearly",
+    "Hit Price",
+    "Crypto Prices",
+    "Crypto",
+    "Earn 5%"
    ]
   },
   {
@@ -355,14 +348,12 @@
    ]
   },
   {
-   "title": "What price will Bitcoin hit in 2026?",
+   "title": "Elon Musk # tweets December 4 - December 11, 2026?",
    "tags": [
-    "Bitcoin",
-    "Yearly",
-    "Hit Price",
-    "Crypto Prices",
-    "Crypto",
-    "Earn 5%"
+    "Culture",
+    "Politics",
+    "Tweet Markets",
+    "Recurring"
    ]
   },
   {
@@ -375,33 +366,42 @@
     "Politics",
     "World Elections"
    ]
+  },
+  {
+   "title": "Predict.fun FDV above ___ one day after launch?",
+   "tags": [
+    "Crypto",
+    "FDV",
+    "Pre-Market",
+    "Predict.fun"
+   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-  "Dota 2: DO KONCA vs Xtreme Gaming (BO3) - DreamLeague Playoffs",
   "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
   "Fed Decision in January?",
-  "Elon Musk # tweets December 4 - December 11, 2026?",
-  "Next French Presidential Election",
   "What price will Bitcoin hit in 2026?",
+  "Next French Presidential Election",
+  "Elon Musk # tweets December 4 - December 11, 2026?",
   "Presidential Election Winner 2028",
   "Predict.fun FDV above ___ one day after launch?",
   "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
   "Highest grossing movie in 2026?",
-  "Al Kholood Saudi Club vs. Al Hilal Saudi Club",
-  "Democratic Presidential Nominee 2028",
-  "Al Kholood Saudi Club vs. Al Hilal Saudi Club - More Markets",
-  "Bitcoin above ___ on December 11?",
+  "Spurs vs. Celtics",
+  "What price will Bitcoin hit in December?",
   "NBA: 2027 Champion",
   "UEFA Champions League: 2027 Champion",
-  "What price will Bitcoin hit in December?",
-  "Spurs vs. Celtics",
-  "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler",
-  "Next General Secretary of the Chinese Communist Party?",
+  "Democratic Presidential Nominee 2028",
   "PGL Major Singapore 2026: Winner",
-  "What price will Bitcoin hit December 7-13?",
+  "Russia x Ukraine ceasefire agreement by...?",
+  "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler",
   "What price will Bitcoin hit on December 11?",
-  "Republican Presidential Nominee 2028"
+  "What price will Bitcoin hit December 7-13?",
+  "Republican Presidential Nominee 2028",
+  "Israel x Iran ceasefire continues through...?",
+  "Which AI companies default before 2028?",
+  "Jensen Huang out as NVIDIA CEO again by...?",
+  "Will the US confirm that aliens exist by...?"
  ]
 }
