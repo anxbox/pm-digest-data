@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-11T18:40:37.243968+00:00",
+ "ts": "2026-12-11T20:20:22.780712+00:00",
  "pages_fetched": 21,
- "events_total": 2092,
- "sub_markets_total": 40582,
- "single_game_events": 721,
+ "events_total": 2099,
+ "sub_markets_total": 41658,
+ "single_game_events": 723,
  "event_keys": [
   "active",
   "archived",
@@ -75,6 +75,7 @@
   "closed",
   "closedTime",
   "comboStatus",
+  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -100,6 +101,10 @@
   "id",
   "image",
   "lastTradePrice",
+  "liquidity",
+  "liquidityAmm",
+  "liquidityClob",
+  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
@@ -148,40 +153,40 @@
   "volumeNum"
  ],
  "sample_event": {
-  "id": "1528168",
-  "ticker": "cs2-furia-ts7-2026-12-11",
-  "slug": "cs2-furia-ts7-2026-12-11",
-  "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-  "description": "This market refers to the Counter-Strike Quarterfinal 1 match between FURIA and Spirit in the PGL Major Singapore Playoffs, initially scheduled for December 11,",
-  "resolutionSource": "https://www.twitch.tv/PGL",
-  "startDate": "2026-12-08T12:05:28Z",
-  "creationDate": "2026-12-08T12:06:40.831882Z",
-  "endDate": "2026-12-11T18:40:00Z",
-  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
+  "id": "1539646",
+  "ticker": "dota2-ts8-lgd-2026-12-11",
+  "slug": "dota2-ts8-lgd-2026-12-11",
+  "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+  "description": "This market refers to the Dota 2 Lower Bracket Round 1 match between Team Spirit and LGD Gaming in the DreamLeague Playoffs, initially scheduled for December 11",
+  "resolutionSource": "https://www.twitch.tv/esl_dota2",
+  "startDate": "2026-12-10T13:59:23Z",
+  "creationDate": "2026-12-10T14:01:46.782369Z",
+  "endDate": "2026-12-11T20:30:00Z",
+  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "active": "True",
   "closed": "False",
   "archived": "False",
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "6150165.33525",
-  "volume": "14161032.37478501",
-  "openInterest": "6726654.829384",
-  "createdAt": "2026-12-08T12:05:19.330319Z",
-  "updatedAt": "2026-12-11T18:36:01.534793Z",
-  "competitive": "0.8003199679231757",
-  "volume24hr": "13893372.411509007",
-  "volume1wk": "14161032.374785008",
-  "volume1mo": "14161032.374785008",
-  "volume1yr": "14161032.374785008",
+  "liquidity": "346829.53789",
+  "volume": "4491859.67373",
+  "openInterest": "2069242.9010130002",
+  "createdAt": "2026-12-10T13:59:13.642575Z",
+  "updatedAt": "2026-12-11T20:16:04.020066Z",
+  "competitive": "0.8031967229573703",
+  "volume24hr": "4491204.153558",
+  "volume1wk": "4491859.67373",
+  "volume1mo": "4491859.67373",
+  "volume1yr": "4491859.67373",
   "enableOrderBook": "True",
-  "liquidityClob": "6150165.33525",
+  "liquidityClob": "346829.53789",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 31>",
+  "markets": "<list 22>",
   "series": "<list 1>",
-  "tags": "<list 7>",
+  "tags": "<list 4>",
   "cyom": "False",
   "showAllOutcomes": "True",
   "showMarketImages": "True",
@@ -190,58 +195,58 @@
   "eventDate": "2026-12-11"
  },
  "sample_market": {
-  "id": "7676432",
-  "question": "Counter-Strike: FURIA vs Spirit - Map 1 Winner",
-  "conditionId": "0x01a72b000474396bdf33160959cd0e1dca000000000000000000000000000000",
-  "slug": "cs2-furia-ts7-2026-12-11-game1",
-  "resolutionSource": "https://hltv.org",
-  "endDate": "2026-12-11T18:40:00Z",
-  "startDate": "2026-12-08T12:05:29Z",
-  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
-  "description": "This market refers to the Counter-Strike Quarterfinal 1 match between FURIA and Spirit in the PGL Major Singapore Playoffs, initially scheduled for December 11,",
-  "outcomes": "[\"FURIA\", \"Spirit\"]",
+  "id": "7724728",
+  "question": "Dota 2: Team Spirit vs LGD Gaming - Game 1 Winner",
+  "conditionId": "0x01b0cdb73e69bfdebfbb1b6fc5a18d3e22000000000000000000000000000000",
+  "slug": "dota2-ts8-lgd-2026-12-11-game1",
+  "resolutionSource": "https://www.dotabuff.com",
+  "endDate": "2026-12-11T20:30:00Z",
+  "liquidity": "0",
+  "startDate": "2026-12-10T13:59:24Z",
+  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
+  "description": "This market refers to the Dota 2 Lower Bracket Round 1 match between Team Spirit and LGD Gaming in the DreamLeague Playoffs, initially scheduled for December 11",
+  "outcomes": "[\"Team Spirit\", \"LGD Gaming\"]",
   "outcomePrices": "[\"0\", \"1\"]",
-  "volume": "1637200.7878080013",
+  "volume": "1371501.8466269996",
   "active": "True",
   "closed": "True",
-  "createdAt": "2026-12-08T12:05:19.585962Z",
-  "updatedAt": "2026-12-11T18:22:02.222408Z",
-  "closedTime": "2026-12-11 16:16:55.815693+00",
+  "createdAt": "2026-12-10T13:59:13.95073Z",
+  "updatedAt": "2026-12-11T20:10:17.863418Z",
+  "closedTime": "2026-12-11 20:10:17.838484+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
   "archived": "False",
   "resolvedBy": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
   "restricted": "True",
-  "groupItemTitle": "Map 1 Winner",
+  "groupItemTitle": "Game 1 Winner",
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1637200.7878080013",
+  "volumeNum": "1371501.8466269996",
+  "liquidityNum": "0",
   "endDateIso": "2026-12-11",
-  "startDateIso": "2026-12-08",
+  "startDateIso": "2026-12-10",
   "hasReviewedDates": "True",
-  "volume24hr": "1635763.2168960008",
-  "volume1wk": "1637200.7878080006",
-  "volume1mo": "1637200.7878080006",
-  "volume1yr": "1637200.7878080006",
-  "gameStartTime": "2026-12-11 12:40:00+00",
-  "secondsDelay": "1",
-  "clobTokenIds": "[\"747673083963229637084383872340456995646734956380392413231458507420749266944\", \"747673083963229637084383872340456995646734956380392413231458507420749266945\"]",
-  "positionIds": "<list 2>"
+  "volume24hr": "1371501.846626999",
+  "volume1wk": "1371501.846626999",
+  "volume1mo": "1371501.846626999",
+  "volume1yr": "1371501.846626999",
+  "gameStartTime": "2026-12-11 14:30:00+00",
+  "secondsDelay": "1"
  },
  "multi_option_event": {
-  "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-  "slug": "cs2-furia-ts7-2026-12-11",
-  "n_sub": 15,
+  "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+  "slug": "dota2-ts8-lgd-2026-12-11",
+  "n_sub": 20,
   "sub_markets": [
    {
-    "question": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-    "groupItemTitle": "Match Winner",
+    "question": "Dota 2: Team Spirit vs LGD Gaming - Game 2 Winner",
+    "groupItemTitle": "Game 2 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"FURIA\", \"Spirit\"]",
+    "outcomes": "[\"Team Spirit\", \"LGD Gaming\"]",
     "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
@@ -255,17 +260,17 @@
     "closed": "False"
    },
    {
-    "question": "Map Handicap: FURIA (-1.5) vs Spirit (+1.5)",
-    "groupItemTitle": "Map Handicap: FURIA (-1.5) vs Spirit (+1.5)",
+    "question": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
+    "groupItemTitle": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"FURIA\", \"Spirit\"]",
+    "outcomes": "[\"Team Spirit\", \"LGD Gaming\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
-    "question": "Map 2 Total Rounds: Over/Under 21.5",
-    "groupItemTitle": "Map 2 Total Rounds: Over/Under 21.5",
+    "question": "Total Kills Over/Under 55.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 1?",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
@@ -273,40 +278,38 @@
     "closed": "False"
    },
    {
-    "question": "Map 3 Rounds Handicap: FURIA (-3.5) vs Spirit (+3.5)",
-    "groupItemTitle": "Map 3 Rounds Handicap: FURIA (-3.5) vs Spirit (+3.5)",
+    "question": "Total Kills Over/Under 55.5 in Game 2?",
+    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 2?",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"FURIA\", \"Spirit\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.005\", \"0.995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 719,
-  "economy": 99,
-  "crypto": 170,
-  "tech": 462,
-  "culture": 84,
-  "politics": 257,
-  "geopolitics": 230,
-  "(空)": 71
+  "sports": 726,
+  "economy": 104,
+  "crypto": 168,
+  "tech": 459,
+  "politics": 245,
+  "geopolitics": 232,
+  "(空)": 76,
+  "culture": 89
  },
  "tag_samples": [
   {
-   "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+   "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
-    "counter strike 2",
+    "Dota 2",
     "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Knockout Stage"
+    "Sports"
    ]
   },
   {
-   "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+   "title": "Dota 2: Natus Vincere vs DO KONCA (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
     "Dota 2",
@@ -323,6 +326,26 @@
     "Economy",
     "Fed Rates",
     "Kevin Warsh"
+   ]
+  },
+  {
+   "title": "Spurs vs. Celtics",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
+   "title": "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+   "tags": [
+    "Boxing",
+    "Sports",
+    "tyson fury",
+    "Heavyweight",
+    "Combat Sports",
+    "anthony joshua"
    ]
   },
   {
@@ -348,15 +371,6 @@
    ]
   },
   {
-   "title": "Elon Musk # tweets December 4 - December 11, 2026?",
-   "tags": [
-    "Culture",
-    "Politics",
-    "Tweet Markets",
-    "Recurring"
-   ]
-  },
-  {
    "title": "Presidential Election Winner 2028",
    "tags": [
     "President",
@@ -366,42 +380,33 @@
     "Politics",
     "World Elections"
    ]
-  },
-  {
-   "title": "Predict.fun FDV above ___ one day after launch?",
-   "tags": [
-    "Crypto",
-    "FDV",
-    "Pre-Market",
-    "Predict.fun"
-   ]
   }
  ],
  "top_titles": [
-  "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
   "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
+  "Dota 2: Natus Vincere vs DO KONCA (BO3) - DreamLeague Playoffs",
   "Fed Decision in January?",
+  "Spurs vs. Celtics",
+  "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
   "What price will Bitcoin hit in 2026?",
   "Next French Presidential Election",
-  "Elon Musk # tweets December 4 - December 11, 2026?",
   "Presidential Election Winner 2028",
   "Predict.fun FDV above ___ one day after launch?",
-  "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
+  "Russia x Ukraine ceasefire agreement by...?",
   "Highest grossing movie in 2026?",
-  "Spurs vs. Celtics",
+  "PGL Major Singapore 2026: Winner",
   "What price will Bitcoin hit in December?",
   "NBA: 2027 Champion",
   "UEFA Champions League: 2027 Champion",
   "Democratic Presidential Nominee 2028",
-  "PGL Major Singapore 2026: Winner",
-  "Russia x Ukraine ceasefire agreement by...?",
-  "Next Gen ATP Finals, Group A: Federico Cina vs Joel Schwaerzler",
   "What price will Bitcoin hit on December 11?",
   "What price will Bitcoin hit December 7-13?",
-  "Republican Presidential Nominee 2028",
   "Israel x Iran ceasefire continues through...?",
+  "Elche CF vs. Sevilla FC",
+  "Next Gen ATP Finals, Group A: Martin Landaluce vs Federico Cina",
+  "Udinese Calcio vs. Frosinone Calcio",
   "Which AI companies default before 2028?",
   "Jensen Huang out as NVIDIA CEO again by...?",
-  "Will the US confirm that aliens exist by...?"
+  "Republican Presidential Nominee 2028"
  ]
 }
