@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-11T20:20:22.780712+00:00",
+ "ts": "2026-12-11T21:43:43.994765+00:00",
  "pages_fetched": 21,
- "events_total": 2099,
- "sub_markets_total": 41658,
- "single_game_events": 723,
+ "events_total": 2078,
+ "sub_markets_total": 41824,
+ "single_game_events": 717,
  "event_keys": [
   "active",
   "archived",
@@ -75,7 +75,6 @@
   "closed",
   "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -101,10 +100,6 @@
   "id",
   "image",
   "lastTradePrice",
-  "liquidity",
-  "liquidityAmm",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
@@ -170,18 +165,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "346829.53789",
-  "volume": "4491859.67373",
-  "openInterest": "2069242.9010130002",
+  "liquidity": "13947.48019",
+  "volume": "4492965.883730001",
+  "openInterest": "32717.93111",
   "createdAt": "2026-12-10T13:59:13.642575Z",
-  "updatedAt": "2026-12-11T20:16:04.020066Z",
-  "competitive": "0.8031967229573703",
-  "volume24hr": "4491204.153558",
-  "volume1wk": "4491859.67373",
-  "volume1mo": "4491859.67373",
-  "volume1yr": "4491859.67373",
+  "updatedAt": "2026-12-11T21:40:03.262551Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "4492277.923757",
+  "volume1wk": "4492965.88373",
+  "volume1mo": "4492965.88373",
+  "volume1yr": "4492965.88373",
   "enableOrderBook": "True",
-  "liquidityClob": "346829.53789",
+  "liquidityClob": "13947.48019",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 22>",
@@ -201,18 +196,17 @@
   "slug": "dota2-ts8-lgd-2026-12-11-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-11T20:30:00Z",
-  "liquidity": "0",
   "startDate": "2026-12-10T13:59:24Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Lower Bracket Round 1 match between Team Spirit and LGD Gaming in the DreamLeague Playoffs, initially scheduled for December 11",
   "outcomes": "[\"Team Spirit\", \"LGD Gaming\"]",
   "outcomePrices": "[\"0\", \"1\"]",
-  "volume": "1371501.8466269996",
+  "volume": "1371501.8466269997",
   "active": "True",
   "closed": "True",
   "createdAt": "2026-12-10T13:59:13.95073Z",
-  "updatedAt": "2026-12-11T20:10:17.863418Z",
+  "updatedAt": "2026-12-11T21:38:02.370461Z",
   "closedTime": "2026-12-11 20:10:17.838484+00",
   "new": "False",
   "featured": "False",
@@ -224,35 +218,27 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1371501.8466269996",
-  "liquidityNum": "0",
+  "volumeNum": "1371501.8466269998",
   "endDateIso": "2026-12-11",
   "startDateIso": "2026-12-10",
   "hasReviewedDates": "True",
-  "volume24hr": "1371501.846626999",
-  "volume1wk": "1371501.846626999",
-  "volume1mo": "1371501.846626999",
-  "volume1yr": "1371501.846626999",
+  "volume24hr": "1371501.8466269989",
+  "volume1wk": "1371501.8466269989",
+  "volume1mo": "1371501.8466269989",
+  "volume1yr": "1371501.8466269989",
   "gameStartTime": "2026-12-11 14:30:00+00",
-  "secondsDelay": "1"
+  "secondsDelay": "1",
+  "clobTokenIds": "[\"764697730228459085987984705974011565292868101152420404002695118106799374336\", \"764697730228459085987984705974011565292868101152420404002695118106799374337\"]",
+  "positionIds": "<list 2>"
  },
  "multi_option_event": {
   "title": "Dota 2: Team Spirit vs LGD Gaming (BO3) - DreamLeague Playoffs",
   "slug": "dota2-ts8-lgd-2026-12-11",
-  "n_sub": 20,
+  "n_sub": 5,
   "sub_markets": [
    {
-    "question": "Dota 2: Team Spirit vs LGD Gaming - Game 2 Winner",
-    "groupItemTitle": "Game 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Team Spirit\", \"LGD Gaming\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Games Total: O/U 2.5",
-    "groupItemTitle": "O/U 2.5 Games",
+    "question": "Total Kills Over/Under 50.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 50.5 in Game 1?",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
@@ -260,17 +246,26 @@
     "closed": "False"
    },
    {
-    "question": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
-    "groupItemTitle": "Game Handicap: TS (-1.5) vs LGD Gaming (+1.5)",
+    "question": "Total Kills Over/Under 45.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 45.5 in Game 1?",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"Team Spirit\", \"LGD Gaming\"]",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 85.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 85.5 in Game 1?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
-    "question": "Total Kills Over/Under 55.5 in Game 1?",
-    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 1?",
+    "question": "Total Kills Over/Under 50.5 in Game 2?",
+    "groupItemTitle": "Total Kills Over/Under 50.5 in Game 2?",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
@@ -278,25 +273,25 @@
     "closed": "False"
    },
    {
-    "question": "Total Kills Over/Under 55.5 in Game 2?",
-    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 2?",
+    "question": "Total Kills Over/Under 75.5 in Game 2?",
+    "groupItemTitle": "Total Kills Over/Under 75.5 in Game 2?",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.005\", \"0.995\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 726,
-  "economy": 104,
-  "crypto": 168,
-  "tech": 459,
-  "politics": 245,
-  "geopolitics": 232,
-  "(空)": 76,
-  "culture": 89
+  "sports": 722,
+  "economy": 103,
+  "crypto": 174,
+  "politics": 236,
+  "tech": 453,
+  "geopolitics": 221,
+  "culture": 85,
+  "(空)": 84
  },
  "tag_samples": [
   {
@@ -360,6 +355,17 @@
    ]
   },
   {
+   "title": "Russia x Ukraine ceasefire agreement by...?",
+   "tags": [
+    "Politics",
+    "Russia",
+    "Ukraine Peace Deal",
+    "Geopolitics",
+    "putin",
+    "zelensky"
+   ]
+  },
+  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -368,17 +374,6 @@
     "World",
     "Politics",
     "Global Elections"
-   ]
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "tags": [
-    "President",
-    "United States",
-    "US Election",
-    "Elections",
-    "Politics",
-    "World Elections"
    ]
   }
  ],
@@ -389,24 +384,24 @@
   "Spurs vs. Celtics",
   "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
   "What price will Bitcoin hit in 2026?",
+  "Russia x Ukraine ceasefire agreement by...?",
   "Next French Presidential Election",
   "Presidential Election Winner 2028",
   "Predict.fun FDV above ___ one day after launch?",
-  "Russia x Ukraine ceasefire agreement by...?",
-  "Highest grossing movie in 2026?",
   "PGL Major Singapore 2026: Winner",
+  "Elche CF vs. Sevilla FC",
+  "Highest grossing movie in 2026?",
+  "Hamburger SV vs. FC Schalke 04 - More Markets",
   "What price will Bitcoin hit in December?",
   "NBA: 2027 Champion",
-  "UEFA Champions League: 2027 Champion",
-  "Democratic Presidential Nominee 2028",
   "What price will Bitcoin hit on December 11?",
+  "Democratic Presidential Nominee 2028",
+  "Udinese Calcio vs. Frosinone Calcio",
+  "UEFA Champions League: 2027 Champion",
   "What price will Bitcoin hit December 7-13?",
   "Israel x Iran ceasefire continues through...?",
-  "Elche CF vs. Sevilla FC",
-  "Next Gen ATP Finals, Group A: Martin Landaluce vs Federico Cina",
-  "Udinese Calcio vs. Frosinone Calcio",
-  "Which AI companies default before 2028?",
-  "Jensen Huang out as NVIDIA CEO again by...?",
+  "Elche CF vs. Sevilla FC - More Markets",
+  "Udinese Calcio vs. Frosinone Calcio - More Markets",
   "Republican Presidential Nominee 2028"
  ]
 }
