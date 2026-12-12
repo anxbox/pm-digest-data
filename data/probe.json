@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T17:39:34.717868+00:00",
+ "ts": "2026-12-12T18:34:49.159064+00:00",
  "pages_fetched": 21,
- "events_total": 2051,
- "sub_markets_total": 45754,
- "single_game_events": 944,
+ "events_total": 2098,
+ "sub_markets_total": 44610,
+ "single_game_events": 914,
  "event_keys": [
   "active",
   "archived",
@@ -69,6 +69,7 @@
   "archived",
   "automaticallyActive",
   "bestAsk",
+  "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
@@ -108,6 +109,7 @@
   "negRiskOther",
   "new",
   "onchainEventId",
+  "oneDayPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -149,15 +151,15 @@
   "volumeNum"
  ],
  "sample_event": {
-  "id": "1545741",
-  "ticker": "dota2-1win-ts8-2026-12-12",
-  "slug": "dota2-1win-ts8-2026-12-12",
-  "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
-  "description": "This market refers to the Dota 2 Lower Bracket Quarterfinal 2 match between 1win and Team Spirit in the DreamLeague Playoffs, initially scheduled for December 1",
+  "id": "1541976",
+  "ticker": "dota2-ty-liquid-2026-12-12",
+  "slug": "dota2-ty-liquid-2026-12-12",
+  "title": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+  "description": "This market refers to the Dota 2 Upper Bracket Final match between Team Yandex and Team Liquid in the DreamLeague Playoffs, initially scheduled for December 12,",
   "resolutionSource": "https://www.twitch.tv/esl_dota2",
-  "startDate": "2026-12-11T18:29:23Z",
-  "creationDate": "2026-12-11T18:30:02.693396Z",
-  "endDate": "2026-12-12T17:15:00Z",
+  "startDate": "2026-12-10T22:39:22Z",
+  "creationDate": "2026-12-10T22:40:03.969423Z",
+  "endDate": "2026-12-12T21:10:00Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "active": "True",
@@ -166,21 +168,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1281055.57535",
-  "volume": "4093951.858346001",
-  "openInterest": "1977916.790143",
-  "createdAt": "2026-12-11T18:29:12.536563Z",
-  "updatedAt": "2026-12-12T17:38:03.733892Z",
-  "competitive": "0.8620689655172414",
-  "volume24hr": "4093951.858346001",
-  "volume1wk": "4093951.858346001",
-  "volume1mo": "4093951.858346001",
-  "volume1yr": "4093951.858346001",
+  "liquidity": "2487842.50305",
+  "volume": "4309639.189615002",
+  "openInterest": "2121341.931486",
+  "createdAt": "2026-12-10T22:39:12.347557Z",
+  "updatedAt": "2026-12-12T18:32:05.971036Z",
+  "competitive": "1",
+  "volume24hr": "4307571.103538002",
+  "volume1wk": "4309639.189615002",
+  "volume1mo": "4309639.189615002",
+  "volume1yr": "4309639.189615002",
   "enableOrderBook": "True",
-  "liquidityClob": "1281055.57535",
+  "liquidityClob": "2487842.50305",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 16>",
+  "markets": "<list 21>",
   "series": "<list 1>",
   "tags": "<list 4>",
   "cyom": "False",
@@ -191,24 +193,24 @@
   "eventDate": "2026-12-12"
  },
  "sample_market": {
-  "id": "7748802",
-  "question": "Dota 2: 1win vs Team Spirit - Game 1 Winner",
-  "conditionId": "0x01e49ed67a080bd493af097145a2625913000000000000000000000000000000",
-  "slug": "dota2-1win-ts8-2026-12-12-game1",
+  "id": "7735943",
+  "question": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
+  "conditionId": "0x010cd828114bb77cb434a4c64960b16c62000000000000000000000000000000",
+  "slug": "dota2-ty-liquid-2026-12-12-game1",
   "resolutionSource": "https://www.dotabuff.com",
-  "endDate": "2026-12-12T17:15:00Z",
-  "liquidity": "277172.2748",
-  "startDate": "2026-12-11T18:29:23Z",
+  "endDate": "2026-12-12T21:10:00Z",
+  "liquidity": "725178.48988",
+  "startDate": "2026-12-10T22:39:23Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
-  "description": "This market refers to the Dota 2 Lower Bracket Quarterfinal 2 match between 1win and Team Spirit in the DreamLeague Playoffs, initially scheduled for December 1",
-  "outcomes": "[\"1win\", \"Team Spirit\"]",
-  "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "1269803.4423209998",
+  "description": "This market refers to the Dota 2 Upper Bracket Final match between Team Yandex and Team Liquid in the DreamLeague Playoffs, initially scheduled for December 12,",
+  "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
+  "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+  "volume": "1910225.4945860006",
   "active": "True",
   "closed": "False",
-  "createdAt": "2026-12-11T18:29:12.853271Z",
-  "updatedAt": "2026-12-12T17:35:52.493354Z",
+  "createdAt": "2026-12-10T22:39:12.591306Z",
+  "updatedAt": "2026-12-12T18:31:52.36284Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -219,48 +221,48 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1269803.4423209997",
-  "liquidityNum": "277172.2748",
+  "volumeNum": "1910225.4945860007",
+  "liquidityNum": "725178.48988",
   "endDateIso": "2026-12-12",
-  "startDateIso": "2026-12-11",
+  "startDateIso": "2026-12-10",
   "hasReviewedDates": "True",
-  "volume24hr": "1269803.4423209997",
-  "volume1wk": "1269803.4423209997",
-  "volume1mo": "1269803.4423209997",
-  "volume1yr": "1269803.4423209997",
-  "gameStartTime": "2026-12-12 11:15:00+00",
+  "volume24hr": "1910225.4945860007",
+  "volume1wk": "1910225.4945860007",
+  "volume1mo": "1910225.4945860007",
+  "volume1yr": "1910225.4945860007",
+  "gameStartTime": "2026-12-12 15:10:00+00",
   "secondsDelay": "1",
-  "clobTokenIds": "[\"856250237555527298197515395568493498689128671665232103738684825167588229120\", \"856250237555527298197515395568493498689128671665232103738684825167588229121\"]"
+  "clobTokenIds": "[\"475006870790837469388590212152361114594025502850253450997040855643758526464\", \"475006870790837469388590212152361114594025502850253450997040855643758526465\"]"
  },
  "multi_option_event": {
-  "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
-  "slug": "dota2-1win-ts8-2026-12-12",
-  "n_sub": 15,
+  "title": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+  "slug": "dota2-ty-liquid-2026-12-12",
+  "n_sub": 21,
   "sub_markets": [
    {
-    "question": "Dota 2: 1win vs Team Spirit - Game 1 Winner",
+    "question": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
     "groupItemTitle": "Game 1 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"1win\", \"Team Spirit\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Dota 2: 1win vs Team Spirit - Game 2 Winner",
-    "groupItemTitle": "Game 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"1win\", \"Team Spirit\"]",
+    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
     "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
-    "question": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+    "question": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
+    "groupItemTitle": "Game 2 Winner",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
     "groupItemTitle": "Match Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"1win\", \"Team Spirit\"]",
+    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
     "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
@@ -270,40 +272,31 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
-    "question": "Game Handicap: TS (-1.5) vs 1win (+1.5)",
-    "groupItemTitle": "Game Handicap: TS (-1.5) vs 1win (+1.5)",
+    "question": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
+    "groupItemTitle": "Game Handicap: TY (-1.5) vs Team Liquid (+1.5)",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"Team Spirit\", \"1win\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 912,
-  "tech": 421,
-  "crypto": 142,
-  "politics": 192,
-  "economy": 86,
-  "geopolitics": 191,
-  "culture": 79,
-  "(空)": 28
+  "sports": 892,
+  "tech": 449,
+  "crypto": 152,
+  "politics": 207,
+  "economy": 89,
+  "geopolitics": 199,
+  "culture": 84,
+  "(空)": 26
  },
  "tag_samples": [
-  {
-   "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
   {
    "title": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
    "tags": [
@@ -314,11 +307,21 @@
    ]
   },
   {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
    "tags": [
-    "Tennis",
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
+   "title": "Málaga CF vs. FC Barcelona",
+   "tags": [
     "Sports",
-    "Games"
+    "Games",
+    "Soccer",
+    "La Liga"
    ]
   },
   {
@@ -328,6 +331,23 @@
     "Games",
     "Soccer",
     "Ligue 1"
+   ]
+  },
+  {
+   "title": "Málaga CF vs. FC Barcelona - More Markets",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "La Liga"
+   ]
+  },
+  {
+   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
    ]
   },
   {
@@ -349,55 +369,33 @@
     "Soccer",
     "Bundesliga"
    ]
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "tags": [
-    "Bitcoin",
-    "Yearly",
-    "Hit Price",
-    "Crypto Prices",
-    "Crypto",
-    "Earn 5%"
-   ]
-  },
-  {
-   "title": "Presidential Election Winner 2028",
-   "tags": [
-    "President",
-    "United States",
-    "US Election",
-    "Elections",
-    "Politics",
-    "World Elections"
-   ]
   }
  ],
  "top_titles": [
-  "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
   "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
-  "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+  "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+  "Málaga CF vs. FC Barcelona",
   "Paris Saint-Germain FC vs. Paris FC - More Markets",
+  "Málaga CF vs. FC Barcelona - More Markets",
+  "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
   "Next French Presidential Election",
   "BV Borussia 09 Dortmund vs. FC Augsburg",
   "What price will Bitcoin hit in 2026?",
   "Presidential Election Winner 2028",
   "PGL Major Singapore 2026: Winner",
-  "Málaga CF vs. FC Barcelona",
-  "Málaga CF vs. FC Barcelona - More Markets",
   "Fed Decision in January?",
-  "Predict.fun FDV above ___ one day after launch?",
-  "Iran full airspace closure by...?",
+  "Manchester City FC vs. Chelsea FC",
   "Paris Saint-Germain FC vs. Paris FC",
+  "Manchester City FC vs. Chelsea FC - More Markets",
+  "Iran full airspace closure by...?",
+  "Predict.fun FDV above ___ one day after launch?",
   "Elon Musk # tweets December 10 - December 12, 2026?",
   "Democratic Presidential Nominee 2028",
   "Villarreal CF vs. Rayo Vallecano de Madrid",
   "What price will Bitcoin hit December 7-13?",
-  "Ipswich Town FC vs. Newcastle United FC - More Markets",
-  "Manchester City FC vs. Chelsea FC - More Markets",
   "Government shutdown by...?",
-  "Republican Presidential Nominee 2028",
+  "Fulham FC vs. Brentford FC",
   "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
-  "Bitcoin above ___ on December 12?"
+  "Republican Presidential Nominee 2028"
  ]
 }
