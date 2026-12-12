@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T02:01:56.236881+00:00",
+ "ts": "2026-12-12T03:50:40.761503+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 43721,
- "single_game_events": 705,
+ "events_total": 2090,
+ "sub_markets_total": 43899,
+ "single_game_events": 712,
  "event_keys": [
   "active",
   "archived",
@@ -26,6 +26,7 @@
   "eventMetadata",
   "eventWeek",
   "featured",
+  "finishedTimestamp",
   "gameId",
   "icon",
   "id",
@@ -72,7 +73,6 @@
   "archived",
   "automaticallyActive",
   "bestAsk",
-  "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
@@ -170,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "2482194.56514",
-  "volume": "4120639.6850790004",
-  "openInterest": "3571729.702562002",
+  "liquidity": "4976486.17332",
+  "volume": "6496961.87313",
+  "openInterest": "5183577.169819001",
   "createdAt": "2026-12-09T06:14:04.204649Z",
-  "updatedAt": "2026-12-12T02:01:07.358112Z",
-  "competitive": "1",
-  "volume24hr": "4060706.1598910005",
-  "volume1wk": "4120242.719163",
-  "volume1mo": "4120242.719163",
-  "volume1yr": "4120242.719163",
+  "updatedAt": "2026-12-12T03:46:01.35653Z",
+  "competitive": "0.8620689655172414",
+  "volume24hr": "6415270.2304380005",
+  "volume1wk": "6496564.907214001",
+  "volume1mo": "6496564.907214001",
+  "volume1yr": "6496564.907214001",
   "enableOrderBook": "True",
-  "liquidityClob": "2482194.56514",
+  "liquidityClob": "4976486.17332",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 538>",
@@ -201,18 +201,18 @@
   "slug": "nba-sas-bos-2026-12-11",
   "resolutionSource": "https://www.nba.com/",
   "endDate": "2026-12-12T01:00:00Z",
-  "liquidity": "217681.1015",
+  "liquidity": "537921.48811",
   "startDate": "2026-12-09T06:14:12Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/super+cool+basketball+in+red+and+blue+wow.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/super+cool+basketball+in+red+and+blue+wow.png",
   "description": "In the upcoming NBA game between Spurs and Celtics, originally scheduled for Friday, December 11, 2026 at 8:00 PM ET (as of creation of the first market related",
   "outcomes": "[\"Spurs\", \"Celtics\"]",
-  "outcomePrices": "[\"0.345\", \"0.655\"]",
-  "volume": "2659689.1392980004",
+  "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+  "volume": "4359842.8316550006",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-09T06:14:05.525987Z",
-  "updatedAt": "2026-12-12T01:59:50.751855Z",
+  "updatedAt": "2026-12-12T03:45:51.125507Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -221,17 +221,17 @@
   "restricted": "True",
   "groupItemThreshold": "0",
   "enableOrderBook": "True",
-  "orderPriceMinTickSize": "0.01",
+  "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "2659689.1392980004",
-  "liquidityNum": "217681.1015",
+  "volumeNum": "4359842.831655",
+  "liquidityNum": "537921.48811",
   "endDateIso": "2026-12-12",
   "startDateIso": "2026-12-09",
   "hasReviewedDates": "True",
-  "volume24hr": "2605367.2986710006",
-  "volume1wk": "2659689.1392980004",
-  "volume1mo": "2659689.1392980004",
-  "volume1yr": "2659689.1392980004",
+  "volume24hr": "4302113.375675",
+  "volume1wk": "4359842.831655",
+  "volume1mo": "4359842.831655",
+  "volume1yr": "4359842.831655",
   "gameStartTime": "2026-12-12 01:00:00+00",
   "secondsDelay": "0",
   "clobTokenIds": "[\"697698877645980839688543441283969136008751713719430680351219554467008479232\", \"697698877645980839688543441283969136008751713719430680351219554467008479233\"]"
@@ -239,7 +239,7 @@
  "multi_option_event": {
   "title": "Spurs vs. Celtics",
   "slug": "nba-sas-bos-2026-12-11",
-  "n_sub": 537,
+  "n_sub": 408,
   "sub_markets": [
    {
     "question": "Spurs vs. Celtics",
@@ -247,7 +247,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Spurs\", \"Celtics\"]",
-    "outcomePrices": "[\"0.345\", \"0.655\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -256,7 +256,7 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Spurs\", \"Celtics\"]",
-    "outcomePrices": "[\"0.28\", \"0.72\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -265,7 +265,7 @@
     "groupItemThreshold": "2",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.23\", \"0.77\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -274,7 +274,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.535\", \"0.465\"]",
+    "outcomePrices": "[\"0.9955\", \"0.0045\"]",
     "closed": "False"
    },
    {
@@ -283,20 +283,20 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.405\", \"0.595\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 738,
-  "economy": 109,
-  "crypto": 175,
-  "politics": 256,
-  "tech": 450,
-  "geopolitics": 238,
+  "sports": 750,
+  "economy": 108,
+  "crypto": 167,
+  "politics": 255,
+  "tech": 444,
+  "geopolitics": 234,
   "culture": 90,
-  "(空)": 44
+  "(空)": 42
  },
  "tag_samples": [
   {
@@ -373,14 +373,12 @@
    ]
   },
   {
-   "title": "PGL Major Singapore 2026: Winner",
+   "title": "Islanders vs. Hurricanes",
    "tags": [
-    "CS2",
     "Sports",
-    "Esports",
-    "counter strike 2",
-    "PGL Major Singapore 2026",
-    "props"
+    "NHL",
+    "Games",
+    "Hockey"
    ]
   }
  ],
@@ -392,23 +390,23 @@
   "Presidential Election Winner 2028",
   "Predict.fun FDV above ___ one day after launch?",
   "Next French Presidential Election",
+  "Islanders vs. Hurricanes",
+  "Democratic Presidential Nominee 2028",
   "PGL Major Singapore 2026: Winner",
-  "What price will Bitcoin hit on December 11?",
   "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+  "Rangers vs. Red Wings",
+  "What price will Bitcoin hit on December 11?",
   "What price will Bitcoin hit December 7-13?",
   "Highest grossing movie in 2026?",
   "NBA: 2027 Champion",
-  "Democratic Presidential Nominee 2028",
-  "Flames vs. Flyers",
-  "Next Gen ATP Finals, Group A: Darwin Blanch vs Joel Schwaerzler",
-  "What price will Bitcoin hit in December?",
   "Republican Presidential Nominee 2028",
-  "Islanders vs. Hurricanes",
-  "Rangers vs. Red Wings",
+  "What price will Bitcoin hit in December?",
   "Israel x Iran ceasefire continues through...?",
-  "Which AI companies default before 2028?",
   "Government shutdown by...?",
+  "Which AI companies default before 2028?",
   "Iran full airspace closure by...?",
-  "Elon Musk # tweets December 10 - December 12, 2026?"
+  "Elon Musk # tweets December 10 - December 12, 2026?",
+  "Bitcoin above ___ on December 12?",
+  "UEFA Champions League: 2027 Champion"
  ]
 }
