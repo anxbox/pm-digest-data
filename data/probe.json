@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T10:12:46.315338+00:00",
+ "ts": "2026-12-12T11:27:32.316368+00:00",
  "pages_fetched": 21,
- "events_total": 2064,
- "sub_markets_total": 45967,
- "single_game_events": 830,
+ "events_total": 2085,
+ "sub_markets_total": 45763,
+ "single_game_events": 850,
  "event_keys": [
   "active",
   "archived",
@@ -109,7 +109,6 @@
   "new",
   "onchainEventId",
   "oneDayPriceChange",
-  "oneHourPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -168,21 +167,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "3539713.84854",
-  "volume": "2898251.078887",
-  "openInterest": "2358505.50229",
+  "liquidity": "4154544.43595",
+  "volume": "4390574.1961400015",
+  "openInterest": "3075101.388942",
   "createdAt": "2026-12-10T14:45:14.288939Z",
-  "updatedAt": "2026-12-12T10:10:39.972702Z",
-  "competitive": "0.9999000099990001",
-  "volume24hr": "2894253.346188",
-  "volume1wk": "2898251.078887",
-  "volume1mo": "2898251.078887",
-  "volume1yr": "2898251.078887",
+  "updatedAt": "2026-12-12T11:26:02.063948Z",
+  "competitive": "0.9999750006249843",
+  "volume24hr": "4386066.953913001",
+  "volume1wk": "4390574.1961400015",
+  "volume1mo": "4390574.1961400015",
+  "volume1yr": "4390574.1961400015",
   "enableOrderBook": "True",
-  "liquidityClob": "3539713.84854",
+  "liquidityClob": "4154544.43595",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 17>",
+  "markets": "<list 22>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -199,18 +198,18 @@
   "slug": "cs2-g2-navi-2026-12-12-game1",
   "resolutionSource": "https://hltv.org",
   "endDate": "2026-12-12T15:00:00Z",
-  "liquidity": "1261015.9065",
+  "liquidity": "910218.30191",
   "startDate": "2026-12-10T14:45:24Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "description": "This market refers to the Counter-Strike Semifinal 1 match between G2 and Natus Vincere in the PGL Major Singapore Playoffs, initially scheduled for December 12",
   "outcomes": "[\"G2\", \"Natus Vincere\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "923383.11886600027",
+  "volume": "952203.4488660007",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-10T14:45:14.531379Z",
-  "updatedAt": "2026-12-12T10:09:51.103437Z",
+  "updatedAt": "2026-12-12T11:25:51.243937Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -221,15 +220,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "923383.1188660003",
-  "liquidityNum": "1261015.9065",
+  "volumeNum": "952203.4488660007",
+  "liquidityNum": "910218.30191",
   "endDateIso": "2026-12-12",
   "startDateIso": "2026-12-10",
   "hasReviewedDates": "True",
-  "volume24hr": "923383.1188660003",
-  "volume1wk": "923383.1188660003",
-  "volume1mo": "923383.1188660003",
-  "volume1yr": "923383.1188660003",
+  "volume24hr": "952203.4488660006",
+  "volume1wk": "952203.4488660007",
+  "volume1mo": "952203.4488660007",
+  "volume1yr": "952203.4488660007",
   "gameStartTime": "2026-12-12 09:00:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"640950590054304898469103224750296099713329147536847773951230134353976623104\", \"640950590054304898469103224750296099713329147536847773951230134353976623105\"]"
@@ -237,7 +236,7 @@
  "multi_option_event": {
   "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
   "slug": "cs2-g2-navi-2026-12-12",
-  "n_sub": 17,
+  "n_sub": 21,
   "sub_markets": [
    {
     "question": "Counter-Strike: G2 vs Natus Vincere - Map 1 Winner",
@@ -254,7 +253,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"Natus Vincere\"]",
-    "outcomePrices": "[\"0.465\", \"0.535\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -263,7 +262,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"Natus Vincere\"]",
-    "outcomePrices": "[\"0.205\", \"0.795\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -272,7 +271,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.46\", \"0.54\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -281,24 +280,35 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Natus Vincere\", \"G2\"]",
-    "outcomePrices": "[\"0.535\", \"0.465\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 822,
-  "politics": 225,
-  "crypto": 153,
-  "economy": 106,
-  "tech": 420,
-  "geopolitics": 218,
-  "culture": 83,
-  "(空)": 37
+  "sports": 831,
+  "politics": 224,
+  "crypto": 157,
+  "economy": 107,
+  "tech": 428,
+  "culture": 88,
+  "geopolitics": 212,
+  "(空)": 38
  },
  "tag_samples": [
   {
    "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Knockout Stage"
+   ]
+  },
+  {
+   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
    "tags": [
     "Esports",
     "counter strike 2",
@@ -320,17 +330,6 @@
    ]
   },
   {
-   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Knockout Stage"
-   ]
-  },
-  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Bitcoin",
@@ -339,15 +338,6 @@
     "Crypto Prices",
     "Crypto",
     "Earn 5%"
-   ]
-  },
-  {
-   "title": "Predict.fun FDV above ___ one day after launch?",
-   "tags": [
-    "Crypto",
-    "FDV",
-    "Pre-Market",
-    "Predict.fun"
    ]
   },
   {
@@ -362,14 +352,12 @@
    ]
   },
   {
-   "title": "Next French Presidential Election",
+   "title": "Predict.fun FDV above ___ one day after launch?",
    "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
-    "Politics",
-    "Global Elections"
+    "Crypto",
+    "FDV",
+    "Pre-Market",
+    "Predict.fun"
    ]
   },
   {
@@ -382,33 +370,44 @@
     "World Elections",
     "Earn 5%"
    ]
+  },
+  {
+   "title": "PGL Major Singapore 2026: Winner",
+   "tags": [
+    "CS2",
+    "Sports",
+    "Esports",
+    "counter strike 2",
+    "PGL Major Singapore 2026",
+    "props"
+   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-  "Presidential Election Winner 2028",
   "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+  "Presidential Election Winner 2028",
   "What price will Bitcoin hit in 2026?",
-  "Predict.fun FDV above ___ one day after launch?",
   "Fed Decision in January?",
-  "Next French Presidential Election",
+  "Predict.fun FDV above ___ one day after launch?",
   "Democratic Presidential Nominee 2028",
   "PGL Major Singapore 2026: Winner",
+  "Next French Presidential Election",
   "What price will Bitcoin hit December 7-13?",
   "What price will Bitcoin hit in December?",
   "Republican Presidential Nominee 2028",
-  "Israel x Iran ceasefire continues through...?",
   "Elon Musk # tweets December 10 - December 12, 2026?",
   "Iran full airspace closure by...?",
+  "Israel x Iran ceasefire continues through...?",
+  "Melbourne Victory FC vs. Newcastle United Jets FC",
+  "Melbourne Victory FC vs. Newcastle United Jets FC - More Markets",
   "Government shutdown by...?",
   "Bitcoin above ___ on December 12?",
+  "UEFA Europa League: League Phase Winner",
   "Highest grossing movie in 2026?",
+  "Will Satoshi move any Bitcoin by...?",
   "Will the Iranian regime fall before 2027?",
   "Will the US confirm that aliens exist by...?",
-  "Which AI companies default before 2028?",
-  "Elon Musk # tweets December 8 - December 15, 2026?",
-  "Russia x Ukraine Ceasefire by...?",
-  "Will Satoshi move any Bitcoin by...?",
-  "Melbourne Victory FC vs. Newcastle United Jets FC"
+  "Elon Musk # tweets December 8 - December 15, 2026?"
  ]
 }
