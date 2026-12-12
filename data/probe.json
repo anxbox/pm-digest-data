@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-11T22:58:49.733682+00:00",
+ "ts": "2026-12-12T00:02:40.359436+00:00",
  "pages_fetched": 21,
- "events_total": 2086,
- "sub_markets_total": 42158,
- "single_game_events": 713,
+ "events_total": 2100,
+ "sub_markets_total": 42532,
+ "single_game_events": 707,
  "event_keys": [
   "active",
   "archived",
@@ -166,18 +166,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "2273796.18079",
-  "volume": "4189515.3051340003",
+  "liquidity": "2357374.19731",
+  "volume": "4193919.795134",
   "openInterest": "2043898.2532559996",
   "createdAt": "2026-12-11T13:59:12.153626Z",
-  "updatedAt": "2026-12-11T22:54:03.82812Z",
-  "competitive": "0.8031967229573703",
-  "volume24hr": "4189515.305133999",
-  "volume1wk": "4189515.305133999",
-  "volume1mo": "4189515.305133999",
-  "volume1yr": "4189515.305133999",
+  "updatedAt": "2026-12-11T23:58:02.302125Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "4193919.7951339995",
+  "volume1wk": "4193919.7951339995",
+  "volume1mo": "4193919.7951339995",
+  "volume1yr": "4193919.7951339995",
   "enableOrderBook": "True",
-  "liquidityClob": "2273796.18079",
+  "liquidityClob": "2357374.19731",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 20>",
@@ -197,18 +197,18 @@
   "slug": "dota2-navi-konca-2026-12-11-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-12T00:30:00Z",
-  "liquidity": "620165.21931",
+  "liquidity": "637834.25831",
   "startDate": "2026-12-11T13:59:20Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Lower Bracket Quarterfinal 1 match between Natus Vincere and DO KONCA in the DreamLeague Playoffs, initially scheduled for Dece",
   "outcomes": "[\"Natus Vincere\", \"DO KONCA\"]",
   "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "1735862.4842229998",
+  "volume": "1736062.4842229995",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-11T13:59:12.427226Z",
-  "updatedAt": "2026-12-11T22:51:50.59264Z",
+  "updatedAt": "2026-12-11T23:53:50.144181Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -219,15 +219,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1735862.4842229998",
-  "liquidityNum": "620165.21931",
+  "volumeNum": "1736062.4842229995",
+  "liquidityNum": "637834.25831",
   "endDateIso": "2026-12-12",
   "startDateIso": "2026-12-11",
   "hasReviewedDates": "True",
-  "volume24hr": "1735862.4842229984",
-  "volume1wk": "1735862.4842229984",
-  "volume1mo": "1735862.4842229984",
-  "volume1yr": "1735862.4842229984",
+  "volume24hr": "1736062.4842229995",
+  "volume1wk": "1736062.4842229995",
+  "volume1mo": "1736062.4842229995",
+  "volume1yr": "1736062.4842229995",
   "gameStartTime": "2026-12-11 18:30:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"806510320716939587452382037684217359736246321979790066990701343467536121856\", \"806510320716939587452382037684217359736246321979790066990701343467536121857\"]"
@@ -285,14 +285,14 @@
   ]
  },
  "category_distribution": {
-  "sports": 720,
-  "economy": 105,
-  "politics": 241,
-  "crypto": 178,
+  "sports": 732,
+  "economy": 108,
+  "crypto": 175,
+  "politics": 250,
   "tech": 449,
-  "geopolitics": 235,
-  "culture": 90,
-  "(空)": 68
+  "geopolitics": 239,
+  "culture": 95,
+  "(空)": 52
  },
  "tag_samples": [
   {
@@ -336,17 +336,6 @@
    ]
   },
   {
-   "title": "Russia x Ukraine ceasefire agreement by...?",
-   "tags": [
-    "Politics",
-    "Russia",
-    "Ukraine Peace Deal",
-    "Geopolitics",
-    "putin",
-    "zelensky"
-   ]
-  },
-  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Bitcoin",
@@ -369,6 +358,15 @@
    ]
   },
   {
+   "title": "Predict.fun FDV above ___ one day after launch?",
+   "tags": [
+    "Crypto",
+    "FDV",
+    "Pre-Market",
+    "Predict.fun"
+   ]
+  },
+  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -385,26 +383,26 @@
   "Spurs vs. Celtics",
   "Zuffa Boxing Special Event: Fury vs. Joshua (Heavyweight, Main)",
   "Fed Decision in January?",
-  "Russia x Ukraine ceasefire agreement by...?",
   "What price will Bitcoin hit in 2026?",
   "Presidential Election Winner 2028",
-  "Next French Presidential Election",
   "Predict.fun FDV above ___ one day after launch?",
-  "Udinese Calcio vs. Frosinone Calcio",
+  "Next French Presidential Election",
   "PGL Major Singapore 2026: Winner",
   "Highest grossing movie in 2026?",
-  "What price will Bitcoin hit in December?",
   "What price will Bitcoin hit on December 11?",
   "NBA: 2027 Champion",
   "Democratic Presidential Nominee 2028",
+  "What price will Bitcoin hit in December?",
   "What price will Bitcoin hit December 7-13?",
-  "UEFA Champions League: 2027 Champion",
   "Next Gen ATP Finals, Group A: Darwin Blanch vs Joel Schwaerzler",
   "Republican Presidential Nominee 2028",
-  "Elche CF vs. Sevilla FC - More Markets",
+  "Flames vs. Flyers",
+  "Rangers vs. Red Wings",
+  "Islanders vs. Hurricanes",
   "Israel x Iran ceasefire continues through...?",
   "Which AI companies default before 2028?",
   "Government shutdown by...?",
-  "Rio de Janeiro: Leonardo Storck vs Lorenzo Joaquin Rodriguez"
+  "UEFA Champions League: 2027 Champion",
+  "Iran full airspace closure by...?"
  ]
 }
