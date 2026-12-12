@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T19:54:49.179377+00:00",
+ "ts": "2026-12-12T20:54:52.731419+00:00",
  "pages_fetched": 21,
- "events_total": 2023,
- "sub_markets_total": 43445,
- "single_game_events": 865,
+ "events_total": 2079,
+ "sub_markets_total": 44149,
+ "single_game_events": 867,
  "event_keys": [
   "active",
   "archived",
@@ -68,13 +68,14 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
   "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -100,9 +101,6 @@
   "id",
   "image",
   "lastTradePrice",
-  "liquidity",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
@@ -168,18 +166,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "612810.89642",
-  "volume": "4366059.059615003",
-  "openInterest": "2088353.4233410002",
+  "liquidity": "11900.22747",
+  "volume": "4390351.999615002",
+  "openInterest": "46862.468358",
   "createdAt": "2026-12-10T22:39:12.347557Z",
-  "updatedAt": "2026-12-12T19:50:04.40873Z",
-  "competitive": "0.8028773518535728",
-  "volume24hr": "4363930.059605002",
-  "volume1wk": "4366059.059615003",
-  "volume1mo": "4366059.059615003",
-  "volume1yr": "4366059.059615003",
+  "updatedAt": "2026-12-12T20:52:05.510819Z",
+  "competitive": "0.8031967229573703",
+  "volume24hr": "4387056.969605003",
+  "volume1wk": "4390351.999615002",
+  "volume1mo": "4390351.999615002",
+  "volume1yr": "4390351.999615002",
   "enableOrderBook": "True",
-  "liquidityClob": "612810.89642",
+  "liquidityClob": "11900.22747",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 21>",
@@ -199,18 +197,18 @@
   "slug": "dota2-ty-liquid-2026-12-12-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-12T21:10:00Z",
-  "liquidity": "610659.02502",
   "startDate": "2026-12-10T22:39:23Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Upper Bracket Final match between Team Yandex and Team Liquid in the DreamLeague Playoffs, initially scheduled for December 12,",
   "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-  "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-  "volume": "1911971.8045860014",
+  "outcomePrices": "[\"1\", \"0\"]",
+  "volume": "1934234.5245860011",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-12-10T22:39:12.591306Z",
-  "updatedAt": "2026-12-12T19:49:51.80374Z",
+  "updatedAt": "2026-12-12T20:52:04.339801Z",
+  "closedTime": "2026-12-12 20:36:38.700478+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -221,40 +219,31 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1911971.8045860014",
-  "liquidityNum": "610659.02502",
+  "volumeNum": "1934234.5245860012",
   "endDateIso": "2026-12-12",
   "startDateIso": "2026-12-10",
   "hasReviewedDates": "True",
-  "volume24hr": "1911971.8045860014",
-  "volume1wk": "1911971.8045860014",
-  "volume1mo": "1911971.8045860014",
-  "volume1yr": "1911971.8045860014",
+  "volume24hr": "1934234.5245860005",
+  "volume1wk": "1934234.5245860005",
+  "volume1mo": "1934234.5245860005",
+  "volume1yr": "1934234.5245860005",
   "gameStartTime": "2026-12-12 15:10:00+00",
   "secondsDelay": "1",
-  "clobTokenIds": "[\"475006870790837469388590212152361114594025502850253450997040855643758526464\", \"475006870790837469388590212152361114594025502850253450997040855643758526465\"]"
+  "clobTokenIds": "[\"475006870790837469388590212152361114594025502850253450997040855643758526464\", \"475006870790837469388590212152361114594025502850253450997040855643758526465\"]",
+  "positionIds": "<list 2>"
  },
  "multi_option_event": {
   "title": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
   "slug": "dota2-ty-liquid-2026-12-12",
-  "n_sub": 15,
+  "n_sub": 14,
   "sub_markets": [
-   {
-    "question": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
-    "groupItemTitle": "Game 1 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
    {
     "question": "Total Kills Over/Under 55.5 in Game 1?",
     "groupItemTitle": "Total Kills Over/Under 55.5 in Game 1?",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.9955\", \"0.0045\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -281,24 +270,42 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.245\", \"0.755\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 70.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 70.5 in Game 1?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 855,
-  "tech": 434,
-  "economy": 82,
-  "politics": 213,
-  "crypto": 138,
-  "geopolitics": 196,
+  "sports": 859,
+  "politics": 227,
+  "tech": 448,
+  "economy": 92,
+  "crypto": 142,
+  "geopolitics": 206,
   "culture": 83,
   "(空)": 22
  },
  "tag_samples": [
   {
    "title": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
+   "title": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
    "tags": [
     "Esports",
     "Dota 2",
@@ -317,31 +324,14 @@
    ]
   },
   {
-   "title": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
+   "title": "Presidential Election Winner 2028",
    "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
-   "title": "Manchester City FC vs. Chelsea FC - More Markets",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "Premier League",
-    "EPL"
-   ]
-  },
-  {
-   "title": "Málaga CF vs. FC Barcelona - More Markets",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "La Liga"
+    "President",
+    "United States",
+    "US Election",
+    "Elections",
+    "Politics",
+    "World Elections"
    ]
   },
   {
@@ -371,32 +361,41 @@
     "Sports",
     "Games"
    ]
+  },
+  {
+   "title": "BV Borussia 09 Dortmund vs. FC Augsburg",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "Bundesliga"
+   ]
   }
  ],
  "top_titles": [
   "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
-  "Manchester City FC vs. Chelsea FC",
   "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
-  "Manchester City FC vs. Chelsea FC - More Markets",
-  "Málaga CF vs. FC Barcelona - More Markets",
+  "Manchester City FC vs. Chelsea FC",
+  "Presidential Election Winner 2028",
   "Málaga CF vs. FC Barcelona",
   "Next French Presidential Election",
   "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-  "Fed Decision in January?",
   "BV Borussia 09 Dortmund vs. FC Augsburg",
-  "Presidential Election Winner 2028",
-  "What price will Bitcoin hit in 2026?",
+  "Fed Decision in January?",
   "PGL Major Singapore 2026: Winner",
+  "What price will Bitcoin hit in 2026?",
   "Predict.fun FDV above ___ one day after launch?",
   "Iran full airspace closure by...?",
+  "Navy vs. Army",
   "Republican Presidential Nominee 2028",
-  "Democratic Presidential Nominee 2028",
-  "What price will Bitcoin hit December 7-13?",
-  "Borussia Mönchengladbach vs. Eintracht Frankfurt",
-  "Fulham FC vs. Brentford FC",
-  "Counter-Strike: Betclic Apogee Esports vs ex-RUSTEC (BO3) - CCT Europe Playoffs",
-  "Government shutdown by...?",
   "Next Gen ATP Finals, Final Stage: Martin Landaluce vs Rei Sakamoto",
+  "Real Betis Balompié vs. Real Racing Club - More Markets",
+  "Borussia Mönchengladbach vs. Eintracht Frankfurt",
+  "What price will Bitcoin hit December 7-13?",
+  "Democratic Presidential Nominee 2028",
+  "Jets vs. Wild",
+  "Fulham FC vs. Brentford FC",
+  "Como 1907 vs. Bologna FC 1909 - More Markets",
   "Bucks vs. Grizzlies",
   "St. Bonaventure Bonnies vs. Temple Owls"
  ]
