@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T06:45:42.773558+00:00",
+ "ts": "2026-12-12T08:41:50.306495+00:00",
  "pages_fetched": 21,
- "events_total": 2091,
- "sub_markets_total": 45452,
- "single_game_events": 790,
+ "events_total": 2034,
+ "sub_markets_total": 45081,
+ "single_game_events": 782,
  "event_keys": [
   "active",
   "archived",
@@ -170,22 +170,22 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "51630199.97741",
-  "volume": "755559674.856178",
-  "openInterest": "41500140.63511999",
+  "liquidity": "51798974.9153",
+  "volume": "755636649.773851",
+  "openInterest": "41741152.29022098",
   "sortBy": "price",
   "createdAt": "2025-07-08T19:05:57.129881Z",
-  "updatedAt": "2026-12-12T06:40:03.303103Z",
+  "updatedAt": "2026-12-12T08:38:02.791709Z",
   "competitive": "0.9057919735508744",
-  "volume24hr": "1497066.521187",
-  "volume1wk": "5650236.960743",
-  "volume1mo": "14896301.432982",
-  "volume1yr": "540391615.561159",
+  "volume24hr": "1564628.325127",
+  "volume1wk": "5713420.132407",
+  "volume1mo": "14653917.83976",
+  "volume1yr": "540301869.769507",
   "enableOrderBook": "True",
-  "liquidityClob": "51630199.97741",
+  "liquidityClob": "51798974.9153",
   "negRisk": "True",
   "negRiskMarketID": "0xb9aa4595bbe8ca1ecceeb16d24fb5df6d27d4e2116787ad874ff31f682bdb400",
-  "commentCount": "1117",
+  "commentCount": "1119",
   "markets": "<list 128>",
   "tags": "<list 11>",
   "cyom": "False",
@@ -201,7 +201,7 @@
   "slug": "will-jd-vance-win-the-2028-us-presidential-election",
   "resolutionSource": "",
   "endDate": "2028-11-08T04:59:00Z",
-  "liquidity": "915466.20792",
+  "liquidity": "932348.95961",
   "startDate": "2025-07-11T19:05:46.369Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jd-vance-win-the-2028-us-presidential-election-P-zEgXjCWbdY.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-jd-vance-win-the-2028-us-presidential-election-P-zEgXjCWbdY.png",
@@ -212,7 +212,7 @@
   "active": "True",
   "closed": "False",
   "createdAt": "2025-07-08T19:05:57.953786Z",
-  "updatedAt": "2026-12-12T06:39:51.381063Z",
+  "updatedAt": "2026-12-12T08:37:51.393226Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0x91430CaD2d3975766499717fA0D66A78D814E5c5",
@@ -226,14 +226,14 @@
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
   "volumeNum": "20154596.251957",
-  "liquidityNum": "915466.20792",
+  "liquidityNum": "932348.95961",
   "endDateIso": "2028-11-08",
   "startDateIso": "2025-07-11",
   "hasReviewedDates": "True",
-  "volume24hr": "3486.7944780000003",
-  "volume1wk": "179520.44153",
-  "volume1mo": "1289734.7355380002",
-  "volume1yr": "17239890.807716005",
+  "volume24hr": "2565.374589",
+  "volume1wk": "179513.42153",
+  "volume1mo": "1065136.6809780002",
+  "volume1yr": "17239890.80771601",
   "clobTokenIds": "[\"16040015440196279900485035793550429453516625694844857319147506590755961451627\", \"94476829201604408463453426454480212459887267917122244941405244686637914508323"
  },
  "multi_option_event": {
@@ -283,20 +283,20 @@
     "groupItemThreshold": "4",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.035\", \"0.965\"]",
+    "outcomePrices": "[\"0.0335\", \"0.9665\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "politics": 234,
-  "crypto": 164,
-  "economy": 108,
-  "tech": 445,
-  "sports": 786,
-  "geopolitics": 224,
-  "culture": 88,
-  "(空)": 42
+  "politics": 229,
+  "crypto": 157,
+  "sports": 770,
+  "economy": 105,
+  "tech": 431,
+  "culture": 87,
+  "geopolitics": 218,
+  "(空)": 37
  },
  "tag_samples": [
   {
@@ -311,6 +311,15 @@
    ]
   },
   {
+   "title": "Predict.fun FDV above ___ one day after launch?",
+   "tags": [
+    "Crypto",
+    "FDV",
+    "Pre-Market",
+    "Predict.fun"
+   ]
+  },
+  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Bitcoin",
@@ -322,12 +331,14 @@
    ]
   },
   {
-   "title": "Predict.fun FDV above ___ one day after launch?",
+   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
    "tags": [
-    "Crypto",
-    "FDV",
-    "Pre-Market",
-    "Predict.fun"
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports",
+    "PGL Major Singapore 2026",
+    "Knockout Stage"
    ]
   },
   {
@@ -364,51 +375,42 @@
    ]
   },
   {
-   "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+   "title": "PGL Major Singapore 2026: Winner",
    "tags": [
+    "CS2",
+    "Sports",
     "Esports",
     "counter strike 2",
-    "Games",
-    "Sports",
     "PGL Major Singapore 2026",
-    "Knockout Stage"
-   ]
-  },
-  {
-   "title": "Kings vs. Sharks",
-   "tags": [
-    "Sports",
-    "NHL",
-    "Games",
-    "Hockey"
+    "props"
    ]
   }
  ],
  "top_titles": [
   "Presidential Election Winner 2028",
-  "What price will Bitcoin hit in 2026?",
   "Predict.fun FDV above ___ one day after launch?",
+  "What price will Bitcoin hit in 2026?",
+  "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
   "Fed Decision in January?",
   "Next French Presidential Election",
   "Democratic Presidential Nominee 2028",
-  "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
-  "Kings vs. Sharks",
   "PGL Major Singapore 2026: Winner",
+  "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
   "What price will Bitcoin hit December 7-13?",
-  "NBA: 2027 Champion",
   "What price will Bitcoin hit in December?",
   "Republican Presidential Nominee 2028",
+  "Elon Musk # tweets December 10 - December 12, 2026?",
   "Israel x Iran ceasefire continues through...?",
   "Iran full airspace closure by...?",
   "Government shutdown by...?",
-  "Elon Musk # tweets December 10 - December 12, 2026?",
-  "Highest grossing movie in 2026?",
+  "Central Coast Mariners FC vs. Brisbane Roar FC",
   "Bitcoin above ___ on December 12?",
-  "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
+  "Highest grossing movie in 2026?",
   "Which AI companies default before 2028?",
   "Will the Iranian regime fall before 2027?",
-  "UEFA Champions League: 2027 Champion",
+  "Gamba Ōsaka vs. Tōkyō Verdy",
   "Will the US confirm that aliens exist by...?",
-  "Auckland FC vs. Sydney FC - More Markets"
+  "Gamba Ōsaka vs. Tōkyō Verdy - More Markets",
+  "UEFA Champions League: 2027 Champion"
  ]
 }
