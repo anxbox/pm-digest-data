@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T21:59:55.688632+00:00",
+ "ts": "2026-12-12T23:02:00.764706+00:00",
  "pages_fetched": 21,
- "events_total": 2098,
- "sub_markets_total": 44771,
- "single_game_events": 817,
+ "events_total": 2096,
+ "sub_markets_total": 44447,
+ "single_game_events": 764,
  "event_keys": [
   "active",
   "archived",
@@ -68,12 +68,13 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -99,9 +100,6 @@
   "id",
   "image",
   "lastTradePrice",
-  "liquidity",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
@@ -166,18 +164,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "3427315.51653",
-  "volume": "3047891.161916001",
-  "openInterest": "1739338.257539",
+  "liquidity": "186365.40929",
+  "volume": "3061519.5819160016",
+  "openInterest": "45076.290871",
   "createdAt": "2026-12-12T14:59:12.644094Z",
-  "updatedAt": "2026-12-12T21:54:04.350006Z",
-  "competitive": "0.8003199679231757",
-  "volume24hr": "3047891.161916001",
-  "volume1wk": "3047891.161916001",
-  "volume1mo": "3047891.161916001",
-  "volume1yr": "3047891.161916001",
+  "updatedAt": "2026-12-12T22:58:02.118896Z",
+  "competitive": "0.8031967229573703",
+  "volume24hr": "3061519.5819159998",
+  "volume1wk": "3061519.5819159998",
+  "volume1mo": "3061519.5819159998",
+  "volume1yr": "3061519.5819159998",
   "enableOrderBook": "True",
-  "liquidityClob": "3427315.51653",
+  "liquidityClob": "186365.40929",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 19>",
@@ -197,18 +195,18 @@
   "slug": "dota2-konca-1win-2026-12-12-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-13T00:20:00Z",
-  "liquidity": "982167.50468",
   "startDate": "2026-12-12T14:59:22Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Lower Bracket Semifinal match between DO KONCA and 1win in the DreamLeague Playoffs, initially scheduled for December 12, 2026 ",
   "outcomes": "[\"DO KONCA\", \"1win\"]",
-  "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-  "volume": "1601851.8320550002",
+  "outcomePrices": "[\"0\", \"1\"]",
+  "volume": "1601884.0520550015",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-12-12T14:59:12.928307Z",
-  "updatedAt": "2026-12-12T21:53:52.685955Z",
+  "updatedAt": "2026-12-12T22:52:03.568482Z",
+  "closedTime": "2026-12-12 22:23:57.044527+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -219,60 +217,24 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1601851.8320550001",
-  "liquidityNum": "982167.50468",
+  "volumeNum": "1601884.0520550015",
   "endDateIso": "2026-12-13",
   "startDateIso": "2026-12-12",
   "hasReviewedDates": "True",
-  "volume24hr": "1601851.8320550001",
-  "volume1wk": "1601851.8320550001",
-  "volume1mo": "1601851.8320550001",
-  "volume1yr": "1601851.8320550001",
+  "volume24hr": "1601884.052055",
+  "volume1wk": "1601884.052055",
+  "volume1mo": "1601884.052055",
+  "volume1yr": "1601884.052055",
   "gameStartTime": "2026-12-12 18:20:00+00",
   "secondsDelay": "1",
-  "clobTokenIds": "[\"474892146613376141106686881677455941108946799645445637454236405114813284352\", \"474892146613376141106686881677455941108946799645445637454236405114813284353\"]"
+  "clobTokenIds": "[\"474892146613376141106686881677455941108946799645445637454236405114813284352\", \"474892146613376141106686881677455941108946799645445637454236405114813284353\"]",
+  "positionIds": "<list 2>"
  },
  "multi_option_event": {
   "title": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
   "slug": "dota2-konca-1win-2026-12-12",
-  "n_sub": 19,
+  "n_sub": 14,
   "sub_markets": [
-   {
-    "question": "Dota 2: DO KONCA vs 1win - Game 1 Winner",
-    "groupItemTitle": "Game 1 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"DO KONCA\", \"1win\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Dota 2: DO KONCA vs 1win - Game 2 Winner",
-    "groupItemTitle": "Game 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"DO KONCA\", \"1win\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
-    "groupItemTitle": "Match Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"DO KONCA\", \"1win\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Games Total: O/U 2.5",
-    "groupItemTitle": "O/U 2.5 Games",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
    {
     "question": "Game Handicap: 1W (-1.5) vs DO KONCA (+1.5)",
     "groupItemTitle": "Game Handicap: 1W (-1.5) vs DO KONCA (+1.5)",
@@ -281,18 +243,54 @@
     "outcomes": "[\"1win\", \"DO KONCA\"]",
     "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 55.5 in Game 2?",
+    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 2?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 55.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 55.5 in Game 1?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 50.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 50.5 in Game 1?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Total Kills Over/Under 60.5 in Game 1?",
+    "groupItemTitle": "Total Kills Over/Under 60.5 in Game 1?",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 830,
-  "politics": 241,
-  "tech": 452,
-  "economy": 96,
-  "crypto": 157,
-  "geopolitics": 211,
-  "culture": 88,
-  "(空)": 23
+  "sports": 790,
+  "politics": 248,
+  "tech": 462,
+  "economy": 102,
+  "crypto": 153,
+  "geopolitics": 225,
+  "culture": 89,
+  "(空)": 27
  },
  "tag_samples": [
   {
@@ -326,12 +324,20 @@
    ]
   },
   {
-   "title": "Málaga CF vs. FC Barcelona",
+   "title": "Navy vs. Army",
    "tags": [
     "Sports",
+    "CFB",
+    "Games"
+   ]
+  },
+  {
+   "title": "Bucks vs. Grizzlies",
+   "tags": [
+    "Sports",
+    "NBA",
     "Games",
-    "Soccer",
-    "La Liga"
+    "Basketball"
    ]
   },
   {
@@ -340,15 +346,6 @@
     "Tennis",
     "Sports",
     "Games"
-   ]
-  },
-  {
-   "title": "Como 1907 vs. Bologna FC 1909 - More Markets",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "sea"
    ]
   },
   {
@@ -378,27 +375,27 @@
   "Dota 2: DO KONCA vs 1win (BO3) - DreamLeague Playoffs",
   "Manchester City FC vs. Chelsea FC",
   "Presidential Election Winner 2028",
-  "Málaga CF vs. FC Barcelona",
+  "Navy vs. Army",
+  "Bucks vs. Grizzlies",
   "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-  "Como 1907 vs. Bologna FC 1909 - More Markets",
   "Next French Presidential Election",
   "Fed Decision in January?",
-  "Navy vs. Army",
-  "BV Borussia 09 Dortmund vs. FC Augsburg",
-  "Real Betis Balompié vs. Real Racing Club - More Markets",
   "Predict.fun FDV above ___ one day after launch?",
-  "Bucks vs. Grizzlies",
-  "Como 1907 vs. Bologna FC 1909",
-  "What price will Bitcoin hit in 2026?",
   "PGL Major Singapore 2026: Winner",
+  "What price will Bitcoin hit in 2026?",
+  "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
   "Warriors vs. Cavaliers",
-  "Real Betis Balompié vs. Real Racing Club",
-  "Iran full airspace closure by...?",
-  "Borussia Mönchengladbach vs. Eintracht Frankfurt",
   "Jets vs. Wild",
-  "Republican Presidential Nominee 2028",
+  "Iran full airspace closure by...?",
+  "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
   "What price will Bitcoin hit December 7-13?",
   "Democratic Presidential Nominee 2028",
-  "St. Bonaventure Bonnies vs. Temple Owls"
+  "St. Bonaventure Bonnies vs. Temple Owls",
+  "Magic vs. 76ers",
+  "La Paz: Lucas Da Silva vs Luciano Emanuel Ambrogi",
+  "Republican Presidential Nominee 2028",
+  "What price will Bitcoin hit on December 12?",
+  "Government shutdown by...?",
+  "Timberwolves vs. Suns"
  ]
 }
