@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T12:35:21.990780+00:00",
+ "ts": "2026-12-12T13:59:11.021157+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 46713,
- "single_game_events": 896,
+ "events_total": 2094,
+ "sub_markets_total": 47614,
+ "single_game_events": 928,
  "event_keys": [
   "active",
   "archived",
@@ -68,13 +68,12 @@
   "approved",
   "archived",
   "automaticallyActive",
-  "automaticallyResolved",
   "bestAsk",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
-  "closedTime",
   "comboStatus",
+  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -100,13 +99,15 @@
   "id",
   "image",
   "lastTradePrice",
+  "liquidity",
+  "liquidityClob",
+  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
   "negRiskOther",
   "new",
   "onchainEventId",
-  "oneDayPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -148,15 +149,15 @@
   "volumeNum"
  ],
  "sample_event": {
-  "id": "1539788",
-  "ticker": "cs2-g2-navi-2026-12-12",
-  "slug": "cs2-g2-navi-2026-12-12",
-  "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-  "description": "This market refers to the Counter-Strike Semifinal 1 match between G2 and Natus Vincere in the PGL Major Singapore Playoffs, initially scheduled for December 12",
+  "id": "1545332",
+  "ticker": "cs2-one6-furia-2026-12-12",
+  "slug": "cs2-one6-furia-2026-12-12",
+  "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+  "description": "This market refers to the Counter-Strike Semifinal 2 match between THE ONE and FURIA in the PGL Major Singapore Playoffs, initially scheduled for December 12, 2",
   "resolutionSource": "https://www.twitch.tv/PGL",
-  "startDate": "2026-12-10T14:45:23Z",
-  "creationDate": "2026-12-10T14:47:47.260852Z",
-  "endDate": "2026-12-12T15:00:00Z",
+  "startDate": "2026-12-11T16:25:24Z",
+  "creationDate": "2026-12-11T16:26:01.902407Z",
+  "endDate": "2026-12-12T18:10:00Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "active": "True",
@@ -165,21 +166,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "150616.36395",
-  "volume": "4462352.606140003",
-  "openInterest": "200459.54177200003",
-  "createdAt": "2026-12-10T14:45:14.288939Z",
-  "updatedAt": "2026-12-12T12:30:03.09363Z",
-  "competitive": "0.8003199679231757",
-  "volume24hr": "4457462.9728310015",
-  "volume1wk": "4462352.606140002",
-  "volume1mo": "4462352.606140002",
-  "volume1yr": "4462352.606140002",
+  "liquidity": "1414664.83996",
+  "volume": "6711728.055904999",
+  "openInterest": "5494127.208687001",
+  "createdAt": "2026-12-11T16:25:13.000605Z",
+  "updatedAt": "2026-12-12T13:54:50.726658Z",
+  "competitive": "0.8795848359574281",
+  "volume24hr": "6711728.055904999",
+  "volume1wk": "6711728.055904999",
+  "volume1mo": "6711728.055904999",
+  "volume1yr": "6711728.055904999",
   "enableOrderBook": "True",
-  "liquidityClob": "150616.36395",
+  "liquidityClob": "1414664.83996",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 22>",
+  "markets": "<list 19>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -190,24 +191,24 @@
   "eventDate": "2026-12-12"
  },
  "sample_market": {
-  "id": "7725398",
-  "question": "Counter-Strike: G2 vs Natus Vincere - Map 1 Winner",
-  "conditionId": "0x016ac3e2b58b9d4af59e86df06f6a1a02a000000000000000000000000000000",
-  "slug": "cs2-g2-navi-2026-12-12-game1",
+  "id": "7746719",
+  "question": "Counter-Strike: THE ONE vs FURIA - Map 1 Winner",
+  "conditionId": "0x0194a6a155507621d9caa65039a5462bf9000000000000000000000000000000",
+  "slug": "cs2-one6-furia-2026-12-12-game1",
   "resolutionSource": "https://hltv.org",
-  "endDate": "2026-12-12T15:00:00Z",
-  "startDate": "2026-12-10T14:45:24Z",
+  "endDate": "2026-12-12T18:10:00Z",
+  "liquidity": "821006.15007",
+  "startDate": "2026-12-11T16:25:25Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
-  "description": "This market refers to the Counter-Strike Semifinal 1 match between G2 and Natus Vincere in the PGL Major Singapore Playoffs, initially scheduled for December 12",
-  "outcomes": "[\"G2\", \"Natus Vincere\"]",
-  "outcomePrices": "[\"0\", \"1\"]",
-  "volume": "957470.3388660011",
+  "description": "This market refers to the Counter-Strike Semifinal 2 match between THE ONE and FURIA in the PGL Major Singapore Playoffs, initially scheduled for December 12, 2",
+  "outcomes": "[\"THE ONE\", \"FURIA\"]",
+  "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+  "volume": "1013282.74732499997",
   "active": "True",
-  "closed": "True",
-  "createdAt": "2026-12-10T14:45:14.531379Z",
-  "updatedAt": "2026-12-12T12:22:04.667754Z",
-  "closedTime": "2026-12-12 11:55:33.596378+00",
+  "closed": "False",
+  "createdAt": "2026-12-11T16:25:13.245596Z",
+  "updatedAt": "2026-12-12T13:53:52.057118Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -218,93 +219,82 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "957470.3388660011",
+  "volumeNum": "1013282.747325",
+  "liquidityNum": "821006.15007",
   "endDateIso": "2026-12-12",
-  "startDateIso": "2026-12-10",
+  "startDateIso": "2026-12-11",
   "hasReviewedDates": "True",
-  "volume24hr": "957470.3388660004",
-  "volume1wk": "957470.3388660004",
-  "volume1mo": "957470.3388660004",
-  "volume1yr": "957470.3388660004",
-  "gameStartTime": "2026-12-12 09:00:00+00",
+  "volume24hr": "1013282.7473250001",
+  "volume1wk": "1013282.747325",
+  "volume1mo": "1013282.747325",
+  "volume1yr": "1013282.747325",
+  "gameStartTime": "2026-12-12 12:10:00+00",
   "secondsDelay": "1",
-  "clobTokenIds": "[\"640950590054304898469103224750296099713329147536847773951230134353976623104\", \"640950590054304898469103224750296099713329147536847773951230134353976623105\"]",
-  "positionIds": "<list 2>"
+  "clobTokenIds": "[\"714956253600092628140972619254424144948481441289999256905684243004654616576\", \"714956253600092628140972619254424144948481441289999256905684243004654616577\"]"
  },
  "multi_option_event": {
-  "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-  "slug": "cs2-g2-navi-2026-12-12",
-  "n_sub": 9,
+  "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+  "slug": "cs2-one6-furia-2026-12-12",
+  "n_sub": 19,
   "sub_markets": [
    {
-    "question": "Map 2 Total Rounds: Over/Under 21.5",
-    "groupItemTitle": "Map 2 Total Rounds: Over/Under 21.5",
+    "question": "Counter-Strike: THE ONE vs FURIA - Map 1 Winner",
+    "groupItemTitle": "Map 1 Winner",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"THE ONE\", \"FURIA\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Counter-Strike: THE ONE vs FURIA - Map 2 Winner",
+    "groupItemTitle": "Map 2 Winner",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"THE ONE\", \"FURIA\"]",
+    "outcomePrices": "[\"0.165\", \"0.835\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+    "groupItemTitle": "Match Winner",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"THE ONE\", \"FURIA\"]",
+    "outcomePrices": "[\"0.0605\", \"0.9395\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Games Total: O/U 2.5",
+    "groupItemTitle": "O/U 2.5 Games",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "outcomePrices": "[\"0.17\", \"0.83\"]",
     "closed": "False"
    },
    {
-    "question": "Map 2 Rounds Handicap: Natus Vincere (-3.5) vs G2 (+3.5)",
-    "groupItemTitle": "Map 2 Rounds Handicap: Natus Vincere (-3.5) vs G2 (+3.5)",
+    "question": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
+    "groupItemTitle": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"G2\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Map 1 Rounds Handicap: Natus Vincere (-6.5) vs G2 (+6.5)",
-    "groupItemTitle": "Map 1 Rounds Handicap: Natus Vincere (-6.5) vs G2 (+6.5)",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"G2\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Map 1 Total Rounds: Over/Under 27.5",
-    "groupItemTitle": "Map 1 Total Rounds: Over/Under 27.5",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Map 2 Rounds Handicap: Natus Vincere (-6.5) vs G2 (+6.5)",
-    "groupItemTitle": "Map 2 Rounds Handicap: Natus Vincere (-6.5) vs G2 (+6.5)",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"G2\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "outcomes": "[\"FURIA\", \"THE ONE\"]",
+    "outcomePrices": "[\"0.835\", \"0.165\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 865,
-  "politics": 219,
-  "crypto": 148,
-  "economy": 103,
-  "tech": 436,
+  "sports": 885,
+  "politics": 209,
+  "crypto": 147,
+  "economy": 98,
+  "tech": 430,
+  "geopolitics": 205,
   "culture": 84,
-  "geopolitics": 207,
-  "(空)": 38
+  "(空)": 36
  },
  "tag_samples": [
-  {
-   "title": "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Knockout Stage"
-   ]
-  },
   {
    "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
    "tags": [
@@ -317,6 +307,15 @@
    ]
   },
   {
+   "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
    "title": "Presidential Election Winner 2028",
    "tags": [
     "President",
@@ -325,15 +324,6 @@
     "Elections",
     "Politics",
     "World Elections"
-   ]
-  },
-  {
-   "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
    ]
   },
   {
@@ -359,6 +349,28 @@
    ]
   },
   {
+   "title": "Next French Presidential Election",
+   "tags": [
+    "French Election",
+    "Main Election",
+    "France",
+    "World",
+    "Politics",
+    "Global Elections"
+   ]
+  },
+  {
+   "title": "PGL Major Singapore 2026: Winner",
+   "tags": [
+    "CS2",
+    "Sports",
+    "Esports",
+    "counter strike 2",
+    "PGL Major Singapore 2026",
+    "props"
+   ]
+  },
+  {
    "title": "Democratic Presidential Nominee 2028",
    "tags": [
     "United States",
@@ -368,42 +380,33 @@
     "World Elections",
     "Earn 5%"
    ]
-  },
-  {
-   "title": "Predict.fun FDV above ___ one day after launch?",
-   "tags": [
-    "Crypto",
-    "FDV",
-    "Pre-Market",
-    "Predict.fun"
-   ]
   }
  ],
  "top_titles": [
-  "Counter-Strike: G2 vs Natus Vincere (BO3) - PGL Major Singapore Playoffs",
   "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
-  "Presidential Election Winner 2028",
   "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+  "Presidential Election Winner 2028",
   "What price will Bitcoin hit in 2026?",
   "Fed Decision in January?",
+  "Next French Presidential Election",
+  "PGL Major Singapore 2026: Winner",
   "Democratic Presidential Nominee 2028",
   "Predict.fun FDV above ___ one day after launch?",
-  "PGL Major Singapore 2026: Winner",
-  "Next French Presidential Election",
   "What price will Bitcoin hit December 7-13?",
-  "Melbourne Victory FC vs. Newcastle United Jets FC",
-  "What price will Bitcoin hit in December?",
-  "Elon Musk # tweets December 10 - December 12, 2026?",
+  "Copenhagen: Daniel Rincon vs Johannus Monday",
   "Iran full airspace closure by...?",
+  "Elon Musk # tweets December 10 - December 12, 2026?",
   "Government shutdown by...?",
   "Israel x Iran ceasefire continues through...?",
-  "Melbourne Victory FC vs. Newcastle United Jets FC - More Markets",
-  "Republican Presidential Nominee 2028",
-  "Monastir 3: Karim Bennani vs Roberto Carballes Baena",
   "Bitcoin above ___ on December 12?",
-  "Trnava 2: Ivan Ivanov vs Milos Karol",
-  "Highest grossing movie in 2026?",
+  "What price will Bitcoin hit in December?",
+  "Republican Presidential Nominee 2028",
+  "Hertha BSC vs. SV Darmstadt 98",
+  "Russia x Ukraine Ceasefire by...?",
+  "Trnava 2: Max Wiskandt vs Lui Maxted",
   "Will Satoshi move any Bitcoin by...?",
-  "Erzurumspor FK vs. Kasımpaşa SK"
+  "Will the Iranian regime fall before 2027?",
+  "Elon Musk # tweets December 8 - December 15, 2026?",
+  "Highest grossing movie in 2026?"
  ]
 }
