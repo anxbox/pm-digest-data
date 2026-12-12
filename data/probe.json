@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-12T15:03:07.716907+00:00",
+ "ts": "2026-12-12T16:29:38.492405+00:00",
  "pages_fetched": 21,
  "events_total": 2100,
- "sub_markets_total": 48053,
- "single_game_events": 963,
+ "sub_markets_total": 47657,
+ "single_game_events": 965,
  "event_keys": [
   "active",
   "archived",
@@ -164,18 +164,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "4024763.85958",
-  "volume": "7382610.008192999",
-  "openInterest": "5031339.734813",
+  "liquidity": "4962.71842",
+  "volume": "7422715.938192999",
+  "openInterest": "164725.740572",
   "createdAt": "2026-12-11T16:25:13.000605Z",
-  "updatedAt": "2026-12-12T15:00:07.643823Z",
-  "competitive": "1",
-  "volume24hr": "7382610.008192999",
-  "volume1wk": "7382610.008192999",
-  "volume1mo": "7382610.008192999",
-  "volume1yr": "7382610.008192999",
+  "updatedAt": "2026-12-12T16:28:06.648623Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "7422715.938192998",
+  "volume1wk": "7422715.938192999",
+  "volume1mo": "7422715.938192999",
+  "volume1yr": "7422715.938192999",
   "enableOrderBook": "True",
-  "liquidityClob": "4024763.85958",
+  "liquidityClob": "4962.71842",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 20>",
@@ -205,7 +205,7 @@
   "active": "True",
   "closed": "True",
   "createdAt": "2026-12-11T16:25:13.245596Z",
-  "updatedAt": "2026-12-12T14:52:04.912603Z",
+  "updatedAt": "2026-12-12T16:22:06.065955Z",
   "closedTime": "2026-12-12 14:15:36.307914+00",
   "new": "False",
   "featured": "False",
@@ -221,36 +221,45 @@
   "endDateIso": "2026-12-12",
   "startDateIso": "2026-12-11",
   "hasReviewedDates": "True",
-  "volume24hr": "1027554.4473250001",
-  "volume1wk": "1027554.4473250002",
-  "volume1mo": "1027554.4473250002",
-  "volume1yr": "1027554.4473250002",
+  "volume24hr": "1027554.447325",
+  "volume1wk": "1027554.447325",
+  "volume1mo": "1027554.447325",
+  "volume1yr": "1027554.447325",
   "gameStartTime": "2026-12-12 12:10:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"714956253600092628140972619254424144948481441289999256905684243004654616576\", \"714956253600092628140972619254424144948481441289999256905684243004654616577\"]",
   "positionIds": "<list 2>"
  },
  "multi_option_event": {
-  "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
-  "slug": "cs2-one6-furia-2026-12-12",
+  "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+  "slug": "dota2-1win-ts8-2026-12-12",
   "n_sub": 16,
   "sub_markets": [
    {
-    "question": "Counter-Strike: THE ONE vs FURIA - Map 2 Winner",
-    "groupItemTitle": "Map 2 Winner",
+    "question": "Dota 2: 1win vs Team Spirit - Game 1 Winner",
+    "groupItemTitle": "Game 1 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"THE ONE\", \"FURIA\"]",
+    "outcomes": "[\"1win\", \"Team Spirit\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
-    "question": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+    "question": "Dota 2: 1win vs Team Spirit - Game 2 Winner",
+    "groupItemTitle": "Game 2 Winner",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"1win\", \"Team Spirit\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
     "groupItemTitle": "Match Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
-    "outcomes": "[\"THE ONE\", \"FURIA\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "outcomes": "[\"1win\", \"Team Spirit\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -259,38 +268,29 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Game Handicap: TS (-1.5) vs 1win (+1.5)",
+    "groupItemTitle": "Game Handicap: TS (-1.5) vs 1win (+1.5)",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Team Spirit\", \"1win\"]",
     "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
-    "groupItemTitle": "Map Handicap: FURIA (-1.5) vs THE ONE (+1.5)",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"FURIA\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Map 1 Rounds Handicap: FURIA (-3.5) vs THE ONE (+3.5)",
-    "groupItemTitle": "Map 1 Rounds Handicap: FURIA (-3.5) vs THE ONE (+3.5)",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"FURIA\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 920,
-  "politics": 207,
-  "crypto": 145,
-  "economy": 94,
-  "tech": 423,
-  "geopolitics": 198,
+  "sports": 927,
+  "politics": 201,
+  "crypto": 151,
+  "economy": 88,
+  "tech": 428,
+  "geopolitics": 194,
   "culture": 83,
-  "(空)": 30
+  "(空)": 28
  },
  "tag_samples": [
   {
@@ -311,6 +311,33 @@
     "Dota 2",
     "Games",
     "Sports"
+   ]
+  },
+  {
+   "title": "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+   "tags": [
+    "Esports",
+    "Dota 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
+   "title": "Liverpool FC vs. Leeds United FC",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "Premier League",
+    "EPL"
+   ]
+  },
+  {
+   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
    ]
   },
   {
@@ -336,17 +363,6 @@
    ]
   },
   {
-   "title": "PGL Major Singapore 2026: Winner",
-   "tags": [
-    "CS2",
-    "Sports",
-    "Esports",
-    "counter strike 2",
-    "PGL Major Singapore 2026",
-    "props"
-   ]
-  },
-  {
    "title": "Fed Decision in January?",
    "tags": [
     "Fed",
@@ -356,52 +372,33 @@
     "Fed Rates",
     "Kevin Warsh"
    ]
-  },
-  {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ]
-  },
-  {
-   "title": "Next French Presidential Election",
-   "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
-    "Politics",
-    "Global Elections"
-   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
   "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+  "Dota 2: Team Yandex vs Team Liquid (BO3) - DreamLeague Playoffs",
+  "Liverpool FC vs. Leeds United FC",
+  "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
   "Presidential Election Winner 2028",
   "What price will Bitcoin hit in 2026?",
-  "PGL Major Singapore 2026: Winner",
   "Fed Decision in January?",
-  "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
   "Next French Presidential Election",
-  "Levante UD vs. Deportivo Alavés",
-  "Copenhagen: Daniel Rincon vs Johannus Monday",
+  "PGL Major Singapore 2026: Winner",
+  "BV Borussia 09 Dortmund vs. FC Augsburg",
+  "Paris Saint-Germain FC vs. Paris FC - More Markets",
   "Predict.fun FDV above ___ one day after launch?",
-  "Democratic Presidential Nominee 2028",
-  "Levante UD vs. Deportivo Alavés - More Markets",
   "Iran full airspace closure by...?",
-  "What price will Bitcoin hit December 7-13?",
+  "Cagliari Calcio vs. Venezia FC - More Markets",
+  "Democratic Presidential Nominee 2028",
   "Elon Musk # tweets December 10 - December 12, 2026?",
-  "Israel x Iran ceasefire continues through...?",
-  "Government shutdown by...?",
+  "Ipswich Town FC vs. Newcastle United FC",
+  "Liverpool FC vs. Leeds United FC - More Markets",
+  "What price will Bitcoin hit December 7-13?",
   "Bitcoin above ___ on December 12?",
-  "What price will Bitcoin hit in December?",
-  "Republican Presidential Nominee 2028",
-  "Russia x Ukraine Ceasefire by...?",
-  "Will Satoshi move any Bitcoin by...?",
-  "Will the Iranian regime fall before 2027?",
-  "Highest grossing movie in 2026?"
+  "Government shutdown by...?",
+  "BV Borussia 09 Dortmund vs. FC Augsburg - More Markets",
+  "Ipswich Town FC vs. Newcastle United FC - More Markets",
+  "Israel x Iran ceasefire continues through...?"
  ]
 }
