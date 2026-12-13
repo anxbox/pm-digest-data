@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-13T18:02:48.959957+00:00",
+ "ts": "2026-12-13T19:36:30.456392+00:00",
  "pages_fetched": 21,
- "events_total": 2070,
- "sub_markets_total": 45579,
- "single_game_events": 792,
+ "events_total": 2097,
+ "sub_markets_total": 46518,
+ "single_game_events": 744,
  "event_keys": [
   "active",
   "archived",
@@ -167,21 +167,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1082759.82601",
-  "volume": "3431492.646438004",
-  "openInterest": "1962794.8541080002",
+  "liquidity": "1272289.83679",
+  "volume": "5365369.437048",
+  "openInterest": "2779747.646679",
   "createdAt": "2026-12-13T14:59:12.133686Z",
-  "updatedAt": "2026-12-13T17:58:22.410921Z",
-  "competitive": "0.9991008092716555",
-  "volume24hr": "3431492.646438004",
-  "volume1wk": "3431492.646438004",
-  "volume1mo": "3431492.646438004",
-  "volume1yr": "3431492.646438004",
+  "updatedAt": "2026-12-13T19:36:13.522799Z",
+  "competitive": "0.9890952251428006",
+  "volume24hr": "5365369.437048",
+  "volume1wk": "5365369.437048",
+  "volume1mo": "5365369.437048",
+  "volume1yr": "5365369.437048",
   "enableOrderBook": "True",
-  "liquidityClob": "1082759.82601",
+  "liquidityClob": "1272289.83679",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 25>",
+  "markets": "<list 33>",
   "series": "<list 1>",
   "tags": "<list 4>",
   "cyom": "False",
@@ -198,18 +198,18 @@
   "slug": "dota2-ty-liquid-2026-12-13-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-13T21:40:00Z",
-  "liquidity": "670811.33927",
+  "liquidity": "454256.47038",
   "startDate": "2026-12-13T14:59:23Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Grand Final match between Team Yandex and Team Liquid in the DreamLeague Playoffs, initially scheduled for December 13, 2026 at",
   "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
   "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-  "volume": "1474829.1861300022",
+  "volume": "1496509.266130001",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-13T14:59:12.369757Z",
-  "updatedAt": "2026-12-13T17:57:51.211446Z",
+  "updatedAt": "2026-12-13T19:35:50.841051Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -220,15 +220,15 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1474829.1861300021",
-  "liquidityNum": "670811.33927",
+  "volumeNum": "1496509.266130001",
+  "liquidityNum": "454256.47038",
   "endDateIso": "2026-12-13",
   "startDateIso": "2026-12-13",
   "hasReviewedDates": "True",
-  "volume24hr": "1474829.1861300021",
-  "volume1wk": "1474829.1861300021",
-  "volume1mo": "1474829.1861300021",
-  "volume1yr": "1474829.1861300021",
+  "volume24hr": "1496509.266130001",
+  "volume1wk": "1496509.266130001",
+  "volume1mo": "1496509.266130001",
+  "volume1yr": "1496509.266130001",
   "gameStartTime": "2026-12-13 15:40:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"803591327180338003686627865620835925149929003148097703398417571677877567488\", \"803591327180338003686627865620835925149929003148097703398417571677877567489\"]"
@@ -236,7 +236,7 @@
  "multi_option_event": {
   "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
   "slug": "dota2-ty-liquid-2026-12-13",
-  "n_sub": 25,
+  "n_sub": 33,
   "sub_markets": [
    {
     "question": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
@@ -253,7 +253,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.77\", \"0.23\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -262,7 +262,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.635\", \"0.365\"]",
+    "outcomePrices": "[\"0.1\", \"0.9\"]",
     "closed": "False"
    },
    {
@@ -271,7 +271,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.6\", \"0.4\"]",
+    "outcomePrices": "[\"0.605\", \"0.395\"]",
     "closed": "False"
    },
    {
@@ -280,20 +280,20 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.88\", \"0.12\"]",
+    "outcomePrices": "[\"0.845\", \"0.155\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 817,
-  "politics": 221,
-  "economy": 106,
-  "tech": 447,
-  "crypto": 140,
-  "geopolitics": 224,
-  "culture": 90,
-  "(空)": 25
+  "sports": 788,
+  "politics": 233,
+  "economy": 107,
+  "tech": 460,
+  "crypto": 145,
+  "geopolitics": 238,
+  "culture": 97,
+  "(空)": 29
  },
  "tag_samples": [
   {
@@ -307,6 +307,30 @@
   },
   {
    "title": "Colts vs. Eagles",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Broncos vs. Jets",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Chiefs vs. Bengals",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Falcons vs. Browns",
    "tags": [
     "Sports",
     "NFL",
@@ -334,69 +358,39 @@
    ]
   },
   {
-   "title": "Broncos vs. Jets",
+   "title": "Titans vs. Lions",
    "tags": [
     "Sports",
     "NFL",
     "Games"
-   ]
-  },
-  {
-   "title": "Fed Decision in January?",
-   "tags": [
-    "Fed",
-    "fomc",
-    "Trump",
-    "Economy",
-    "Fed Rates",
-    "Kevin Warsh"
-   ]
-  },
-  {
-   "title": "Chiefs vs. Bengals",
-   "tags": [
-    "Sports",
-    "NFL",
-    "Games"
-   ]
-  },
-  {
-   "title": "Next French Presidential Election",
-   "tags": [
-    "French Election",
-    "Main Election",
-    "France",
-    "World",
-    "Politics",
-    "Global Elections"
    ]
   }
  ],
  "top_titles": [
   "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
   "Colts vs. Eagles",
+  "Broncos vs. Jets",
+  "Chiefs vs. Bengals",
+  "Falcons vs. Browns",
   "Presidential Election Winner 2028",
   "FC Internazionale Milano vs. Torino FC",
-  "Broncos vs. Jets",
-  "Fed Decision in January?",
-  "Chiefs vs. Bengals",
-  "Next French Presidential Election",
-  "Bears vs. Dolphins",
-  "Falcons vs. Browns",
-  "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
-  "Coventry City FC vs. Aston Villa FC - More Markets",
-  "TSG 1899 Hoffenheim vs. FC Bayern München",
-  "What price will Bitcoin hit in 2026?",
-  "La Paz 2: Vitor Cunha vs Brandon Perez",
-  "Coventry City FC vs. Aston Villa FC",
-  "Venezuela leader end of 2026?",
-  "Saints vs. Panthers",
-  "EPL: 2027 Champion",
-  "TSG 1899 Hoffenheim vs. FC Bayern München - More Markets",
   "Titans vs. Lions",
-  "NBA: 2027 Champion",
-  "Iran full airspace closure by...?",
+  "Crystal Palace FC vs. Manchester United FC - More Markets",
+  "Bears vs. Dolphins",
+  "TSG 1899 Hoffenheim vs. FC Bayern München",
+  "Saints vs. Panthers",
+  "Fed Decision in January?",
+  "Real Sociedad de Fútbol vs. Getafe CF",
+  "Coventry City FC vs. Aston Villa FC",
+  "Buccaneers vs. Ravens",
+  "Next French Presidential Election",
+  "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+  "What price will Bitcoin hit in 2026?",
   "Texans vs. Commanders",
-  "What price will Bitcoin hit December 7-13?"
+  "Venezuela leader end of 2026?",
+  "Raptors vs. Thunder",
+  "Real Sociedad de Fútbol vs. Getafe CF - More Markets",
+  "Crystal Palace FC vs. Manchester United FC",
+  "EPL: 2027 Champion"
  ]
 }
