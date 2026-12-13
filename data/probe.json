@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-13T14:38:02.507863+00:00",
+ "ts": "2026-12-13T15:45:13.214042+00:00",
  "pages_fetched": 21,
- "events_total": 2096,
- "sub_markets_total": 47006,
- "single_game_events": 821,
+ "events_total": 2100,
+ "sub_markets_total": 46686,
+ "single_game_events": 844,
  "event_keys": [
   "active",
   "archived",
@@ -164,21 +164,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "3004172.24563",
-  "volume": "20881659.141911987",
-  "openInterest": "9028784.818021998",
+  "liquidity": "5885291.21146",
+  "volume": "24538280.430322986",
+  "openInterest": "6784895.507653998",
   "createdAt": "2026-12-12T14:15:12.517082Z",
-  "updatedAt": "2026-12-13T14:37:57.894378Z",
-  "competitive": "0.9476651898884124",
-  "volume24hr": "20881631.201911986",
-  "volume1wk": "20881659.141911987",
-  "volume1mo": "20881659.141911987",
-  "volume1yr": "20881659.141911987",
+  "updatedAt": "2026-12-13T15:44:03.968967Z",
+  "competitive": "0.8015991903848178",
+  "volume24hr": "24519008.310889985",
+  "volume1wk": "24538280.430322986",
+  "volume1mo": "24538280.430322986",
+  "volume1yr": "24538280.430322986",
   "enableOrderBook": "True",
-  "liquidityClob": "3004172.24563",
+  "liquidityClob": "5885291.21146",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 39>",
+  "markets": "<list 40>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -205,7 +205,7 @@
   "active": "True",
   "closed": "True",
   "createdAt": "2026-12-12T14:15:12.766389Z",
-  "updatedAt": "2026-12-13T14:22:04.187856Z",
+  "updatedAt": "2026-12-13T15:36:03.145998Z",
   "closedTime": "2026-12-13 12:39:30.408667+00",
   "new": "False",
   "featured": "False",
@@ -221,10 +221,10 @@
   "endDateIso": "2026-12-13",
   "startDateIso": "2026-12-12",
   "hasReviewedDates": "True",
-  "volume24hr": "3393948.0511330003",
-  "volume1wk": "3393948.0511330003",
-  "volume1mo": "3393948.0511330003",
-  "volume1yr": "3393948.0511330003",
+  "volume24hr": "3393654.0511330003",
+  "volume1wk": "3393948.051133",
+  "volume1mo": "3393948.051133",
+  "volume1yr": "3393948.051133",
   "gameStartTime": "2026-12-13 10:50:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"721611785638081796425560530563525572719170606753948400440304914186647896064\", \"721611785638081796425560530563525572719170606753948400440304914186647896065\"]",
@@ -233,24 +233,15 @@
  "multi_option_event": {
   "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
   "slug": "cs2-navi-furia-2026-12-13",
-  "n_sub": 27,
+  "n_sub": 23,
   "sub_markets": [
-   {
-    "question": "Counter-Strike: Natus Vincere vs FURIA - Map 3 Winner",
-    "groupItemTitle": "Map 3 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
    {
     "question": "Counter-Strike: Natus Vincere vs FURIA - Map 4 Winner",
     "groupItemTitle": "Map 4 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
-    "outcomePrices": "[\"0.145\", \"0.855\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -259,7 +250,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
-    "outcomePrices": "[\"0.07\", \"0.93\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -277,20 +268,29 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.125\", \"0.875\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Map Handicap: FURIA (-1.5) vs Natus Vincere (+1.5)",
+    "groupItemTitle": "Map Handicap: FURIA (-1.5) vs Natus Vincere (+1.5)",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"FURIA\", \"Natus Vincere\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 846,
-  "politics": 215,
-  "economy": 98,
-  "tech": 446,
-  "crypto": 154,
-  "geopolitics": 226,
-  "culture": 86,
-  "(空)": 25
+  "sports": 862,
+  "politics": 210,
+  "economy": 95,
+  "tech": 447,
+  "crypto": 151,
+  "geopolitics": 224,
+  "culture": 85,
+  "(空)": 26
  },
  "tag_samples": [
   {
@@ -346,6 +346,15 @@
    ]
   },
   {
+   "title": "FC Internazionale Milano vs. Torino FC",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "sea"
+   ]
+  },
+  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -357,16 +366,7 @@
    ]
   },
   {
-   "title": "SS Lazio vs. AS Roma",
-   "tags": [
-    "Sports",
-    "Games",
-    "Soccer",
-    "sea"
-   ]
-  },
-  {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "title": "Blumenau: Joao Hinsching vs Ignacio Carou",
    "tags": [
     "Tennis",
     "Sports",
@@ -380,25 +380,25 @@
   "Arsenal FC vs. AFC Bournemouth",
   "Presidential Election Winner 2028",
   "Fed Decision in January?",
+  "FC Internazionale Milano vs. Torino FC",
   "Next French Presidential Election",
-  "SS Lazio vs. AS Roma",
-  "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+  "Blumenau: Joao Hinsching vs Ignacio Carou",
   "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+  "FC Lorient vs. Lille OSC",
   "What price will Bitcoin hit in 2026?",
-  "Iran full airspace closure by...?",
-  "What price will Bitcoin hit December 7-13?",
-  "NBA: 2027 Champion",
-  "Venezuela leader end of 2026?",
-  "Club Atlético de Madrid vs. Valencia CF",
-  "Republican Presidential Nominee 2028",
-  "Bitcoin above ___ on December 13?",
-  "PGL Major Singapore 2026: Winner",
-  "Which math problems will AI labs announce solving in 2026?",
-  "Club Atlético de Madrid vs. Valencia CF - More Markets",
-  "Democratic Presidential Nominee 2028",
-  "Will the Iranian regime fall before 2027?",
+  "FC Internazionale Milano vs. Torino FC - More Markets",
   "Arsenal FC vs. AFC Bournemouth - More Markets",
-  "Coventry City FC vs. Aston Villa FC - More Markets",
-  "Will the Iranian regime fall by June 30, 2027?"
+  "Iran full airspace closure by...?",
+  "PGL Major Singapore 2026: Winner",
+  "Copenhagen: Arthur Cazaux vs Johannus Monday",
+  "1. FSV Mainz 05 vs. SC Freiburg - More Markets",
+  "Brighton & Hove Albion FC vs. Everton FC",
+  "NBA: 2027 Champion",
+  "Bitcoin above ___ on December 13?",
+  "Venezuela leader end of 2026?",
+  "Republican Presidential Nominee 2028",
+  "What price will Bitcoin hit December 7-13?",
+  "Which math problems will AI labs announce solving in 2026?",
+  "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs"
  ]
 }
