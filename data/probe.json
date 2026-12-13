@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-13T08:54:43.454674+00:00",
+ "ts": "2026-12-13T10:20:20.973010+00:00",
  "pages_fetched": 21,
- "events_total": 2081,
- "sub_markets_total": 44305,
- "single_game_events": 763,
+ "events_total": 2100,
+ "sub_markets_total": 45135,
+ "single_game_events": 787,
  "event_keys": [
   "active",
   "archived",
@@ -164,21 +164,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1562928.33844",
-  "volume": "6533347.144330999",
-  "openInterest": "3897476.3831680003",
+  "liquidity": "4667366.33767",
+  "volume": "7815690.530320001",
+  "openInterest": "4292436.619833999",
   "createdAt": "2026-12-12T14:15:07.314744Z",
-  "updatedAt": "2026-12-13T08:49:55.002269Z",
-  "competitive": "0.9794079478954972",
-  "volume24hr": "6533347.144330999",
-  "volume1wk": "6533347.144330999",
-  "volume1mo": "6533347.144330999",
-  "volume1yr": "6533347.144330999",
+  "updatedAt": "2026-12-13T10:16:02.237413Z",
+  "competitive": "0.8003199679231757",
+  "volume24hr": "7815690.530320002",
+  "volume1wk": "7815690.530320001",
+  "volume1mo": "7815690.530320001",
+  "volume1yr": "7815690.530320001",
   "enableOrderBook": "True",
-  "liquidityClob": "1562928.33844",
+  "liquidityClob": "4667366.33767",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 24>",
+  "markets": "<list 28>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -201,11 +201,11 @@
   "description": "This market refers to the Counter-Strike 3rd place decider match between G2 and THE ONE in the PGL Major Singapore Playoffs, initially scheduled for December 13",
   "outcomes": "[\"G2\", \"THE ONE\"]",
   "outcomePrices": "[\"0\", \"1\"]",
-  "volume": "1287880.9137119995",
+  "volume": "1287880.9137119997",
   "active": "True",
   "closed": "True",
   "createdAt": "2026-12-12T14:15:07.618452Z",
-  "updatedAt": "2026-12-13T08:38:02.996801Z",
+  "updatedAt": "2026-12-13T10:06:01.446095Z",
   "closedTime": "2026-12-13 08:24:33.336368+00",
   "new": "False",
   "featured": "False",
@@ -217,7 +217,7 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1287880.9137119995",
+  "volumeNum": "1287880.9137119998",
   "endDateIso": "2026-12-13",
   "startDateIso": "2026-12-12",
   "hasReviewedDates": "True",
@@ -233,7 +233,7 @@
  "multi_option_event": {
   "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
   "slug": "cs2-g2-one6-2026-12-13",
-  "n_sub": 17,
+  "n_sub": 19,
   "sub_markets": [
    {
     "question": "Counter-Strike: G2 vs THE ONE - Map 2 Winner",
@@ -250,7 +250,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.725\", \"0.275\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -283,14 +283,14 @@
   ]
  },
  "category_distribution": {
-  "sports": 817,
-  "politics": 225,
-  "tech": 448,
+  "sports": 831,
+  "politics": 223,
+  "tech": 451,
   "economy": 101,
-  "crypto": 160,
-  "geopolitics": 218,
-  "culture": 85,
-  "(空)": 27
+  "crypto": 165,
+  "geopolitics": 220,
+  "culture": 83,
+  "(空)": 26
  },
  "tag_samples": [
   {
@@ -305,11 +305,14 @@
    ]
   },
   {
-   "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
+   "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
    "tags": [
-    "Tennis",
+    "Esports",
+    "counter strike 2",
+    "Games",
     "Sports",
-    "Games"
+    "PGL Major Singapore 2026",
+    "Knockout Stage"
    ]
   },
   {
@@ -354,50 +357,50 @@
    ]
   },
   {
-   "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
-   "tags": [
-    "Esports",
-    "counter strike 2",
-    "Games",
-    "Sports",
-    "PGL Major Singapore 2026",
-    "Knockout Stage"
-   ]
-  },
-  {
    "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
    "tags": [
     "Sports",
     "UFC",
     "Games"
    ]
+  },
+  {
+   "title": "PGL Major Singapore 2026: Winner",
+   "tags": [
+    "CS2",
+    "Sports",
+    "Esports",
+    "counter strike 2",
+    "PGL Major Singapore 2026",
+    "props"
+   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
-  "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
+  "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
   "Presidential Election Winner 2028",
   "Next French Presidential Election",
   "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
   "Fed Decision in January?",
-  "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
   "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+  "PGL Major Singapore 2026: Winner",
   "What price will Bitcoin hit in 2026?",
   "Iran full airspace closure by...?",
-  "PGL Major Singapore 2026: Winner",
   "Nonthaburi 3: Matthew Dellavedova vs Max Purcell",
-  "NBA: 2027 Champion",
   "Republican Presidential Nominee 2028",
-  "What price will Bitcoin hit December 7-13?",
+  "NBA: 2027 Champion",
   "Venezuela leader end of 2026?",
+  "What price will Bitcoin hit December 7-13?",
   "Which math problems will AI labs announce solving in 2026?",
-  "Democratic Presidential Nominee 2028",
   "Bitcoin above ___ on December 13?",
-  "Valorant: Sentinels vs G2 Esports (BO3) - Red Bull Home Ground Playoffs",
-  "H100 average rental price in January 2027?",
+  "Democratic Presidential Nominee 2028",
+  "Kk Cacak 94 vs. OKK Beograd",
   "Elon Musk # tweets December 8 - December 15, 2026?",
-  "Strait of Hormuz traffic returns to normal by December 31?",
+  "Western Sydney Wanderers FC vs. Wellington Phoenix FC - More Markets",
+  "Bears vs. Dolphins",
   "Next Millennium Prize Problem an AI lab announces solved?",
+  "EPL: 2027 Champion",
   "Jensen Huang out as NVIDIA CEO again by...?"
  ]
 }
