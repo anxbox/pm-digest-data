@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-13T20:35:20.605604+00:00",
+ "ts": "2026-12-13T21:39:20.185309+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 46282,
- "single_game_events": 727,
+ "events_total": 2096,
+ "sub_markets_total": 43873,
+ "single_game_events": 674,
  "event_keys": [
   "active",
   "archived",
@@ -68,11 +68,13 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
   "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
   "competitive",
   "conditionId",
@@ -101,6 +103,7 @@
   "image",
   "lastTradePrice",
   "liquidity",
+  "liquidityAmm",
   "liquidityClob",
   "liquidityNum",
   "makerBaseFee",
@@ -167,18 +170,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1838046.87088",
-  "volume": "6322023.675262004",
-  "openInterest": "3086510.684921",
+  "liquidity": "2150582.06057",
+  "volume": "7649490.517520006",
+  "openInterest": "3672346.928756",
   "createdAt": "2026-12-13T14:59:12.133686Z",
-  "updatedAt": "2026-12-13T20:35:13.742203Z",
-  "competitive": "0.9455370650529501",
-  "volume24hr": "6322023.675262004",
-  "volume1wk": "6322023.675262004",
-  "volume1mo": "6322023.675262004",
-  "volume1yr": "6322023.675262004",
+  "updatedAt": "2026-12-13T21:37:03.936564Z",
+  "competitive": "0.9794079478954972",
+  "volume24hr": "7649490.517520006",
+  "volume1wk": "7649490.517520006",
+  "volume1mo": "7649490.517520006",
+  "volume1yr": "7649490.517520006",
   "enableOrderBook": "True",
-  "liquidityClob": "1838046.87088",
+  "liquidityClob": "2150582.06057",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 33>",
@@ -198,18 +201,19 @@
   "slug": "dota2-ty-liquid-2026-12-13-game1",
   "resolutionSource": "https://www.dotabuff.com",
   "endDate": "2026-12-13T21:40:00Z",
-  "liquidity": "441254.16953",
+  "liquidity": "0",
   "startDate": "2026-12-13T14:59:23Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/dota2-7ffacddb21.jpg",
   "description": "This market refers to the Dota 2 Grand Final match between Team Yandex and Team Liquid in the DreamLeague Playoffs, initially scheduled for December 13, 2026 at",
   "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-  "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-  "volume": "1506184.0361299995",
+  "outcomePrices": "[\"1\", \"0\"]",
+  "volume": "1514504.386130001",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-12-13T14:59:12.369757Z",
-  "updatedAt": "2026-12-13T20:33:50.824885Z",
+  "updatedAt": "2026-12-13T21:24:43.607872Z",
+  "closedTime": "2026-12-13 21:24:43.581792+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -220,33 +224,23 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "1506184.0361299994",
-  "liquidityNum": "441254.16953",
+  "volumeNum": "1514504.386130001",
+  "liquidityNum": "0",
   "endDateIso": "2026-12-13",
   "startDateIso": "2026-12-13",
   "hasReviewedDates": "True",
-  "volume24hr": "1506184.0361299994",
-  "volume1wk": "1506184.0361299994",
-  "volume1mo": "1506184.0361299994",
-  "volume1yr": "1506184.0361299994",
+  "volume24hr": "1514504.386130001",
+  "volume1wk": "1514504.386130001",
+  "volume1mo": "1514504.386130001",
+  "volume1yr": "1514504.386130001",
   "gameStartTime": "2026-12-13 15:40:00+00",
-  "secondsDelay": "1",
-  "clobTokenIds": "[\"803591327180338003686627865620835925149929003148097703398417571677877567488\", \"803591327180338003686627865620835925149929003148097703398417571677877567489\"]"
+  "secondsDelay": "1"
  },
  "multi_option_event": {
   "title": "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
   "slug": "dota2-ty-liquid-2026-12-13",
-  "n_sub": 33,
+  "n_sub": 32,
   "sub_markets": [
-   {
-    "question": "Dota 2: Team Yandex vs Team Liquid - Game 1 Winner",
-    "groupItemTitle": "Game 1 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
-    "closed": "False"
-   },
    {
     "question": "Dota 2: Team Yandex vs Team Liquid - Game 2 Winner",
     "groupItemTitle": "Game 2 Winner",
@@ -271,7 +265,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.735\", \"0.265\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
@@ -280,19 +274,28 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Team Yandex\", \"Team Liquid\"]",
-    "outcomePrices": "[\"0.875\", \"0.125\"]",
+    "outcomePrices": "[\"0.655\", \"0.345\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Games Total: O/U 3.5",
+    "groupItemTitle": "O/U 3.5 Games",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 775,
-  "economy": 104,
-  "tech": 468,
-  "crypto": 151,
-  "geopolitics": 240,
-  "politics": 235,
-  "culture": 98,
+  "sports": 738,
+  "economy": 109,
+  "crypto": 161,
+  "tech": 470,
+  "geopolitics": 241,
+  "politics": 248,
+  "culture": 100,
   "(空)": 29
  },
  "tag_samples": [
@@ -303,14 +306,6 @@
     "Dota 2",
     "Games",
     "Sports"
-   ]
-  },
-  {
-   "title": "Colts vs. Eagles",
-   "tags": [
-    "Sports",
-    "NFL",
-    "Games"
    ]
   },
   {
@@ -330,7 +325,16 @@
    ]
   },
   {
-   "title": "Falcons vs. Browns",
+   "title": "Raptors vs. Thunder",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
+   "title": "Buccaneers vs. Ravens",
    "tags": [
     "Sports",
     "NFL",
@@ -338,57 +342,60 @@
    ]
   },
   {
-   "title": "Crystal Palace FC vs. Manchester United FC - More Markets",
+   "title": "Real Madrid CF vs. CA Osasuna",
    "tags": [
     "Sports",
     "Games",
     "Soccer",
-    "Premier League",
-    "EPL"
+    "La Liga"
    ]
   },
   {
-   "title": "Titans vs. Lions",
+   "title": "Celtics vs. Nets",
    "tags": [
     "Sports",
-    "NFL",
-    "Games"
+    "NBA",
+    "Games",
+    "Basketball"
    ]
   },
   {
-   "title": "Bears vs. Dolphins",
+   "title": "Fed Decision in January?",
    "tags": [
-    "Sports",
-    "NFL",
-    "Games"
+    "Fed",
+    "fomc",
+    "Trump",
+    "Economy",
+    "Fed Rates",
+    "Kevin Warsh"
    ]
   }
  ],
  "top_titles": [
   "Dota 2: Team Yandex vs Team Liquid (BO5) - DreamLeague Playoffs",
-  "Colts vs. Eagles",
   "Broncos vs. Jets",
   "Chiefs vs. Bengals",
-  "Falcons vs. Browns",
-  "Crystal Palace FC vs. Manchester United FC - More Markets",
-  "Titans vs. Lions",
-  "Bears vs. Dolphins",
-  "Saints vs. Panthers",
-  "TSG 1899 Hoffenheim vs. FC Bayern München",
-  "Crystal Palace FC vs. Manchester United FC",
-  "Fed Decision in January?",
-  "Buccaneers vs. Ravens",
-  "Texans vs. Commanders",
-  "Celtics vs. Nets",
-  "Next French Presidential Election",
   "Raptors vs. Thunder",
+  "Buccaneers vs. Ravens",
+  "Real Madrid CF vs. CA Osasuna",
+  "Celtics vs. Nets",
+  "Fed Decision in January?",
   "What price will Bitcoin hit in 2026?",
+  "Next French Presidential Election",
+  "Pistons vs. Pacers",
+  "Chargers vs. Raiders",
   "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
   "Venezuela leader end of 2026?",
-  "Real Madrid CF vs. CA Osasuna",
+  "SSC Napoli vs. AC Milan",
+  "Real Madrid CF vs. CA Osasuna - More Markets",
   "Presidential Election Winner 2028",
   "EPL: 2027 Champion",
+  "What price will Bitcoin hit December 7-13?",
   "NBA: 2027 Champion",
-  "Iran full airspace closure by...?"
+  "Democratic Presidential Nominee 2028",
+  "Iran full airspace closure by...?",
+  "Will the Iranian regime fall before 2027?",
+  "Rams vs. 49ers",
+  "Clippers vs. Spurs"
  ]
 }
