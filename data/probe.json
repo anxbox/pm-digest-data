@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-13T06:47:33.381648+00:00",
+ "ts": "2026-12-13T08:54:43.454674+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 44094,
- "single_game_events": 776,
+ "events_total": 2081,
+ "sub_markets_total": 44305,
+ "single_game_events": 763,
  "event_keys": [
   "active",
   "archived",
@@ -68,13 +68,13 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
-  "bestBid",
   "clearBookOnStart",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -100,16 +100,12 @@
   "id",
   "image",
   "lastTradePrice",
-  "liquidity",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "negRisk",
   "negRiskOther",
   "new",
   "onchainEventId",
-  "oneHourPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -168,21 +164,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "666632.3145",
-  "volume": "3766023.495518999",
-  "openInterest": "3589606.941553",
+  "liquidity": "1562928.33844",
+  "volume": "6533347.144330999",
+  "openInterest": "3897476.3831680003",
   "createdAt": "2026-12-12T14:15:07.314744Z",
-  "updatedAt": "2026-12-13T06:46:54.273416Z",
-  "competitive": "0.9999750006249843",
-  "volume24hr": "3766023.495518999",
-  "volume1wk": "3766023.495518999",
-  "volume1mo": "3766023.495518999",
-  "volume1yr": "3766023.495518999",
+  "updatedAt": "2026-12-13T08:49:55.002269Z",
+  "competitive": "0.9794079478954972",
+  "volume24hr": "6533347.144330999",
+  "volume1wk": "6533347.144330999",
+  "volume1mo": "6533347.144330999",
+  "volume1yr": "6533347.144330999",
   "enableOrderBook": "True",
-  "liquidityClob": "666632.3145",
+  "liquidityClob": "1562928.33844",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 14>",
+  "markets": "<list 24>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -199,18 +195,18 @@
   "slug": "cs2-g2-one6-2026-12-13-game1",
   "resolutionSource": "https://hltv.org",
   "endDate": "2026-12-13T12:30:00Z",
-  "liquidity": "48806.1264",
   "startDate": "2026-12-12T14:15:19Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
   "description": "This market refers to the Counter-Strike 3rd place decider match between G2 and THE ONE in the PGL Major Singapore Playoffs, initially scheduled for December 13",
   "outcomes": "[\"G2\", \"THE ONE\"]",
-  "outcomePrices": "[\"0.765\", \"0.235\"]",
-  "volume": "455001.95487299977",
+  "outcomePrices": "[\"0\", \"1\"]",
+  "volume": "1287880.9137119995",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-12-12T14:15:07.618452Z",
-  "updatedAt": "2026-12-13T06:45:52.047257Z",
+  "updatedAt": "2026-12-13T08:38:02.996801Z",
+  "closedTime": "2026-12-13 08:24:33.336368+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -219,42 +215,33 @@
   "restricted": "True",
   "groupItemTitle": "Map 1 Winner",
   "enableOrderBook": "True",
-  "orderPriceMinTickSize": "0.01",
+  "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "455001.95487299975",
-  "liquidityNum": "48806.1264",
+  "volumeNum": "1287880.9137119995",
   "endDateIso": "2026-12-13",
   "startDateIso": "2026-12-12",
   "hasReviewedDates": "True",
-  "volume24hr": "455001.9548729997",
-  "volume1wk": "455001.95487299975",
-  "volume1mo": "455001.95487299975",
-  "volume1yr": "455001.95487299975",
+  "volume24hr": "1287880.9137119995",
+  "volume1wk": "1287880.9137119995",
+  "volume1mo": "1287880.9137119995",
+  "volume1yr": "1287880.9137119995",
   "gameStartTime": "2026-12-13 06:30:00+00",
   "secondsDelay": "1",
-  "clobTokenIds": "[\"591858686789717510818472228523159886362725773040496163653764553724726870016\", \"591858686789717510818472228523159886362725773040496163653764553724726870017\"]"
+  "clobTokenIds": "[\"591858686789717510818472228523159886362725773040496163653764553724726870016\", \"591858686789717510818472228523159886362725773040496163653764553724726870017\"]",
+  "positionIds": "<list 2>"
  },
  "multi_option_event": {
   "title": "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
   "slug": "cs2-g2-one6-2026-12-13",
-  "n_sub": 14,
+  "n_sub": 17,
   "sub_markets": [
-   {
-    "question": "Counter-Strike: G2 vs THE ONE - Map 1 Winner",
-    "groupItemTitle": "Map 1 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"G2\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.765\", \"0.235\"]",
-    "closed": "False"
-   },
    {
     "question": "Counter-Strike: G2 vs THE ONE - Map 2 Winner",
     "groupItemTitle": "Map 2 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.625\", \"0.375\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -263,7 +250,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.755\", \"0.245\"]",
+    "outcomePrices": "[\"0.725\", \"0.275\"]",
     "closed": "False"
    },
    {
@@ -272,7 +259,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.44\", \"0.56\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -281,20 +268,29 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"G2\", \"THE ONE\"]",
-    "outcomePrices": "[\"0.5\", \"0.5\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Map 1 Total Rounds: Over/Under 21.5",
+    "groupItemTitle": "Map 1 Total Rounds: Over/Under 21.5",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 832,
-  "politics": 231,
-  "tech": 450,
-  "economy": 103,
-  "crypto": 158,
+  "sports": 817,
+  "politics": 225,
+  "tech": 448,
+  "economy": 101,
+  "crypto": 160,
   "geopolitics": 218,
-  "culture": 84,
-  "(空)": 24
+  "culture": 85,
+  "(空)": 27
  },
  "tag_samples": [
   {
@@ -306,6 +302,14 @@
     "Sports",
     "PGL Major Singapore 2026",
     "Knockout Stage"
+   ]
+  },
+  {
+   "title": "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
    ]
   },
   {
@@ -331,6 +335,14 @@
    ]
   },
   {
+   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+   "tags": [
+    "Tennis",
+    "Sports",
+    "Games"
+   ]
+  },
+  {
    "title": "Fed Decision in January?",
    "tags": [
     "Fed",
@@ -339,14 +351,6 @@
     "Economy",
     "Fed Rates",
     "Kevin Warsh"
-   ]
-  },
-  {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
    ]
   },
   {
@@ -367,44 +371,33 @@
     "UFC",
     "Games"
    ]
-  },
-  {
-   "title": "What price will Bitcoin hit in 2026?",
-   "tags": [
-    "Bitcoin",
-    "Yearly",
-    "Hit Price",
-    "Crypto Prices",
-    "Crypto",
-    "Earn 5%"
-   ]
   }
  ],
  "top_titles": [
   "Counter-Strike: G2 vs THE ONE (BO3) - PGL Major Singapore Playoffs",
+  "Nonthaburi 4: Kunanan Pantaratorn vs Denis Klok",
   "Presidential Election Winner 2028",
   "Next French Presidential Election",
-  "Fed Decision in January?",
   "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
+  "Fed Decision in January?",
   "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
   "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
   "What price will Bitcoin hit in 2026?",
-  "PGL Major Singapore 2026: Winner",
   "Iran full airspace closure by...?",
+  "PGL Major Singapore 2026: Winner",
   "Nonthaburi 3: Matthew Dellavedova vs Max Purcell",
-  "Republican Presidential Nominee 2028",
   "NBA: 2027 Champion",
-  "Venezuela leader end of 2026?",
+  "Republican Presidential Nominee 2028",
   "What price will Bitcoin hit December 7-13?",
-  "Democratic Presidential Nominee 2028",
+  "Venezuela leader end of 2026?",
   "Which math problems will AI labs announce solving in 2026?",
+  "Democratic Presidential Nominee 2028",
   "Bitcoin above ___ on December 13?",
   "Valorant: Sentinels vs G2 Esports (BO3) - Red Bull Home Ground Playoffs",
   "H100 average rental price in January 2027?",
-  "Strait of Hormuz traffic returns to normal by December 31?",
-  "H100 average rental price in December 2026?",
-  "What price will Bitcoin hit in December?",
   "Elon Musk # tweets December 8 - December 15, 2026?",
-  "Next Millennium Prize Problem an AI lab announces solved?"
+  "Strait of Hormuz traffic returns to normal by December 31?",
+  "Next Millennium Prize Problem an AI lab announces solved?",
+  "Jensen Huang out as NVIDIA CEO again by...?"
  ]
 }
