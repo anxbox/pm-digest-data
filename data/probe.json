@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-13T13:02:36.148759+00:00",
+ "ts": "2026-12-13T14:38:02.507863+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 45805,
- "single_game_events": 823,
+ "events_total": 2096,
+ "sub_markets_total": 47006,
+ "single_game_events": 821,
  "event_keys": [
   "active",
   "archived",
@@ -164,21 +164,21 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "3367234.4502",
-  "volume": "14221992.409020988",
-  "openInterest": "8260022.1007630015",
+  "liquidity": "3004172.24563",
+  "volume": "20881659.141911987",
+  "openInterest": "9028784.818021998",
   "createdAt": "2026-12-12T14:15:12.517082Z",
-  "updatedAt": "2026-12-13T13:02:27.13441Z",
-  "competitive": "0.9993753903810119",
-  "volume24hr": "14221992.409020986",
-  "volume1wk": "14221992.409020988",
-  "volume1mo": "14221992.409020988",
-  "volume1yr": "14221992.409020988",
+  "updatedAt": "2026-12-13T14:37:57.894378Z",
+  "competitive": "0.9476651898884124",
+  "volume24hr": "20881631.201911986",
+  "volume1wk": "20881659.141911987",
+  "volume1mo": "20881659.141911987",
+  "volume1yr": "20881659.141911987",
   "enableOrderBook": "True",
-  "liquidityClob": "3367234.4502",
+  "liquidityClob": "3004172.24563",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 31>",
+  "markets": "<list 39>",
   "series": "<list 1>",
   "tags": "<list 7>",
   "cyom": "False",
@@ -201,11 +201,11 @@
   "description": "This market refers to the Counter-Strike Grand final match between Natus Vincere and FURIA in the PGL Major Singapore Playoffs, initially scheduled for December",
   "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
   "outcomePrices": "[\"0\", \"1\"]",
-  "volume": "3393948.05113299957",
+  "volume": "3393948.0511330003",
   "active": "True",
   "closed": "True",
   "createdAt": "2026-12-12T14:15:12.766389Z",
-  "updatedAt": "2026-12-13T12:52:03.329082Z",
+  "updatedAt": "2026-12-13T14:22:04.187856Z",
   "closedTime": "2026-12-13 12:39:30.408667+00",
   "new": "False",
   "featured": "False",
@@ -217,14 +217,14 @@
   "enableOrderBook": "True",
   "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "3393948.0511329994",
+  "volumeNum": "3393948.0511330003",
   "endDateIso": "2026-12-13",
   "startDateIso": "2026-12-12",
   "hasReviewedDates": "True",
-  "volume24hr": "3393948.051132999",
-  "volume1wk": "3393948.0511329994",
-  "volume1mo": "3393948.0511329994",
-  "volume1yr": "3393948.0511329994",
+  "volume24hr": "3393948.0511330003",
+  "volume1wk": "3393948.0511330003",
+  "volume1mo": "3393948.0511330003",
+  "volume1yr": "3393948.0511330003",
   "gameStartTime": "2026-12-13 10:50:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"721611785638081796425560530563525572719170606753948400440304914186647896064\", \"721611785638081796425560530563525572719170606753948400440304914186647896065\"]",
@@ -233,24 +233,15 @@
  "multi_option_event": {
   "title": "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
   "slug": "cs2-navi-furia-2026-12-13",
-  "n_sub": 26,
+  "n_sub": 27,
   "sub_markets": [
-   {
-    "question": "Counter-Strike: Natus Vincere vs FURIA - Map 2 Winner",
-    "groupItemTitle": "Map 2 Winner",
-    "groupItemThreshold": "None",
-    "shortTitle": "None",
-    "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
-    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
-    "closed": "False"
-   },
    {
     "question": "Counter-Strike: Natus Vincere vs FURIA - Map 3 Winner",
     "groupItemTitle": "Map 3 Winner",
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
-    "outcomePrices": "[\"0.615\", \"0.385\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
     "closed": "False"
    },
    {
@@ -259,7 +250,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
-    "outcomePrices": "[\"0.485\", \"0.515\"]",
+    "outcomePrices": "[\"0.145\", \"0.855\"]",
     "closed": "False"
    },
    {
@@ -268,7 +259,7 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Natus Vincere\", \"FURIA\"]",
-    "outcomePrices": "[\"0.135\", \"0.865\"]",
+    "outcomePrices": "[\"0.07\", \"0.93\"]",
     "closed": "False"
    },
    {
@@ -277,20 +268,29 @@
     "groupItemThreshold": "None",
     "shortTitle": "None",
     "outcomes": "[\"Over\", \"Under\"]",
-    "outcomePrices": "[\"0.6\", \"0.4\"]",
+    "outcomePrices": "[\"0.9995\", \"0.0005\"]",
+    "closed": "False"
+   },
+   {
+    "question": "Games Total: O/U 4.5",
+    "groupItemTitle": "O/U 4.5 Games",
+    "groupItemThreshold": "None",
+    "shortTitle": "None",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.125\", \"0.875\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 850,
-  "politics": 212,
-  "economy": 100,
-  "tech": 438,
-  "crypto": 164,
-  "geopolitics": 224,
+  "sports": 846,
+  "politics": 215,
+  "economy": 98,
+  "tech": 446,
+  "crypto": 154,
+  "geopolitics": 226,
   "culture": 86,
-  "(空)": 26
+  "(空)": 25
  },
  "tag_samples": [
   {
@@ -311,6 +311,16 @@
     "Dota 2",
     "Games",
     "Sports"
+   ]
+  },
+  {
+   "title": "Arsenal FC vs. AFC Bournemouth",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "Premier League",
+    "EPL"
    ]
   },
   {
@@ -336,14 +346,6 @@
    ]
   },
   {
-   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
-   "tags": [
-    "Tennis",
-    "Sports",
-    "Games"
-   ]
-  },
-  {
    "title": "Next French Presidential Election",
    "tags": [
     "French Election",
@@ -355,50 +357,48 @@
    ]
   },
   {
-   "title": "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
+   "title": "SS Lazio vs. AS Roma",
    "tags": [
     "Sports",
-    "UFC",
-    "Games"
+    "Games",
+    "Soccer",
+    "sea"
    ]
   },
   {
-   "title": "What price will Bitcoin hit in 2026?",
+   "title": "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
    "tags": [
-    "Bitcoin",
-    "Yearly",
-    "Hit Price",
-    "Crypto Prices",
-    "Crypto",
-    "Earn 5%"
+    "Tennis",
+    "Sports",
+    "Games"
    ]
   }
  ],
  "top_titles": [
   "Counter-Strike: Natus Vincere vs FURIA (BO5) - PGL Major Singapore Playoffs",
   "Dota 2: Team Liquid vs 1win (BO3) - DreamLeague Playoffs",
+  "Arsenal FC vs. AFC Bournemouth",
   "Presidential Election Winner 2028",
   "Fed Decision in January?",
-  "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
   "Next French Presidential Election",
+  "SS Lazio vs. AS Roma",
+  "Rio de Janeiro: Gonzalo Villanueva vs Federico Agustin Gomez",
   "UFC 335: Chris Padilla vs. Chase Hooper (Lightweight, Early Prelims)",
   "What price will Bitcoin hit in 2026?",
   "Iran full airspace closure by...?",
-  "PGL Major Singapore 2026: Winner",
   "What price will Bitcoin hit December 7-13?",
-  "Nonthaburi 3: Matthew Dellavedova vs Max Purcell",
   "NBA: 2027 Champion",
   "Venezuela leader end of 2026?",
+  "Club Atlético de Madrid vs. Valencia CF",
   "Republican Presidential Nominee 2028",
   "Bitcoin above ___ on December 13?",
+  "PGL Major Singapore 2026: Winner",
   "Which math problems will AI labs announce solving in 2026?",
-  "SS Lazio vs. AS Roma - More Markets",
-  "SS Lazio vs. AS Roma",
+  "Club Atlético de Madrid vs. Valencia CF - More Markets",
   "Democratic Presidential Nominee 2028",
-  "Nonthaburi 4: Volodymyr Iakubenko vs Daniil Sarksian",
-  "Kk Cacak 94 vs. OKK Beograd",
-  "Counter-Strike: VOIT vs WIMOK (BO3) - United21 Group C",
-  "PSV vs. Telstar 1963",
-  "Elon Musk # tweets December 8 - December 15, 2026?"
+  "Will the Iranian regime fall before 2027?",
+  "Arsenal FC vs. AFC Bournemouth - More Markets",
+  "Coventry City FC vs. Aston Villa FC - More Markets",
+  "Will the Iranian regime fall by June 30, 2027?"
  ]
 }
