@@ -3,7 +3,7 @@ name: Refresh Polymarket snapshot
 on:
   schedule:
     # UTC，每 20 分钟；北京时间 = UTC+8，覆盖 09:15 / 21:15 两次发信
-    - cron: '*/20 * * * *'
+    - cron: '42 23,11 * * *'
   workflow_dispatch:
   push:
     # 只监听脚本与工作流本身；data/ 的快照提交不会触发，避免自循环
