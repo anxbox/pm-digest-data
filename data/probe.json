@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-20T02:23:34.687948+00:00",
+ "ts": "2026-12-20T16:20:37.840133+00:00",
  "pages_fetched": 21,
- "events_total": 2100,
- "sub_markets_total": 41198,
- "single_game_events": 646,
+ "events_total": 2099,
+ "sub_markets_total": 44054,
+ "single_game_events": 786,
  "event_keys": [
   "active",
   "archived",
@@ -15,7 +15,6 @@
   "creationDate",
   "cyom",
   "deploying",
-  "deployingTimestamp",
   "description",
   "elapsed",
   "enableNegRisk",
@@ -26,6 +25,7 @@
   "eventMetadata",
   "eventWeek",
   "featured",
+  "finishedTimestamp",
   "gameId",
   "icon",
   "id",
@@ -57,7 +57,6 @@
   "title",
   "turnProviderId",
   "updatedAt",
-  "usId",
   "version",
   "volume",
   "volume1mo",
@@ -72,14 +71,13 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
-  "bestBid",
   "clearBookOnStart",
-  "clobRewards",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -102,19 +100,14 @@
   "icon",
   "id",
   "image",
-  "lastTradePrice",
-  "liquidity",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
+  "marketMetadata",
   "negRisk",
   "negRiskOther",
   "new",
   "onchainEventId",
   "oneDayPriceChange",
-  "oneHourPriceChange",
-  "oneWeekPriceChange",
   "orderMinSize",
   "orderPriceMinTickSize",
   "outcomePrices",
@@ -157,38 +150,38 @@
   "volumeNum"
  ],
  "sample_event": {
-  "id": "1509925",
-  "ticker": "nfl-chi-buf-2026-12-20",
-  "slug": "nfl-chi-buf-2026-12-20",
-  "title": "Bears vs. Bills",
-  "description": "In the upcoming NFL football game between Bears and Bills, originally scheduled for Saturday, December 19, 2026 at 8:20 PM ET (as of creation of the first marke",
-  "resolutionSource": "https://www.nfl.com/scores",
-  "startDate": "2026-12-05T05:15:17Z",
-  "creationDate": "2026-12-20T01:20:00Z",
-  "endDate": "2026-12-20T01:20:00Z",
-  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+  "id": "1578052",
+  "ticker": "cfb-txtech-mia-2026-12-19",
+  "slug": "cfb-txtech-mia-2026-12-19",
+  "title": "Texas Tech vs. Miami (FL)",
+  "description": "This market refers to the college football game between Texas Tech and Miami (FL), originally scheduled for December 19, 2026, 7:30 PM ET (as of creation of the",
+  "resolutionSource": "http://collegefootballplayoff.com",
+  "startDate": "2026-12-17T17:46:18Z",
+  "creationDate": "2026-12-20T00:30:00Z",
+  "endDate": "2026-12-20T00:30:00Z",
+  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/espn+college+football+logo.png",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/espn+college+football+logo.png",
   "active": "True",
   "closed": "False",
   "archived": "False",
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "1168363.53666528",
-  "volume": "4216019.014911",
-  "openInterest": "3847190.615362",
-  "createdAt": "2026-12-05T05:15:08.84432Z",
-  "updatedAt": "2026-12-20T02:19:34.977862Z",
-  "competitive": "0.9999000099990001",
-  "volume24hr": "4030391.827539",
-  "volume1wk": "4195493.965875",
-  "volume1mo": "4197183.376279",
-  "volume1yr": "4197183.376279",
+  "liquidity": "11.1",
+  "volume": "2558440.4053",
+  "openInterest": "129345.74890300001",
+  "createdAt": "2026-12-17T17:45:05.142231Z",
+  "updatedAt": "2026-12-20T16:18:30.870277Z",
+  "competitive": "0.019998000199980003",
+  "volume24hr": "2392386.330787",
+  "volume1wk": "2558052.4053",
+  "volume1mo": "2558052.4053",
+  "volume1yr": "2558052.4053",
   "enableOrderBook": "True",
-  "liquidityClob": "1168363.53666528",
+  "liquidityClob": "11.1",
   "negRisk": "False",
   "commentCount": "0",
-  "markets": "<list 299>",
+  "markets": "<list 58>",
   "series": "<list 1>",
   "tags": "<list 3>",
   "cyom": "False",
@@ -199,24 +192,24 @@
   "eventDate": "2026-12-19"
  },
  "sample_market": {
-  "id": "7597094",
-  "question": "Bears vs. Bills",
-  "conditionId": "0x019228b0a1bae263360ce29de0c1a11f06000000000000000000000000000000",
-  "slug": "nfl-chi-buf-2026-12-20",
-  "resolutionSource": "https://www.nfl.com/scores",
-  "endDate": "2026-12-20T01:20:00Z",
-  "liquidity": "113644.93031106",
-  "startDate": "2026-12-05T05:15:17Z",
-  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
-  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
-  "description": "In the upcoming NFL football game between Bears and Bills, originally scheduled for Saturday, December 19, 2026 at 8:20 PM ET (as of creation of the first marke",
-  "outcomes": "[\"Bears\", \"Bills\"]",
-  "outcomePrices": "[\"0.535\", \"0.465\"]",
-  "volume": "2219871.879507",
+  "id": "7882853",
+  "question": "Texas Tech vs. Miami (FL)",
+  "conditionId": "0x019234eda71b24718c0eab93f45fdbfae7000000000000000000000000000000",
+  "slug": "cfb-txtech-mia-2026-12-19",
+  "resolutionSource": "http://collegefootballplayoff.com",
+  "endDate": "2026-12-20T00:30:00Z",
+  "startDate": "2026-12-17T17:46:18Z",
+  "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/espn+college+football+logo.png",
+  "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/espn+college+football+logo.png",
+  "description": "This market refers to the college football game between Texas Tech and Miami (FL), originally scheduled for December 19, 2026, 7:30 PM ET (as of creation of the",
+  "outcomes": "[\"Texas Tech\", \"Miami (FL)\"]",
+  "outcomePrices": "[\"0\", \"1\"]",
+  "volume": "1548725.908389",
   "active": "True",
-  "closed": "False",
-  "createdAt": "2026-12-05T05:15:09.216432Z",
-  "updatedAt": "2026-12-20T02:18:22.954022Z",
+  "closed": "True",
+  "createdAt": "2026-12-17T17:45:06.84832Z",
+  "updatedAt": "2026-12-20T16:16:27.122314Z",
+  "closedTime": "2026-12-20 07:15:43.849494+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -225,118 +218,84 @@
   "restricted": "True",
   "groupItemThreshold": "0",
   "enableOrderBook": "True",
-  "orderPriceMinTickSize": "0.01",
+  "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "2219871.879507",
-  "liquidityNum": "113644.93031106",
+  "volumeNum": "1548725.908389",
   "endDateIso": "2026-12-20",
-  "startDateIso": "2026-12-05",
+  "startDateIso": "2026-12-17",
   "hasReviewedDates": "True",
-  "volume24hr": "2198341.549563",
-  "volume1wk": "2219589.469103",
-  "volume1mo": "2219871.879507",
-  "volume1yr": "2219871.879507",
-  "gameStartTime": "2026-12-20 01:20:00+00",
+  "volume24hr": "1487295.215476",
+  "volume1wk": "1548725.908389",
+  "volume1mo": "1548725.908389",
+  "volume1yr": "1548725.908389",
+  "gameStartTime": "2026-12-20 00:30:00+00",
   "secondsDelay": "1",
-  "clobTokenIds": "[\"710553351877554252866114627677872147130618094885739620582349468831542411264\", \"710553351877554252866114627677872147130618094885739620582349468831542411265\"]"
+  "clobTokenIds": "[\"710637817956622151438316420437166424139175914478526572917847383181119979520\", \"710637817956622151438316420437166424139175914478526572917847383181119979521\"]",
+  "positionIds": "<list 2>"
  },
  "multi_option_event": {
-  "title": "Bears vs. Bills",
-  "slug": "nfl-chi-buf-2026-12-20",
-  "n_sub": 299,
+  "title": "Dolphins vs. Packers",
+  "slug": "nfl-mia-gb-2026-12-20",
+  "n_sub": 298,
   "sub_markets": [
    {
-    "question": "Bears vs. Bills",
+    "question": "Dolphins vs. Packers",
     "groupItemTitle": "None",
     "groupItemThreshold": "0",
     "shortTitle": "None",
-    "outcomes": "[\"Bears\", \"Bills\"]",
-    "outcomePrices": "[\"0.535\", \"0.465\"]",
+    "outcomes": "[\"Dolphins\", \"Packers\"]",
+    "outcomePrices": "[\"0.125\", \"0.875\"]",
     "closed": "False"
    },
    {
-    "question": "Bears vs. Bills: 2H Moneyline",
+    "question": "Dolphins vs. Packers: 2H Moneyline",
     "groupItemTitle": "2H Moneyline",
     "groupItemThreshold": "1",
     "shortTitle": "None",
-    "outcomes": "[\"Bears\", \"Bills\"]",
-    "outcomePrices": "[\"0.335\", \"0.665\"]",
+    "outcomes": "[\"Dolphins\", \"Packers\"]",
+    "outcomePrices": "[\"0.315\", \"0.685\"]",
     "closed": "False"
    },
    {
-    "question": "Exact Margin: Bears by 25+",
-    "groupItemTitle": "Exact Margin: Bears by 25+",
+    "question": "Exact Margin: Dolphins by 25+",
+    "groupItemTitle": "Exact Margin: Dolphins by 25+",
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.3505\", \"0.6495\"]",
+    "outcomePrices": "[\"0.185\", \"0.815\"]",
     "closed": "False"
    },
    {
-    "question": "Exact Margin: Bears by 19-24",
-    "groupItemTitle": "Exact Margin: Bears by 19-24",
+    "question": "Exact Margin: Dolphins by 19-24",
+    "groupItemTitle": "Exact Margin: Dolphins by 19-24",
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.355\", \"0.645\"]",
+    "outcomePrices": "[\"0.185\", \"0.815\"]",
     "closed": "False"
    },
    {
-    "question": "Exact Margin: Bears by 13-18",
-    "groupItemTitle": "Exact Margin: Bears by 13-18",
+    "question": "Exact Margin: Dolphins by 13-18",
+    "groupItemTitle": "Exact Margin: Dolphins by 13-18",
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.3725\", \"0.6275\"]",
+    "outcomePrices": "[\"0.185\", \"0.815\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 639,
-  "politics": 262,
-  "crypto": 162,
-  "tech": 486,
-  "culture": 99,
-  "economy": 126,
-  "geopolitics": 289,
-  "(空)": 37
+  "sports": 740,
+  "crypto": 170,
+  "tech": 455,
+  "politics": 244,
+  "culture": 91,
+  "economy": 115,
+  "geopolitics": 246,
+  "(空)": 38
  },
  "tag_samples": [
-  {
-   "title": "Bears vs. Bills",
-   "tags": [
-    "Sports",
-    "NFL",
-    "Games"
-   ]
-  },
-  {
-   "title": "Magic vs. Hawks",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
-   ]
-  },
-  {
-   "title": "Lakers vs. Nuggets",
-   "tags": [
-    "Sports",
-    "NBA",
-    "Games",
-    "Basketball"
-   ]
-  },
-  {
-   "title": "Boise State vs. Texas",
-   "tags": [
-    "Sports",
-    "CFB",
-    "Games"
-   ]
-  },
   {
    "title": "Texas Tech vs. Miami (FL)",
    "tags": [
@@ -346,62 +305,97 @@
    ]
   },
   {
-   "title": "Presidential Election Winner 2028",
-   "tags": [
-    "President",
-    "United States",
-    "US Election",
-    "Elections",
-    "Politics",
-    "World Elections"
-   ]
-  },
-  {
-   "title": "Bulls vs. Mavericks",
+   "title": "Sunderland AFC vs. Crystal Palace FC",
    "tags": [
     "Sports",
-    "NBA",
     "Games",
-    "Basketball"
+    "Soccer",
+    "Premier League",
+    "EPL"
    ]
   },
   {
-   "title": "What price will Bitcoin hit in 2026?",
+   "title": "Dolphins vs. Packers",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
+   "title": "Torino FC vs. Cagliari Calcio - More Markets",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "sea"
+   ]
+  },
+  {
+   "title": "Counter-Strike: Inner Circle Esports vs B8 (BO3) - DraculaN Playoffs",
+   "tags": [
+    "Esports",
+    "counter strike 2",
+    "Games",
+    "Sports"
+   ]
+  },
+  {
+   "title": "Venezia FC vs. AC Monza - More Markets",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "sea"
+   ]
+  },
+  {
+   "title": "Arsenal FC vs. Manchester United FC - More Markets",
+   "tags": [
+    "Sports",
+    "Games",
+    "Soccer",
+    "Premier League",
+    "EPL"
+   ]
+  },
+  {
+   "title": "Bitcoin above ___ on December 20?",
    "tags": [
     "Bitcoin",
-    "Yearly",
-    "Hit Price",
-    "Crypto Prices",
+    "Weekly",
+    "Multi Strikes",
     "Crypto",
-    "Earn 5%"
+    "Crypto Prices",
+    "Recurring"
    ]
   }
  ],
  "top_titles": [
-  "Bears vs. Bills",
-  "Magic vs. Hawks",
-  "Lakers vs. Nuggets",
-  "Boise State vs. Texas",
   "Texas Tech vs. Miami (FL)",
-  "Presidential Election Winner 2028",
-  "Bulls vs. Mavericks",
-  "What price will Bitcoin hit in 2026?",
+  "Sunderland AFC vs. Crystal Palace FC",
+  "Dolphins vs. Packers",
+  "Torino FC vs. Cagliari Calcio - More Markets",
+  "Counter-Strike: Inner Circle Esports vs B8 (BO3) - DraculaN Playoffs",
+  "Venezia FC vs. AC Monza - More Markets",
+  "Arsenal FC vs. Manchester United FC - More Markets",
+  "Bitcoin above ___ on December 20?",
   "EPL: 2027 Champion",
-  "What price will Bitcoin hit in December?",
+  "Nottingham Forest FC vs. Everton FC - More Markets",
+  "Dota 2: casinOK vs Team Lynx (BO3) - EPL Masters Group A",
+  "Arsenal FC vs. Manchester United FC",
+  "NBA: 2027 Champion",
   "Which AI companies default before 2028?",
-  "Republican Presidential Nominee 2028",
-  "Will the U.S. invade Iran before 2027?",
-  "FC Basel 1893 vs. FC Zurich - More Markets",
-  "What price will Bitcoin hit on December 19?",
-  "Tampa Bay Lightning vs. Toronto Maple Leafs",
-  "\"Avengers: Doomsday\" Opening Weekend Box Office",
-  "Fed Decision in January?",
+  "Nottingham Forest FC vs. Everton FC",
   "What price will Bitcoin hit December 14-20?",
-  "FC Basel 1893 vs. FC Zurich",
-  "Gonzaga Bulldogs vs. Michigan State Spartans",
-  "Los Angeles Kings vs. Columbus Blue Jackets",
-  "French Presidential Election Winner",
-  "Will the US confirm that aliens exist by...?",
-  "Will Russia announce a new forced mobilization by...?"
+  "Ravens vs. Steelers",
+  "Who will leave Trump Administration before 2027?",
+  "SC Freiburg vs. VfB Stuttgart",
+  "FC Basel 1893 vs. FC Zurich - More Markets",
+  "What price will Bitcoin hit in 2026?",
+  "RC Celta de Vigo vs. Club Atlético de Madrid",
+  "Sunderland AFC vs. Crystal Palace FC - More Markets",
+  "\"Avengers: Doomsday\" Opening Weekend Box Office",
+  "Fed Decision in January?"
  ]
 }
