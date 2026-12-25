@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-24T21:33:50.511199+00:00",
+ "ts": "2026-12-25T01:27:55.713990+00:00",
  "pages_fetched": 21,
  "events_total": 2097,
- "sub_markets_total": 36196,
- "single_game_events": 497,
+ "sub_markets_total": 36468,
+ "single_game_events": 505,
  "event_keys": [
   "active",
   "archived",
@@ -69,14 +69,13 @@
   "approved",
   "archived",
   "automaticallyActive",
+  "automaticallyResolved",
   "bestAsk",
-  "bestBid",
   "clearBookOnStart",
-  "clobRewards",
   "clobTokenIds",
   "closed",
+  "closedTime",
   "comboStatus",
-  "competitive",
   "conditionId",
   "createdAt",
   "cyom",
@@ -99,9 +98,6 @@
   "id",
   "image",
   "lastTradePrice",
-  "liquidity",
-  "liquidityClob",
-  "liquidityNum",
   "makerBaseFee",
   "manualActivation",
   "marketMetadata",
@@ -171,19 +167,19 @@
   "new": "False",
   "featured": "True",
   "restricted": "True",
-  "liquidity": "3067918.52734971",
-  "volume": "4881571.095172",
-  "openInterest": "4006958.409934",
+  "liquidity": "26945.62555",
+  "volume": "8173140.040892",
+  "openInterest": "284992.99751",
   "sortBy": "ascending",
   "createdAt": "2026-12-02T22:51:12.121633Z",
-  "updatedAt": "2026-12-24T21:30:13.690907Z",
-  "competitive": "0.9979790923380155",
-  "volume24hr": "3527349.535104",
-  "volume1wk": "4818313.153809",
-  "volume1mo": "4881571.095172",
-  "volume1yr": "4881571.095172",
+  "updatedAt": "2026-12-25T01:22:25.999021Z",
+  "competitive": "0.856091088091773",
+  "volume24hr": "6636563.27033",
+  "volume1wk": "8108690.446065",
+  "volume1mo": "8173140.040892",
+  "volume1yr": "8173140.040892",
   "enableOrderBook": "True",
-  "liquidityClob": "3067918.52734971",
+  "liquidityClob": "26945.62555",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 11>",
@@ -202,18 +198,18 @@
   "slug": "boxing-jake-paul-vs-cedric-doumbe",
   "resolutionSource": "",
   "endDate": "2026-12-25T04:59:00Z",
-  "liquidity": "1509620.62708555",
   "startDate": "2026-12-02T22:51:31Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/boxing-cba26879.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/league-icons/boxing-cba26879.png",
   "description": "This market will resolve to \"Paul\" if Jake Paul is officially declared the winner of the fight against Cédric Doumbé, scheduled for December 24, 2026, at the Co",
   "outcomes": "[\"Paul\", \"Doumbé\"]",
-  "outcomePrices": "[\"0.745\", \"0.255\"]",
-  "volume": "4335416.052321",
+  "outcomePrices": "[\"0\", \"1\"]",
+  "volume": "7321227.731773",
   "active": "True",
-  "closed": "False",
+  "closed": "True",
   "createdAt": "2026-12-02T22:51:12.776808Z",
-  "updatedAt": "2026-12-24T21:32:04.037853Z",
+  "updatedAt": "2026-12-25T01:18:13.437114Z",
+  "closedTime": "2026-12-25 01:06:19.911291+00",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -221,83 +217,74 @@
   "resolvedBy": "0x0A0a0A0A8B00C51b7D810501b03F230028C04a87",
   "restricted": "True",
   "enableOrderBook": "True",
-  "orderPriceMinTickSize": "0.01",
+  "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "4335416.052321",
-  "liquidityNum": "1509620.62708555",
+  "volumeNum": "7321227.731773",
   "endDateIso": "2026-12-25",
   "startDateIso": "2026-12-02",
   "hasReviewedDates": "True",
-  "volume24hr": "3016996.933774",
-  "volume1wk": "4272158.110958",
-  "volume1mo": "4335416.052321",
-  "volume1yr": "4335416.052321",
+  "volume24hr": "5840688.334526",
+  "volume1wk": "7256778.136946",
+  "volume1mo": "7321227.731773",
+  "volume1yr": "7321227.731773",
   "gameStartTime": "2026-12-24 18:30:00+00",
   "clobTokenIds": "[\"778850642613670749811392627140203573099833331751499501491304721096778973184\", \"778850642613670749811392627140203573099833331751499501491304721096778973185\"]",
   "positionIds": "<list 2>",
-  "comboStatus": "disabled"
+  "comboStatus": "disabled",
+  "volume24hrClob": "5840688.334526"
  },
  "multi_option_event": {
   "title": "Boxing: Jake Paul vs. Cédric Doumbé",
   "slug": "boxing-paul-doumbe-2026-12-24",
-  "n_sub": 11,
+  "n_sub": 4,
   "sub_markets": [
    {
-    "question": "Boxing: Jake Paul vs. Cédric Doumbé",
-    "groupItemTitle": "None",
-    "groupItemThreshold": "None",
+    "question": "O/U 4.5 Rounds",
+    "groupItemTitle": "O/U 4.5 Rounds",
+    "groupItemThreshold": "0",
     "shortTitle": "None",
-    "outcomes": "[\"Paul\", \"Doumbé\"]",
-    "outcomePrices": "[\"0.745\", \"0.255\"]",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.91\", \"0.09\"]",
     "closed": "False"
    },
    {
-    "question": "Will Paul win by KO/TKO/DQ?",
-    "groupItemTitle": "Paul by KO/TKO/DQ",
+    "question": "O/U 5.5 Rounds",
+    "groupItemTitle": "O/U 5.5 Rounds",
     "groupItemThreshold": "0",
     "shortTitle": "None",
-    "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.295\", \"0.705\"]",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.975\", \"0.025\"]",
     "closed": "False"
    },
    {
-    "question": "Will Doumbe win by KO/TKO/DQ?",
-    "groupItemTitle": "Doumbe by KO/TKO/DQ",
+    "question": "O/U 6.5 Rounds",
+    "groupItemTitle": "O/U 6.5 Rounds",
     "groupItemThreshold": "0",
     "shortTitle": "None",
-    "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.145\", \"0.855\"]",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.0005\", \"0.9995\"]",
     "closed": "False"
    },
    {
-    "question": "Will Jake Paul win by decision?",
-    "groupItemTitle": "Paul by decision",
+    "question": "O/U 7.5 Rounds",
+    "groupItemTitle": "O/U 7.5 Rounds",
     "groupItemThreshold": "0",
     "shortTitle": "None",
-    "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.455\", \"0.545\"]",
-    "closed": "False"
-   },
-   {
-    "question": "Will Cedric Doumbe win by decision?",
-    "groupItemTitle": "Doumbe by decision",
-    "groupItemThreshold": "0",
-    "shortTitle": "None",
-    "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.09\", \"0.91\"]",
+    "outcomes": "[\"Over\", \"Under\"]",
+    "outcomePrices": "[\"0.0055\", \"0.9945\"]",
     "closed": "False"
    }
   ]
  },
  "category_distribution": {
-  "sports": 491,
-  "crypto": 186,
-  "economy": 121,
-  "politics": 334,
-  "culture": 103,
-  "tech": 516,
-  "geopolitics": 285,
-  "(空)": 61
+  "sports": 511,
+  "crypto": 192,
+  "politics": 322,
+  "culture": 101,
+  "economy": 133,
+  "tech": 498,
+  "geopolitics": 283,
+  "(空)": 57
  },
  "tag_samples": [
   {
@@ -318,6 +305,14 @@
    ]
   },
   {
+   "title": "Texans vs. Eagles",
+   "tags": [
+    "Sports",
+    "NFL",
+    "Games"
+   ]
+  },
+  {
    "title": "What price will Bitcoin hit in 2026?",
    "tags": [
     "Ends Dec 31",
@@ -329,34 +324,11 @@
    ]
   },
   {
-   "title": "What price will Bitcoin hit in December?",
+   "title": "San Diego State vs. UNLV",
    "tags": [
-    "Ends Dec 31",
-    "Bitcoin",
-    "Monthly",
-    "Hit Price",
-    "Crypto",
-    "Crypto Prices"
-   ]
-  },
-  {
-   "title": "Dota 2: Natus Vincere vs CyberHero (BO3) - EPL Masters Playoffs",
-   "tags": [
-    "Esports",
-    "Dota 2",
-    "Games",
-    "Sports"
-   ]
-  },
-  {
-   "title": "Fed Decision in January?",
-   "tags": [
-    "Fed",
-    "fomc",
-    "Trump",
-    "Economy",
-    "Fed Rates",
-    "Kevin Warsh"
+    "Sports",
+    "CFB",
+    "Games"
    ]
   },
   {
@@ -366,6 +338,17 @@
     "Crypto",
     "Pre-Market",
     "Variational"
+   ]
+  },
+  {
+   "title": "What price will Bitcoin hit in December?",
+   "tags": [
+    "Ends Dec 31",
+    "Bitcoin",
+    "Monthly",
+    "Hit Price",
+    "Crypto",
+    "Crypto Prices"
    ]
   },
   {
@@ -383,28 +366,28 @@
  "top_titles": [
   "Boxing: Jake Paul vs. Cédric Doumbé",
   "Wyoming vs. Tulane",
-  "What price will Bitcoin hit in 2026?",
-  "What price will Bitcoin hit in December?",
-  "Dota 2: Natus Vincere vs CyberHero (BO3) - EPL Masters Playoffs",
-  "Fed Decision in January?",
-  "Will Variational launch a token by ___ ?",
-  "Trump out as President before 2027?",
   "Texans vs. Eagles",
+  "What price will Bitcoin hit in 2026?",
+  "San Diego State vs. UNLV",
+  "Will Variational launch a token by ___ ?",
+  "What price will Bitcoin hit in December?",
+  "Trump out as President before 2027?",
   "What price will Bitcoin hit on December 24?",
   "Elon Musk # tweets December 18 - December 25, 2026?",
-  "Who will die in Avengers: Doomsday?",
+  "Fed Decision in January?",
   "What price will Bitcoin hit December 21-27?",
+  "Variational FDV above ___ one day after launch?",
   "Will Satoshi move any Bitcoin by...?",
-  "Presidential Election Winner 2028",
-  "Democratic Presidential Nominee 2028",
   "French Presidential Election Winner",
   "Republican Presidential Nominee 2028",
+  "76ers vs. Lakers",
   "Venezuela leader end of 2026?",
   "How many gifts will Santa deliver in 2026?",
   "What price will Ethereum hit in December?",
-  "San Diego State vs. UNLV",
   "Bitcoin above ___ on December 25?",
   "Will the U.S. invade Iran before 2027?",
+  "NBA: 2027 Champion",
+  "US military action against Cuba by...?",
   "US-Iran effective ceasefire continues through...?"
  ]
 }
