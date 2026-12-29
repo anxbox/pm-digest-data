@@ -1,9 +1,9 @@
 {
- "ts": "2026-12-29T01:17:02.355805+00:00",
+ "ts": "2026-12-29T03:31:03.169516+00:00",
  "pages_fetched": 21,
- "events_total": 2098,
- "sub_markets_total": 37320,
- "single_game_events": 520,
+ "events_total": 2100,
+ "sub_markets_total": 38828,
+ "single_game_events": 529,
  "event_keys": [
   "active",
   "archived",
@@ -17,9 +17,11 @@
   "deploying",
   "deployingTimestamp",
   "description",
+  "elapsed",
   "enableNegRisk",
   "enableOrderBook",
   "endDate",
+  "ended",
   "eventDate",
   "eventMetadata",
   "eventWeek",
@@ -30,6 +32,7 @@
   "image",
   "liquidity",
   "liquidityClob",
+  "live",
   "markets",
   "negRisk",
   "negRiskAugmented",
@@ -39,6 +42,7 @@
   "period",
   "resolutionSource",
   "restricted",
+  "score",
   "series",
   "seriesSlug",
   "showAllOutcomes",
@@ -51,6 +55,7 @@
   "teams",
   "ticker",
   "title",
+  "turnProviderId",
   "updatedAt",
   "usId",
   "version",
@@ -169,18 +174,18 @@
   "new": "False",
   "featured": "False",
   "restricted": "True",
-  "liquidity": "17572777.438944574",
-  "volume": "2738283.050419",
-  "openInterest": "2485837.017492999",
+  "liquidity": "2470961.30433",
+  "volume": "6015421.996482",
+  "openInterest": "4478675.956664998",
   "createdAt": "2026-12-14T05:15:05.868755Z",
-  "updatedAt": "2026-12-29T01:13:25.633887Z",
-  "competitive": "0.9999750006249843",
-  "volume24hr": "2716530.117057",
-  "volume1wk": "2737685.5126",
-  "volume1mo": "2738225.962429",
-  "volume1yr": "2738225.962429",
+  "updatedAt": "2026-12-29T03:26:24.861536Z",
+  "competitive": "1",
+  "volume24hr": "5921028.768013",
+  "volume1wk": "6014817.86362",
+  "volume1mo": "6015375.554829",
+  "volume1yr": "6015375.554829",
   "enableOrderBook": "True",
-  "liquidityClob": "17572777.438944574",
+  "liquidityClob": "2470961.30433",
   "negRisk": "False",
   "commentCount": "0",
   "markets": "<list 298>",
@@ -200,18 +205,18 @@
   "slug": "nfl-nyg-det-2026-12-29",
   "resolutionSource": "https://www.nfl.com/scores",
   "endDate": "2026-12-29T01:15:00Z",
-  "liquidity": "1515533.085067",
+  "liquidity": "198322.1602",
   "startDate": "2026-12-14T05:15:13Z",
   "image": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
   "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
   "description": "In the upcoming NFL football game between Giants and Lions, originally scheduled for Monday, December 28, 2026 at 8:15 PM ET (as of creation of the first market",
   "outcomes": "[\"Giants\", \"Lions\"]",
-  "outcomePrices": "[\"0.255\", \"0.745\"]",
-  "volume": "2147723.355174",
+  "outcomePrices": "[\"0.035\", \"0.965\"]",
+  "volume": "3578236.784836",
   "active": "True",
   "closed": "False",
   "createdAt": "2026-12-14T05:15:06.34755Z",
-  "updatedAt": "2026-12-29T01:15:11.429025Z",
+  "updatedAt": "2026-12-29T03:25:13.682293Z",
   "new": "False",
   "featured": "False",
   "submitted_by": "0xAC9930b2AE455a671b62dE86876A7e8587825294",
@@ -220,17 +225,17 @@
   "restricted": "True",
   "groupItemThreshold": "0",
   "enableOrderBook": "True",
-  "orderPriceMinTickSize": "0.01",
+  "orderPriceMinTickSize": "0.001",
   "orderMinSize": "5",
-  "volumeNum": "2147723.355174",
-  "liquidityNum": "1515533.085067",
+  "volumeNum": "3578236.784836",
+  "liquidityNum": "198322.1602",
   "endDateIso": "2026-12-29",
   "startDateIso": "2026-12-14",
   "hasReviewedDates": "True",
-  "volume24hr": "2144960.444823",
-  "volume1wk": "2147346.905345",
-  "volume1mo": "2147723.355174",
-  "volume1yr": "2147723.355174",
+  "volume24hr": "3574675.444447",
+  "volume1wk": "3577843.093627",
+  "volume1mo": "3578236.784836",
+  "volume1yr": "3578236.784836",
   "gameStartTime": "2026-12-29 01:15:00+00",
   "secondsDelay": "1",
   "clobTokenIds": "[\"694545761591953157949540145992896273014412040537329347087089612966997262336\", \"694545761591953157949540145992896273014412040537329347087089612966997262337\"]"
@@ -238,7 +243,7 @@
  "multi_option_event": {
   "title": "Giants vs. Lions",
   "slug": "nfl-nyg-det-2026-12-29",
-  "n_sub": 298,
+  "n_sub": 216,
   "sub_markets": [
    {
     "question": "Giants vs. Lions",
@@ -246,7 +251,7 @@
     "groupItemThreshold": "0",
     "shortTitle": "None",
     "outcomes": "[\"Giants\", \"Lions\"]",
-    "outcomePrices": "[\"0.255\", \"0.745\"]",
+    "outcomePrices": "[\"0.035\", \"0.965\"]",
     "closed": "False"
    },
    {
@@ -255,7 +260,7 @@
     "groupItemThreshold": "1",
     "shortTitle": "None",
     "outcomes": "[\"Giants\", \"Lions\"]",
-    "outcomePrices": "[\"0.455\", \"0.545\"]",
+    "outcomePrices": "[\"0.605\", \"0.395\"]",
     "closed": "False"
    },
    {
@@ -264,7 +269,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.5\", \"0.5\"]",
+    "outcomePrices": "[\"0.199\", \"0.801\"]",
     "closed": "False"
    },
    {
@@ -273,7 +278,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.5\", \"0.5\"]",
+    "outcomePrices": "[\"0.199\", \"0.801\"]",
     "closed": "False"
    },
    {
@@ -282,7 +287,7 @@
     "groupItemThreshold": "3",
     "shortTitle": "None",
     "outcomes": "[\"Yes\", \"No\"]",
-    "outcomePrices": "[\"0.5\", \"0.5\"]",
+    "outcomePrices": "[\"0.199\", \"0.801\"]",
     "closed": "False"
    }
   ]
@@ -290,12 +295,12 @@
  "category_distribution": {
   "sports": 580,
   "politics": 312,
-  "economy": 119,
-  "geopolitics": 246,
-  "tech": 466,
-  "crypto": 210,
-  "culture": 83,
-  "(空)": 82
+  "economy": 122,
+  "geopolitics": 243,
+  "tech": 476,
+  "crypto": 195,
+  "culture": 89,
+  "(空)": 83
  },
  "tag_samples": [
   {
@@ -304,6 +309,15 @@
     "Sports",
     "NFL",
     "Games"
+   ]
+  },
+  {
+   "title": "Cavaliers vs. Celtics",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
    ]
   },
   {
@@ -328,6 +342,15 @@
    ]
   },
   {
+   "title": "Pelicans vs. Raptors",
+   "tags": [
+    "Sports",
+    "NBA",
+    "Games",
+    "Basketball"
+   ]
+  },
+  {
    "title": "FC Porto vs. CD Nacional - More Markets",
    "tags": [
     "Sports",
@@ -337,7 +360,7 @@
    ]
   },
   {
-   "title": "Cavaliers vs. Celtics",
+   "title": "Timberwolves vs. Nuggets",
    "tags": [
     "Sports",
     "NBA",
@@ -352,40 +375,20 @@
     "CFB",
     "Games"
    ]
-  },
-  {
-   "title": "Cuban regime falls by...?",
-   "tags": [
-    "Geopolitics",
-    "Trump",
-    "Cuba",
-    "PCC",
-    "Overthrow",
-    "Communist Party of Cuba"
-   ]
-  },
-  {
-   "title": "Democratic Presidential Nominee 2028",
-   "tags": [
-    "United States",
-    "Elections",
-    "Politics",
-    "US Election",
-    "World Elections",
-    "Earn 5%"
-   ]
   }
  ],
  "top_titles": [
   "Giants vs. Lions",
+  "Cavaliers vs. Celtics",
   "Will the U.S. invade Cuba in 2026?",
   "Fed Decision in January?",
+  "Pelicans vs. Raptors",
   "FC Porto vs. CD Nacional - More Markets",
-  "Cavaliers vs. Celtics",
+  "Timberwolves vs. Nuggets",
   "Duke vs. Arizona",
+  "Warriors vs. Suns",
   "Cuban regime falls by...?",
   "Democratic Presidential Nominee 2028",
-  "Pelicans vs. Raptors",
   "Republican Presidential Nominee 2028",
   "French Presidential Election Winner",
   "Israel military action against Lebanon on...?",
@@ -393,14 +396,12 @@
   "What price will Bitcoin hit in December?",
   "Vegas Golden Knights vs. Minnesota Wild",
   "Cuba leader Miguel Diaz-Canel in US custody by...?",
+  "Elon Musk # tweets December 22 - December 29, 2026?",
   "What price will Bitcoin hit on December 28?",
   "Miguel Díaz-Canel out as leader of Cuba by...?",
-  "Elon Musk # tweets December 22 - December 29, 2026?",
-  "Will Satoshi move any Bitcoin by...?",
+  "Edmonton Oilers vs. Washington Capitals",
   "Will China invade Taiwan by end of 2026?",
-  "Warriors vs. Suns",
-  "Presidential Election Winner 2028",
-  "Which company has best AI model end of 2026?",
-  "Edmonton Oilers vs. Washington Capitals"
+  "Will Satoshi move any Bitcoin by...?",
+  "Presidential Election Winner 2028"
  ]
 }
